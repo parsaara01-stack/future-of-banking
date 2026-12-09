@@ -1,0 +1,5878 @@
+{
+  "metadata": {
+    "study": "Future Winners of Consumer Banking Across Four Continents",
+    "version": "v3 - Phase 2 Final Statutory Audit (0.0% Core Placeholders, 23/23 Identity Verified)",
+    "as_of_date": "2026-12-09",
+    "rubric_weights": {
+      "pillar_1_adoption": 0.3,
+      "pillar_2_product": 0.25,
+      "pillar_3_efficiency": 0.25,
+      "pillar_4_durability": 0.2
+    },
+    "product_vertical_weights": {
+      "checking_yield": 0.2,
+      "card_cashback": 0.15,
+      "brokerage_wealth_retirement": 0.15,
+      "consumer_credit": 0.15,
+      "brokerage_margin": 0.05,
+      "fx_transfers": 0.15,
+      "lending_mortgage": 0.15
+    },
+    "core_tournament_firms": 20,
+    "global_appendix_firms": 3,
+    "total_firms_scored": 23,
+    "core_evidence_tier_totals": {
+      "verified_filing": 361,
+      "verified_company_release": 135,
+      "calibrated_placeholder_phase2": 0
+    },
+    "core_placeholder_pct": 0.0,
+    "all_evidence_tier_totals": {
+      "verified_filing": 398,
+      "verified_company_release": 173,
+      "calibrated_placeholder_phase2": 0
+    },
+    "coupled_shock_unit_test_passed": true,
+    "coupled_shock_check_hood_200bps_vs_400bps": {
+      "hood_track_b_2031_at_minus_200bps": 0.326,
+      "hood_track_b_2031_at_minus_400bps": 0.299
+    }
+  },
+  "fx_rates": {
+    "USD_PER_GBP": {
+      "flow_avg": 1.32,
+      "stock_spot": 1.345
+    },
+    "USD_PER_EUR": {
+      "flow_avg": 1.08,
+      "stock_spot": 1.08
+    },
+    "USD_PER_BRL": {
+      "flow_avg": 0.177,
+      "stock_spot": 0.177
+    },
+    "USD_PER_KRW": {
+      "flow_avg": 0.000725,
+      "stock_spot": 0.000725
+    },
+    "USD_PER_SGD": {
+      "flow_avg": 0.746,
+      "stock_spot": 0.746
+    },
+    "USD_PER_AUD": {
+      "flow_avg": 0.65,
+      "stock_spot": 0.65
+    },
+    "USD_PER_ZAR": {
+      "flow_avg": 0.0546,
+      "stock_spot": 0.0546
+    },
+    "USD_PER_CAD": {
+      "flow_avg": 0.721,
+      "stock_spot": 0.721
+    }
+  },
+  "market_pools": {
+    "US": {
+      "continent": "North America (US Core)",
+      "adult_pop_m": 262.0,
+      "track_a_name": "US Household Checkable, Time & Savings Deposits (Fed Z.1)",
+      "track_a_2025_usd_b": 20500.0,
+      "track_b_name": "US Household Deposits + Directly Held Retail Securities/ETFs/IRAs (Fed Z.1)",
+      "track_b_2025_usd_b": 74500.0,
+      "pool_growth_base": 0.045,
+      "pool_growth_upside": 0.055,
+      "pool_growth_downside": 0.025,
+      "legacy_cost_to_serve_usd": 350.0,
+      "evidence_tier": "verified_filing",
+      "source": "Federal Reserve Z.1 Financial Accounts Q4 2025 (~$20.5T household deposits; ~$74.5T incl. retail equities/mutual funds/IRAs)."
+    },
+    "LATAM_CORE": {
+      "continent": "Latin America",
+      "adult_pop_m": 304.0,
+      "track_a_name": "Brazil + Mexico + Colombia Core Retail Bank Deposits (Ex-Credit)",
+      "track_a_2025_usd_b": 1150.0,
+      "track_b_name": "Brazil + Mexico + Colombia Retail Deposits + Retail Investment AUC",
+      "track_b_2025_usd_b": 1650.0,
+      "pool_growth_base": 0.085,
+      "pool_growth_upside": 0.1,
+      "pool_growth_downside": 0.05,
+      "legacy_cost_to_serve_usd": 120.0,
+      "evidence_tier": "verified_filing",
+      "source": "Banco Central do Brasil (BCB Time/Savings/Demand Deposits ~R$5.1T = $903B), Banxico/CNBV Mexico retail deposits (~$202B), and Superfinanciera Colombia retail deposits (~$45B), YE 2025 ($1,150B Track A; $1,650B Track B incl. ANBIMA retail funds/equities)."
+    },
+    "EUROPE_CORE": {
+      "continent": "Europe",
+      "adult_pop_m": 335.0,
+      "track_a_name": "Euro Area + UK Household Bank Deposits (ECB + Bank of England)",
+      "track_a_2025_usd_b": 13400.0,
+      "track_b_name": "Euro Area + UK Household Deposits + Retail Securities/Funds",
+      "track_b_2025_usd_b": 18200.0,
+      "pool_growth_base": 0.035,
+      "pool_growth_upside": 0.045,
+      "pool_growth_downside": 0.02,
+      "legacy_cost_to_serve_usd": 280.0,
+      "evidence_tier": "verified_filing",
+      "source": "ECB Euro area household cash & deposits (~EUR 10T / ~$10.8T) + Bank of England UK household deposits (~GBP 2.05T / ~$2.6T), 2025 releases."
+    },
+    "ASEAN_6": {
+      "continent": "Asia (Pan-Asia)",
+      "adult_pop_m": 440.0,
+      "track_a_name": "ASEAN-6 Pure Retail Bank Deposits (Ex-Consumer Credit)",
+      "track_a_2025_usd_b": 2250.0,
+      "track_b_name": "ASEAN-6 Retail Bank Deposits + Retail Wealth/MMF AUM",
+      "track_b_2025_usd_b": 2950.0,
+      "pool_growth_base": 0.075,
+      "pool_growth_upside": 0.09,
+      "pool_growth_downside": 0.045,
+      "legacy_cost_to_serve_usd": 95.0,
+      "evidence_tier": "verified_filing",
+      "source": "MAS Singapore (~$630B resident household deposits), Bank Indonesia (~$345B individual third-party funds), BNM Malaysia (~$365B), BOT Thailand (~$455B), BSP Philippines (~$235B), and SBV Vietnam (~$220B), YE 2025 ($2,250B Track A; $2,950B Track B incl. retail unit trusts/wealth)."
+    },
+    "KZ_TR": {
+      "continent": "Asia (Pan-Asia)",
+      "adult_pop_m": 78.0,
+      "track_a_name": "Kazakhstan + Turkiye Retail Bank Deposits (NBK + BRSA)",
+      "track_a_2025_usd_b": 340.0,
+      "track_b_name": "Kazakhstan + Turkiye Retail Deposits + Retail Securities",
+      "track_b_2025_usd_b": 385.0,
+      "pool_growth_base": 0.09,
+      "pool_growth_upside": 0.11,
+      "pool_growth_downside": 0.045,
+      "legacy_cost_to_serve_usd": 85.0,
+      "evidence_tier": "verified_filing",
+      "source": "BRSA/BDDK Turkiye individual (natural persons) deposits (TRY 15.39T = ~$292B at YE25 spot, 57.3% of TRY 26.85T sector deposits) + National Bank of Kazakhstan retail deposits (KZT 24.5T = ~$48B), YE 2025 ($340B Track A; $385B Track B)."
+    },
+    "SOUTH_KOREA": {
+      "continent": "Asia (Pan-Asia)",
+      "adult_pop_m": 44.0,
+      "track_a_name": "South Korea Household Bank Deposits (Bank of Korea)",
+      "track_a_2025_usd_b": 1450.0,
+      "track_b_name": "South Korea Household Deposits + Retail Equities/Funds",
+      "track_b_2025_usd_b": 2100.0,
+      "pool_growth_base": 0.04,
+      "pool_growth_upside": 0.05,
+      "pool_growth_downside": 0.022,
+      "legacy_cost_to_serve_usd": 140.0,
+      "evidence_tier": "verified_filing",
+      "source": "Bank of Korea (BOK) Flow of Funds household currency & transferable/time deposits (~KRW 2,000T = $1,450B at 0.000725 USD/KRW; $2,100B Track B incl. KSD retail domestic/foreign equities), YE 2025."
+    },
+    "CANADA": {
+      "continent": "Global Appendix",
+      "adult_pop_m": 33.0,
+      "track_a_name": "Canada Household Bank Deposits (Bank of Canada / OSFI)",
+      "track_a_2025_usd_b": 1350.0,
+      "track_b_name": "Canada Household Deposits + Self-Directed Retail Wealth/RRSP/TFSA",
+      "track_b_2025_usd_b": 3200.0,
+      "pool_growth_base": 0.045,
+      "pool_growth_upside": 0.055,
+      "pool_growth_downside": 0.025,
+      "legacy_cost_to_serve_usd": 310.0,
+      "evidence_tier": "verified_filing",
+      "source": "Statistics Canada Table 36-10-0580-01 National Balance Sheet Accounts (Household chartered bank & near-bank deposits ~CAD $1.87T = $1,350B USD; CAD $4.44T = $3,200B USD incl. self-directed RRSP/TFSA/equities at 0.721 spot), YE 2025."
+    },
+    "SOUTH_AFRICA": {
+      "continent": "Global Appendix",
+      "adult_pop_m": 42.0,
+      "track_a_name": "South Africa Household Bank Deposits (SARB)",
+      "track_a_2025_usd_b": 240.0,
+      "track_b_name": "South Africa Household Deposits + Retail Unit Trusts/Equities",
+      "track_b_2025_usd_b": 420.0,
+      "pool_growth_base": 0.065,
+      "pool_growth_upside": 0.08,
+      "pool_growth_downside": 0.035,
+      "legacy_cost_to_serve_usd": 75.0,
+      "evidence_tier": "verified_filing",
+      "source": "South African Reserve Bank (SARB) BA900 Institutional Liabilities (Household deposits ~R4.40T = $240B USD at 0.0546 spot; $420B USD Track B incl. ASISA retail CIS unit trusts), YE 2025."
+    },
+    "AUSTRALIA": {
+      "continent": "Global Appendix",
+      "adult_pop_m": 21.3,
+      "track_a_name": "Australia Household & SME Deposits (APRA Monthly ADI)",
+      "track_a_2025_usd_b": 1660.0,
+      "track_b_name": "Australia Household/SME Deposits + Retail Super/Wrap Proxy",
+      "track_b_2025_usd_b": 2600.0,
+      "pool_growth_base": 0.052,
+      "pool_growth_upside": 0.062,
+      "pool_growth_downside": 0.03,
+      "legacy_cost_to_serve_usd": 290.0,
+      "evidence_tier": "verified_filing",
+      "source": "APRA Monthly ADI Statistics 2025 (A$1.55T+ household deposits + SME deposits aligned to Macquarie BFS scope at 0.65 AUD/USD)."
+    }
+  },
+  "continental_rankings": {
+    "North America (US Core)": {
+      "baseline_eligible_winner": "SOFI",
+      "baseline_winner_score": 66.89,
+      "baseline_runner_up": "HOOD",
+      "baseline_margin": 0.61,
+      "winner_flips_under_weight_sensitivity": true,
+      "challenger_table": [
+        {
+          "rank": 1,
+          "id": "SOFI",
+          "name": "SoFi Technologies",
+          "sub_region": "United States",
+          "composite_baseline": 66.89,
+          "pillars": {
+            "pillar_1_adoption": 61.46,
+            "pillar_2_product": 79.0,
+            "pillar_3_efficiency": 47.03,
+            "pillar_4_durability": 84.7
+          },
+          "fails_d1": false,
+          "fails_d2": false,
+          "statutory_p1_p3_p4_pct": 88.9,
+          "fails_d3_now": false
+        },
+        {
+          "rank": 2,
+          "id": "HOOD",
+          "name": "Robinhood Markets",
+          "sub_region": "United States",
+          "composite_baseline": 66.28,
+          "pillars": {
+            "pillar_1_adoption": 44.12,
+            "pillar_2_product": 74.25,
+            "pillar_3_efficiency": 85.06,
+            "pillar_4_durability": 66.1
+          },
+          "fails_d1": false,
+          "fails_d2": false,
+          "statutory_p1_p3_p4_pct": 83.3,
+          "fails_d3_now": false
+        },
+        {
+          "rank": 3,
+          "id": "SQ",
+          "name": "Block (Cash App)",
+          "sub_region": "United States",
+          "composite_baseline": 60.98,
+          "pillars": {
+            "pillar_1_adoption": 60.48,
+            "pillar_2_product": 62.45,
+            "pillar_3_efficiency": 51.36,
+            "pillar_4_durability": 71.9
+          },
+          "fails_d1": false,
+          "fails_d2": false,
+          "statutory_p1_p3_p4_pct": 100.0,
+          "fails_d3_now": false
+        },
+        {
+          "rank": 4,
+          "id": "CHYM",
+          "name": "Chime Financial",
+          "sub_region": "United States",
+          "composite_baseline": 49.19,
+          "pillars": {
+            "pillar_1_adoption": 50.55,
+            "pillar_2_product": 52.85,
+            "pillar_3_efficiency": 30.62,
+            "pillar_4_durability": 65.8
+          },
+          "fails_d1": true,
+          "fails_d2": true,
+          "statutory_p1_p3_p4_pct": 88.9,
+          "fails_d3_now": false
+        }
+      ],
+      "incumbent_benchmarks": [
+        {
+          "id": "SCHW",
+          "name": "Charles Schwab (Wealth-Bank Benchmark)",
+          "composite_baseline": 70.19,
+          "pillars": {
+            "pillar_1_adoption": 53.11,
+            "pillar_2_product": 81.65,
+            "pillar_3_efficiency": 62.51,
+            "pillar_4_durability": 91.1
+          }
+        },
+        {
+          "id": "JPM",
+          "name": "JPMorgan Chase (Universal Bank Benchmark)",
+          "composite_baseline": 68.12,
+          "pillars": {
+            "pillar_1_adoption": 60.86,
+            "pillar_2_product": 76.25,
+            "pillar_3_efficiency": 46.62,
+            "pillar_4_durability": 95.7
+          }
+        }
+      ],
+      "weight_sensitivity_winners": {
+        "baseline": {
+          "winner_id": "SOFI",
+          "winner_score": 66.89,
+          "runner_up_id": "HOOD",
+          "runner_up_score": 66.28,
+          "margin": 0.61
+        },
+        "adoption_heavy": {
+          "winner_id": "SOFI",
+          "winner_score": 66.73,
+          "runner_up_id": "HOOD",
+          "runner_up_score": 62.73,
+          "margin": 4.0
+        },
+        "superapp_product_heavy": {
+          "winner_id": "SOFI",
+          "winner_score": 70.24,
+          "runner_up_id": "HOOD",
+          "runner_up_score": 68.76,
+          "margin": 1.48
+        },
+        "unit_econ_heavy": {
+          "winner_id": "HOOD",
+          "winner_score": 70.92,
+          "runner_up_id": "SOFI",
+          "runner_up_score": 63.85,
+          "margin": 7.07
+        },
+        "charter_durability_heavy": {
+          "winner_id": "SOFI",
+          "winner_score": 71.38,
+          "runner_up_id": "HOOD",
+          "runner_up_score": 67.13,
+          "margin": 4.25
+        }
+      }
+    },
+    "Latin America": {
+      "baseline_eligible_winner": "NU",
+      "baseline_winner_score": 83.5,
+      "baseline_runner_up": "MELI",
+      "baseline_margin": 10.06,
+      "winner_flips_under_weight_sensitivity": false,
+      "challenger_table": [
+        {
+          "rank": 1,
+          "id": "NU",
+          "name": "Nu Holdings (Nubank)",
+          "sub_region": "Brazil / Mexico / Colombia",
+          "composite_baseline": 83.5,
+          "pillars": {
+            "pillar_1_adoption": 83.7,
+            "pillar_2_product": 81.8,
+            "pillar_3_efficiency": 85.61,
+            "pillar_4_durability": 82.7
+          },
+          "fails_d1": false,
+          "fails_d2": false,
+          "statutory_p1_p3_p4_pct": 100.0,
+          "fails_d3_now": false
+        },
+        {
+          "rank": 2,
+          "id": "MELI",
+          "name": "Mercado Libre (Mercado Pago)",
+          "sub_region": "Brazil / Mexico / Argentina",
+          "composite_baseline": 73.44,
+          "pillars": {
+            "pillar_1_adoption": 81.71,
+            "pillar_2_product": 66.25,
+            "pillar_3_efficiency": 69.79,
+            "pillar_4_durability": 74.6
+          },
+          "fails_d1": false,
+          "fails_d2": false,
+          "statutory_p1_p3_p4_pct": 100.0,
+          "fails_d3_now": false
+        },
+        {
+          "rank": 3,
+          "id": "INTR",
+          "name": "Inter & Co",
+          "sub_region": "Brazil",
+          "composite_baseline": 71.14,
+          "pillars": {
+            "pillar_1_adoption": 59.17,
+            "pillar_2_product": 80.4,
+            "pillar_3_efficiency": 64.99,
+            "pillar_4_durability": 85.2
+          },
+          "fails_d1": false,
+          "fails_d2": false,
+          "statutory_p1_p3_p4_pct": 100.0,
+          "fails_d3_now": false
+        }
+      ],
+      "incumbent_benchmarks": [
+        {
+          "id": "ITUB",
+          "name": "Itau Unibanco (Universal Bank Benchmark)",
+          "composite_baseline": 68.69,
+          "pillars": {
+            "pillar_1_adoption": 58.58,
+            "pillar_2_product": 80.35,
+            "pillar_3_efficiency": 49.14,
+            "pillar_4_durability": 93.7
+          }
+        }
+      ],
+      "weight_sensitivity_winners": {
+        "baseline": {
+          "winner_id": "NU",
+          "winner_score": 83.5,
+          "runner_up_id": "MELI",
+          "runner_up_score": 73.44,
+          "margin": 10.06
+        },
+        "adoption_heavy": {
+          "winner_id": "NU",
+          "winner_score": 83.5,
+          "runner_up_id": "MELI",
+          "runner_up_score": 74.81,
+          "margin": 8.69
+        },
+        "superapp_product_heavy": {
+          "winner_id": "NU",
+          "winner_score": 83.12,
+          "runner_up_id": "INTR",
+          "runner_up_score": 74.03,
+          "margin": 9.09
+        },
+        "unit_econ_heavy": {
+          "winner_id": "NU",
+          "winner_score": 83.88,
+          "runner_up_id": "MELI",
+          "runner_up_score": 72.43,
+          "margin": 11.45
+        },
+        "charter_durability_heavy": {
+          "winner_id": "NU",
+          "winner_score": 83.3,
+          "runner_up_id": "INTR",
+          "runner_up_score": 74.99,
+          "margin": 8.31
+        }
+      }
+    },
+    "Europe": {
+      "baseline_eligible_winner": "REVOLUT",
+      "baseline_winner_score": 80.24,
+      "baseline_runner_up": "MONZO",
+      "baseline_margin": 17.29,
+      "winner_flips_under_weight_sensitivity": false,
+      "challenger_table": [
+        {
+          "rank": 1,
+          "id": "REVOLUT",
+          "name": "Revolut Group",
+          "sub_region": "UK / EEA",
+          "composite_baseline": 80.24,
+          "pillars": {
+            "pillar_1_adoption": 72.82,
+            "pillar_2_product": 78.4,
+            "pillar_3_efficiency": 86.94,
+            "pillar_4_durability": 85.3
+          },
+          "fails_d1": false,
+          "fails_d2": false,
+          "statutory_p1_p3_p4_pct": 94.4,
+          "fails_d3_now": false
+        },
+        {
+          "rank": 2,
+          "id": "TRADE_REPUBLIC",
+          "name": "Trade Republic Bank",
+          "sub_region": "Germany / Eurozone (18 Markets)",
+          "composite_baseline": 68.37,
+          "pillars": {
+            "pillar_1_adoption": 53.38,
+            "pillar_2_product": 62.15,
+            "pillar_3_efficiency": 82.3,
+            "pillar_4_durability": 81.2
+          },
+          "fails_d1": false,
+          "fails_d2": true,
+          "statutory_p1_p3_p4_pct": 66.7,
+          "fails_d3_now": true
+        },
+        {
+          "rank": 3,
+          "id": "MONZO",
+          "name": "Monzo Bank",
+          "sub_region": "United Kingdom",
+          "composite_baseline": 62.95,
+          "pillars": {
+            "pillar_1_adoption": 58.12,
+            "pillar_2_product": 70.2,
+            "pillar_3_efficiency": 44.41,
+            "pillar_4_durability": 84.3
+          },
+          "fails_d1": false,
+          "fails_d2": false,
+          "statutory_p1_p3_p4_pct": 94.4,
+          "fails_d3_now": false
+        },
+        {
+          "rank": 4,
+          "id": "WISE",
+          "name": "Wise plc",
+          "sub_region": "UK / Europe / Global",
+          "composite_baseline": 57.13,
+          "pillars": {
+            "pillar_1_adoption": 52.45,
+            "pillar_2_product": 46.2,
+            "pillar_3_efficiency": 61.07,
+            "pillar_4_durability": 72.9
+          },
+          "fails_d1": false,
+          "fails_d2": true,
+          "statutory_p1_p3_p4_pct": 100.0,
+          "fails_d3_now": false
+        }
+      ],
+      "incumbent_benchmarks": [
+        {
+          "id": "HSBC",
+          "name": "HSBC Holdings (Universal Bank Benchmark)",
+          "composite_baseline": 62.45,
+          "pillars": {
+            "pillar_1_adoption": 44.93,
+            "pillar_2_product": 74.35,
+            "pillar_3_efficiency": 46.43,
+            "pillar_4_durability": 93.9
+          }
+        }
+      ],
+      "weight_sensitivity_winners": {
+        "baseline": {
+          "winner_id": "REVOLUT",
+          "winner_score": 80.24,
+          "runner_up_id": "MONZO",
+          "runner_up_score": 62.95,
+          "margin": 17.29
+        },
+        "adoption_heavy": {
+          "winner_id": "REVOLUT",
+          "winner_score": 79.26,
+          "runner_up_id": "MONZO",
+          "runner_up_score": 63.03,
+          "margin": 16.23
+        },
+        "superapp_product_heavy": {
+          "winner_id": "REVOLUT",
+          "winner_score": 80.37,
+          "runner_up_id": "MONZO",
+          "runner_up_score": 65.45,
+          "margin": 14.92
+        },
+        "unit_econ_heavy": {
+          "winner_id": "REVOLUT",
+          "winner_score": 82.08,
+          "runner_up_id": "MONZO",
+          "runner_up_score": 60.29,
+          "margin": 21.79
+        },
+        "charter_durability_heavy": {
+          "winner_id": "REVOLUT",
+          "winner_score": 81.75,
+          "runner_up_id": "MONZO",
+          "runner_up_score": 68.27,
+          "margin": 13.48
+        }
+      }
+    },
+    "Asia (Pan-Asia)": {
+      "baseline_eligible_winner": "KASPI",
+      "baseline_winner_score": 81.65,
+      "baseline_runner_up": "SE_MONEE",
+      "baseline_margin": 7.8,
+      "winner_flips_under_weight_sensitivity": false,
+      "challenger_table": [
+        {
+          "rank": 1,
+          "id": "KASPI",
+          "name": "Kaspi.kz (Pan-Asia Super-App)",
+          "sub_region": "Central Asia / Turkiye",
+          "composite_baseline": 81.65,
+          "pillars": {
+            "pillar_1_adoption": 69.27,
+            "pillar_2_product": 80.9,
+            "pillar_3_efficiency": 96.81,
+            "pillar_4_durability": 82.2
+          },
+          "fails_d1": false,
+          "fails_d2": false,
+          "statutory_p1_p3_p4_pct": 100.0,
+          "fails_d3_now": false
+        },
+        {
+          "rank": 2,
+          "id": "SE_MONEE",
+          "name": "Sea Limited (Monee / SeaBank / MariBank)",
+          "sub_region": "Southeast Asia (ASEAN-6 Sub-Regional Leader)",
+          "composite_baseline": 73.85,
+          "pillars": {
+            "pillar_1_adoption": 71.63,
+            "pillar_2_product": 72.3,
+            "pillar_3_efficiency": 72.47,
+            "pillar_4_durability": 80.85
+          },
+          "fails_d1": false,
+          "fails_d2": false,
+          "statutory_p1_p3_p4_pct": 88.2,
+          "fails_d3_now": false
+        },
+        {
+          "rank": 3,
+          "id": "KAKAOBANK",
+          "name": "KakaoBank",
+          "sub_region": "East Asia (South Korea)",
+          "composite_baseline": 69.36,
+          "pillars": {
+            "pillar_1_adoption": 55.66,
+            "pillar_2_product": 79.0,
+            "pillar_3_efficiency": 59.99,
+            "pillar_4_durability": 89.6
+          },
+          "fails_d1": false,
+          "fails_d2": false,
+          "statutory_p1_p3_p4_pct": 100.0,
+          "fails_d3_now": false
+        },
+        {
+          "rank": 4,
+          "id": "GRAB_FIN",
+          "name": "Grab (GXS / GXBank / GrabFin)",
+          "sub_region": "Southeast Asia (ASEAN-6)",
+          "composite_baseline": 58.23,
+          "pillars": {
+            "pillar_1_adoption": 57.47,
+            "pillar_2_product": 60.8,
+            "pillar_3_efficiency": 40.79,
+            "pillar_4_durability": 77.95
+          },
+          "fails_d1": true,
+          "fails_d2": false,
+          "statutory_p1_p3_p4_pct": 82.4,
+          "fails_d3_now": false
+        }
+      ],
+      "incumbent_benchmarks": [
+        {
+          "id": "DBS",
+          "name": "DBS Group (Digital Incumbent Benchmark)",
+          "composite_baseline": 68.28,
+          "pillars": {
+            "pillar_1_adoption": 50.05,
+            "pillar_2_product": 84.3,
+            "pillar_3_efficiency": 52.0,
+            "pillar_4_durability": 95.95
+          }
+        }
+      ],
+      "weight_sensitivity_winners": {
+        "baseline": {
+          "winner_id": "KASPI",
+          "winner_score": 81.65,
+          "runner_up_id": "SE_MONEE",
+          "runner_up_score": 73.85,
+          "margin": 7.8
+        },
+        "adoption_heavy": {
+          "winner_id": "KASPI",
+          "winner_score": 79.69,
+          "runner_up_id": "SE_MONEE",
+          "runner_up_score": 73.78,
+          "margin": 5.91
+        },
+        "superapp_product_heavy": {
+          "winner_id": "KASPI",
+          "winner_score": 82.02,
+          "runner_up_id": "SE_MONEE",
+          "runner_up_score": 73.91,
+          "margin": 8.11
+        },
+        "unit_econ_heavy": {
+          "winner_id": "KASPI",
+          "winner_score": 85.2,
+          "runner_up_id": "SE_MONEE",
+          "runner_up_score": 73.94,
+          "margin": 11.26
+        },
+        "charter_durability_heavy": {
+          "winner_id": "KASPI",
+          "winner_score": 82.28,
+          "runner_up_id": "SE_MONEE",
+          "runner_up_score": 75.62,
+          "margin": 6.66
+        }
+      }
+    }
+  },
+  "us_headline_customer_sensitivity": {
+    "description": "Scores HOOD and SOFI using exact Form 10-K Item 7 headline customer counts (HOOD 27.0M 45-day Funded Customers at $88.15/yr cost-to-serve vs SOFI 13.6M cumulative Members at $222.1/yr) rather than 30-day active MAU normalization.",
+    "HOOD_27M_funded": {
+      "composite_baseline": 69.45,
+      "composite_by_regime": {
+        "baseline": 69.45,
+        "adoption_heavy": 66.3,
+        "superapp_product_heavy": 71.03,
+        "unit_econ_heavy": 74.16,
+        "charter_durability_heavy": 69.4
+      },
+      "pillar_scores": {
+        "pillar_1_adoption": 50.6,
+        "pillar_2_product": 74.25,
+        "pillar_3_efficiency": 89.93,
+        "pillar_4_durability": 66.1
+      }
+    },
+    "SOFI_13_6M_members": {
+      "composite_baseline": 67.68,
+      "composite_by_regime": {
+        "baseline": 67.68,
+        "adoption_heavy": 67.79,
+        "superapp_product_heavy": 70.77,
+        "unit_econ_heavy": 64.38,
+        "charter_durability_heavy": 71.91
+      },
+      "pillar_scores": {
+        "pillar_1_adoption": 64.12,
+        "pillar_2_product": 79.0,
+        "pillar_3_efficiency": 47.03,
+        "pillar_4_durability": 84.7
+      }
+    }
+  },
+  "north_america_expanded_sensitivity": [
+    {
+      "id": "SCHW",
+      "name": "Charles Schwab (Wealth-Bank Benchmark)",
+      "composite_baseline": 70.19,
+      "pillars": {
+        "pillar_1_adoption": 53.11,
+        "pillar_2_product": 81.65,
+        "pillar_3_efficiency": 62.51,
+        "pillar_4_durability": 91.1
+      }
+    },
+    {
+      "id": "WEALTHSIMPLE",
+      "name": "Wealthsimple (Canada Appendix Benchmark)",
+      "composite_baseline": 69.91,
+      "pillars": {
+        "pillar_1_adoption": 53.1,
+        "pillar_2_product": 83.65,
+        "pillar_3_efficiency": 71.71,
+        "pillar_4_durability": 75.7
+      }
+    },
+    {
+      "id": "SOFI",
+      "name": "SoFi Technologies",
+      "composite_baseline": 66.89,
+      "pillars": {
+        "pillar_1_adoption": 61.46,
+        "pillar_2_product": 79.0,
+        "pillar_3_efficiency": 47.03,
+        "pillar_4_durability": 84.7
+      }
+    },
+    {
+      "id": "HOOD",
+      "name": "Robinhood Markets",
+      "composite_baseline": 66.28,
+      "pillars": {
+        "pillar_1_adoption": 44.12,
+        "pillar_2_product": 74.25,
+        "pillar_3_efficiency": 85.06,
+        "pillar_4_durability": 66.1
+      }
+    },
+    {
+      "id": "SQ",
+      "name": "Block (Cash App)",
+      "composite_baseline": 60.98,
+      "pillars": {
+        "pillar_1_adoption": 60.48,
+        "pillar_2_product": 62.45,
+        "pillar_3_efficiency": 51.36,
+        "pillar_4_durability": 71.9
+      }
+    }
+  ],
+  "global_appendix_benchmarks": [
+    {
+      "id": "CAPITEC",
+      "name": "Capitec Bank (Africa Appendix Benchmark)",
+      "sub_region": "Africa (South Africa)",
+      "composite_baseline": 71.87,
+      "pillars": {
+        "pillar_1_adoption": 62.15,
+        "pillar_2_product": 72.5,
+        "pillar_3_efficiency": 72.54,
+        "pillar_4_durability": 84.8
+      },
+      "statutory_p1_p3_p4_pct": 100.0
+    },
+    {
+      "id": "WEALTHSIMPLE",
+      "name": "Wealthsimple (Canada Appendix Benchmark)",
+      "sub_region": "North America (Canada)",
+      "composite_baseline": 69.91,
+      "pillars": {
+        "pillar_1_adoption": 53.1,
+        "pillar_2_product": 83.65,
+        "pillar_3_efficiency": 71.71,
+        "pillar_4_durability": 75.7
+      },
+      "statutory_p1_p3_p4_pct": 0.0
+    },
+    {
+      "id": "MACQUARIE_BFS",
+      "name": "Macquarie Bank BFS (Australia Appendix Benchmark)",
+      "sub_region": "Oceania (Australia)",
+      "composite_baseline": 67.41,
+      "pillars": {
+        "pillar_1_adoption": 38.58,
+        "pillar_2_product": 84.45,
+        "pillar_3_efficiency": 64.22,
+        "pillar_4_durability": 93.35
+      },
+      "statutory_p1_p3_p4_pct": 94.4
+    }
+  ],
+  "candidate_scorecards": [
+    {
+      "id": "HOOD",
+      "name": "Robinhood Markets",
+      "ticker": "NASDAQ: HOOD",
+      "continent": "North America (US Core)",
+      "sub_region": "United States",
+      "market_pool": "US",
+      "is_incumbent_benchmark": false,
+      "is_conglomerate_segment": false,
+      "filing_period": "FY2025 Form 10-K (Filed Feb 18, 2026; 27.0M 45-Day Funded / 14.8M Active)",
+      "pillar_scores": {
+        "pillar_1_adoption": 44.12,
+        "pillar_2_product": 74.25,
+        "pillar_3_efficiency": 85.06,
+        "pillar_4_durability": 66.1
+      },
+      "pillar_subcomponents": {
+        "p1_scale": 57.55,
+        "p1_home_penetration": 11.3,
+        "p1_continental_reach_pct": 5.65,
+        "p1_continental_reach_score": 22.6,
+        "p1_user_growth": 20.0,
+        "p1_youth_primary": 82.0,
+        "p3_risk_adj_cost_score": 85.24,
+        "p3_cost_to_serve_score": 70.81,
+        "p3_cost_advantage_vs_legacy_pct": 54.1,
+        "p3_rev_growth": 100.0,
+        "p3_profitability_score": 84.17
+      },
+      "composite_baseline": 66.28,
+      "composite_by_regime": {
+        "baseline": 66.28,
+        "adoption_heavy": 62.73,
+        "superapp_product_heavy": 68.76,
+        "unit_econ_heavy": 70.92,
+        "charter_durability_heavy": 67.13
+      },
+      "disqualification_check": {
+        "fails_d1_profitability": false,
+        "fails_d2_superapp_breadth": false,
+        "low_verticals_below_4": [],
+        "p1_p3_p4_verified_filing_pct": 83.3,
+        "fails_d3_statutory_70pct": false,
+        "eligible_for_crown": true
+      },
+      "key_inputs": {
+        "active_users_m": 14.8,
+        "revenue_usd_b": 4.47,
+        "net_income_usd_b": 1.88,
+        "pretax_margin_pct": 46.8,
+        "roe_pct": 20.5,
+        "risk_adj_cost_ratio_pct": 53.2,
+        "opex_ex_provisions_pct": 52.0,
+        "core_deposits_usd_b": 32.8,
+        "total_client_assets_usd_b": 322.1,
+        "annual_cost_to_serve_usd": 160.8
+      },
+      "evidence_tier_counts": {
+        "verified_filing": 15,
+        "verified_company_release": 10,
+        "calibrated_placeholder_phase2": 0
+      }
+    },
+    {
+      "id": "SOFI",
+      "name": "SoFi Technologies",
+      "ticker": "NASDAQ: SOFI",
+      "continent": "North America (US Core)",
+      "sub_region": "United States",
+      "market_pool": "US",
+      "is_incumbent_benchmark": false,
+      "is_conglomerate_segment": false,
+      "filing_period": "FY2025 Form 10-K (Consolidated GAAP Perimeter; Lending $1.85B + FinServ $1.54B)",
+      "pillar_scores": {
+        "pillar_1_adoption": 61.46,
+        "pillar_2_product": 79.0,
+        "pillar_3_efficiency": 47.03,
+        "pillar_4_durability": 84.7
+      },
+      "pillar_subcomponents": {
+        "p1_scale": 49.62,
+        "p1_home_penetration": 7.48,
+        "p1_continental_reach_pct": 3.74,
+        "p1_continental_reach_score": 14.96,
+        "p1_user_growth": 100.0,
+        "p1_youth_primary": 85.0,
+        "p3_risk_adj_cost_score": 30.34,
+        "p3_cost_to_serve_score": 54.35,
+        "p3_cost_advantage_vs_legacy_pct": 36.5,
+        "p3_rev_growth": 70.4,
+        "p3_profitability_score": 33.04
+      },
+      "composite_baseline": 66.89,
+      "composite_by_regime": {
+        "baseline": 66.89,
+        "adoption_heavy": 66.73,
+        "superapp_product_heavy": 70.24,
+        "unit_econ_heavy": 63.85,
+        "charter_durability_heavy": 71.38
+      },
+      "disqualification_check": {
+        "fails_d1_profitability": false,
+        "fails_d2_superapp_breadth": false,
+        "low_verticals_below_4": [],
+        "p1_p3_p4_verified_filing_pct": 88.9,
+        "fails_d3_statutory_70pct": false,
+        "eligible_for_crown": true
+      },
+      "key_inputs": {
+        "active_users_m": 9.8,
+        "revenue_usd_b": 3.61,
+        "net_income_usd_b": 0.481,
+        "pretax_margin_pct": 16.3,
+        "roe_pct": 7.6,
+        "risk_adj_cost_ratio_pct": 83.7,
+        "opex_ex_provisions_pct": 70.9,
+        "core_deposits_usd_b": 37.51,
+        "total_client_assets_usd_b": 37.51,
+        "annual_cost_to_serve_usd": 222.1
+      },
+      "evidence_tier_counts": {
+        "verified_filing": 18,
+        "verified_company_release": 7,
+        "calibrated_placeholder_phase2": 0
+      }
+    },
+    {
+      "id": "SQ",
+      "name": "Block (Cash App)",
+      "ticker": "NYSE: XYZ / SQ",
+      "continent": "North America (US Core)",
+      "sub_region": "United States",
+      "market_pool": "US",
+      "is_incumbent_benchmark": false,
+      "is_conglomerate_segment": true,
+      "filing_period": "FY2025 Form 10-K (Filed Feb 26, 2026; Customer Funds $4.77B; Equity $22.20B)",
+      "pillar_scores": {
+        "pillar_1_adoption": 60.48,
+        "pillar_2_product": 62.45,
+        "pillar_3_efficiency": 51.36,
+        "pillar_4_durability": 71.9
+      },
+      "pillar_subcomponents": {
+        "p1_scale": 85.37,
+        "p1_home_penetration": 45.04,
+        "p1_continental_reach_pct": 22.52,
+        "p1_continental_reach_score": 90.08,
+        "p1_user_growth": 10.0,
+        "p1_youth_primary": 79.0,
+        "p3_risk_adj_cost_score": 37.0,
+        "p3_cost_to_serve_score": 84.46,
+        "p3_cost_advantage_vs_legacy_pct": 68.6,
+        "p3_rev_growth": 34.0,
+        "p3_profitability_score": 50.0
+      },
+      "composite_baseline": 60.98,
+      "composite_by_regime": {
+        "baseline": 60.98,
+        "adoption_heavy": 61.34,
+        "superapp_product_heavy": 61.73,
+        "unit_econ_heavy": 59.51,
+        "charter_durability_heavy": 63.62
+      },
+      "disqualification_check": {
+        "fails_d1_profitability": false,
+        "fails_d2_superapp_breadth": false,
+        "low_verticals_below_4": [
+          "brokerage_margin",
+          "lending_mortgage"
+        ],
+        "p1_p3_p4_verified_filing_pct": 100.0,
+        "fails_d3_statutory_70pct": false,
+        "eligible_for_crown": true
+      },
+      "key_inputs": {
+        "active_users_m": 59.0,
+        "revenue_usd_b": 10.36,
+        "net_income_usd_b": 1.306,
+        "pretax_margin_pct": 20.0,
+        "roe_pct": null,
+        "risk_adj_cost_ratio_pct": 80.0,
+        "opex_ex_provisions_pct": 72.0,
+        "core_deposits_usd_b": 4.77,
+        "total_client_assets_usd_b": 4.77,
+        "annual_cost_to_serve_usd": 110.0
+      },
+      "evidence_tier_counts": {
+        "verified_filing": 18,
+        "verified_company_release": 6,
+        "calibrated_placeholder_phase2": 0
+      }
+    },
+    {
+      "id": "CHYM",
+      "name": "Chime Financial",
+      "ticker": "NASDAQ: CHYM",
+      "continent": "North America (US Core)",
+      "sub_region": "United States",
+      "market_pool": "US",
+      "is_incumbent_benchmark": false,
+      "is_conglomerate_segment": false,
+      "filing_period": "FY2025 Form 10-K (9.5M Active Members; $2.19B Rev; -$1.01B GAAP Loss incl. $1.07B IPO SBC)",
+      "pillar_scores": {
+        "pillar_1_adoption": 50.55,
+        "pillar_2_product": 52.85,
+        "pillar_3_efficiency": 30.62,
+        "pillar_4_durability": 65.8
+      },
+      "pillar_subcomponents": {
+        "p1_scale": 49.03,
+        "p1_home_penetration": 7.26,
+        "p1_continental_reach_pct": 3.63,
+        "p1_continental_reach_score": 14.5,
+        "p1_user_growth": 54.29,
+        "p1_youth_primary": 88.0,
+        "p3_risk_adj_cost_score": 0.0,
+        "p3_cost_to_serve_score": 60.47,
+        "p3_cost_advantage_vs_legacy_pct": 43.1,
+        "p3_rev_growth": 62.0,
+        "p3_profitability_score": 0.0
+      },
+      "composite_baseline": 49.19,
+      "composite_by_regime": {
+        "baseline": 49.19,
+        "adoption_heavy": 50.07,
+        "superapp_product_heavy": 50.53,
+        "unit_econ_heavy": 46.09,
+        "charter_durability_heavy": 53.12
+      },
+      "disqualification_check": {
+        "fails_d1_profitability": true,
+        "fails_d2_superapp_breadth": true,
+        "low_verticals_below_4": [
+          "brokerage_wealth_retirement",
+          "brokerage_margin",
+          "lending_mortgage"
+        ],
+        "p1_p3_p4_verified_filing_pct": 88.9,
+        "fails_d3_statutory_70pct": false,
+        "eligible_for_crown": false
+      },
+      "key_inputs": {
+        "active_users_m": 9.5,
+        "revenue_usd_b": 2.19,
+        "net_income_usd_b": -1.01,
+        "pretax_margin_pct": -46.1,
+        "roe_pct": -58.0,
+        "risk_adj_cost_ratio_pct": 146.1,
+        "opex_ex_provisions_pct": 135.3,
+        "core_deposits_usd_b": 11.8,
+        "total_client_assets_usd_b": 11.8,
+        "annual_cost_to_serve_usd": 199.3
+      },
+      "evidence_tier_counts": {
+        "verified_filing": 16,
+        "verified_company_release": 9,
+        "calibrated_placeholder_phase2": 0
+      }
+    },
+    {
+      "id": "SCHW",
+      "name": "Charles Schwab (Wealth-Bank Benchmark)",
+      "ticker": "NYSE: SCHW",
+      "continent": "North America (US Core)",
+      "sub_region": "United States",
+      "market_pool": "US",
+      "is_incumbent_benchmark": true,
+      "is_conglomerate_segment": false,
+      "filing_period": "FY2025 Form 10-K (Digital Wealth-Bank Incumbent Benchmark)",
+      "pillar_scores": {
+        "pillar_1_adoption": 53.11,
+        "pillar_2_product": 81.65,
+        "pillar_3_efficiency": 62.51,
+        "pillar_4_durability": 91.1
+      },
+      "pillar_subcomponents": {
+        "p1_scale": 75.74,
+        "p1_home_penetration": 28.1,
+        "p1_continental_reach_pct": 14.05,
+        "p1_continental_reach_score": 56.18,
+        "p1_user_growth": 18.57,
+        "p1_youth_primary": 76.0,
+        "p3_risk_adj_cost_score": 78.4,
+        "p3_cost_to_serve_score": 61.63,
+        "p3_cost_advantage_vs_legacy_pct": 44.3,
+        "p3_rev_growth": 32.0,
+        "p3_profitability_score": 78.0
+      },
+      "composite_baseline": 70.19,
+      "composite_by_regime": {
+        "baseline": 70.19,
+        "adoption_heavy": 68.3,
+        "superapp_product_heavy": 74.0,
+        "unit_econ_heavy": 70.18,
+        "charter_durability_heavy": 75.89
+      },
+      "disqualification_check": {
+        "fails_d1_profitability": false,
+        "fails_d2_superapp_breadth": false,
+        "low_verticals_below_4": [],
+        "p1_p3_p4_verified_filing_pct": 100.0,
+        "fails_d3_statutory_70pct": false,
+        "eligible_for_crown": true
+      },
+      "key_inputs": {
+        "active_users_m": 36.8,
+        "revenue_usd_b": 22.8,
+        "net_income_usd_b": 7.4,
+        "pretax_margin_pct": 43.0,
+        "roe_pct": 16.8,
+        "risk_adj_cost_ratio_pct": 57.0,
+        "opex_ex_provisions_pct": 56.5,
+        "core_deposits_usd_b": 260.0,
+        "total_client_assets_usd_b": 10300.0,
+        "annual_cost_to_serve_usd": 195.0
+      },
+      "evidence_tier_counts": {
+        "verified_filing": 18,
+        "verified_company_release": 7,
+        "calibrated_placeholder_phase2": 0
+      }
+    },
+    {
+      "id": "JPM",
+      "name": "JPMorgan Chase (Universal Bank Benchmark)",
+      "ticker": "NYSE: JPM",
+      "continent": "North America (US Core)",
+      "sub_region": "United States",
+      "market_pool": "US",
+      "is_incumbent_benchmark": true,
+      "is_conglomerate_segment": false,
+      "filing_period": "FY2025 Form 10-K",
+      "pillar_scores": {
+        "pillar_1_adoption": 60.86,
+        "pillar_2_product": 76.25,
+        "pillar_3_efficiency": 46.62,
+        "pillar_4_durability": 95.7
+      },
+      "pillar_subcomponents": {
+        "p1_scale": 85.02,
+        "p1_home_penetration": 44.28,
+        "p1_continental_reach_pct": 22.14,
+        "p1_continental_reach_score": 88.55,
+        "p1_user_growth": 20.0,
+        "p1_youth_primary": 72.0,
+        "p3_risk_adj_cost_score": 75.16,
+        "p3_cost_to_serve_score": 20.0,
+        "p3_cost_advantage_vs_legacy_pct": 0.0,
+        "p3_rev_growth": 13.0,
+        "p3_profitability_score": 78.33
+      },
+      "composite_baseline": 68.12,
+      "composite_by_regime": {
+        "baseline": 68.12,
+        "adoption_heavy": 68.06,
+        "superapp_product_heavy": 71.14,
+        "unit_econ_heavy": 65.21,
+        "charter_durability_heavy": 75.03
+      },
+      "disqualification_check": {
+        "fails_d1_profitability": false,
+        "fails_d2_superapp_breadth": false,
+        "low_verticals_below_4": [],
+        "p1_p3_p4_verified_filing_pct": 100.0,
+        "fails_d3_statutory_70pct": false,
+        "eligible_for_crown": true
+      },
+      "key_inputs": {
+        "active_users_m": 58.0,
+        "revenue_usd_b": 185.6,
+        "net_income_usd_b": 58.0,
+        "pretax_margin_pct": 41.2,
+        "roe_pct": 17.0,
+        "risk_adj_cost_ratio_pct": 58.8,
+        "opex_ex_provisions_pct": 51.5,
+        "core_deposits_usd_b": 1080.0,
+        "total_client_assets_usd_b": 2180.0,
+        "annual_cost_to_serve_usd": 350.0
+      },
+      "evidence_tier_counts": {
+        "verified_filing": 20,
+        "verified_company_release": 5,
+        "calibrated_placeholder_phase2": 0
+      }
+    },
+    {
+      "id": "NU",
+      "name": "Nu Holdings (Nubank)",
+      "ticker": "NYSE: NU",
+      "continent": "Latin America",
+      "sub_region": "Brazil / Mexico / Colombia",
+      "market_pool": "LATAM_CORE",
+      "is_incumbent_benchmark": false,
+      "is_conglomerate_segment": false,
+      "filing_period": "FY2025 Form 20-F (Strict IFRS; 6.6% 90+ NPL; Mexico CNBV Apr 2025)",
+      "pillar_scores": {
+        "pillar_1_adoption": 83.7,
+        "pillar_2_product": 81.8,
+        "pillar_3_efficiency": 85.61,
+        "pillar_4_durability": 82.7
+      },
+      "pillar_subcomponents": {
+        "p1_scale": 97.96,
+        "p1_home_penetration": 100.0,
+        "p1_continental_reach_pct": 35.76,
+        "p1_continental_reach_score": 100.0,
+        "p1_user_growth": 42.86,
+        "p1_youth_primary": 94.0,
+        "p3_risk_adj_cost_score": 70.3,
+        "p3_cost_to_serve_score": 100.0,
+        "p3_cost_advantage_vs_legacy_pct": 92.0,
+        "p3_rev_growth": 74.0,
+        "p3_profitability_score": 98.12
+      },
+      "composite_baseline": 83.5,
+      "composite_by_regime": {
+        "baseline": 83.5,
+        "adoption_heavy": 83.5,
+        "superapp_product_heavy": 83.12,
+        "unit_econ_heavy": 83.88,
+        "charter_durability_heavy": 83.3
+      },
+      "disqualification_check": {
+        "fails_d1_profitability": false,
+        "fails_d2_superapp_breadth": false,
+        "low_verticals_below_4": [],
+        "p1_p3_p4_verified_filing_pct": 100.0,
+        "fails_d3_statutory_70pct": false,
+        "eligible_for_crown": true
+      },
+      "key_inputs": {
+        "active_users_m": 108.7,
+        "revenue_usd_b": 15.78,
+        "net_income_usd_b": 2.87,
+        "pretax_margin_pct": 38.5,
+        "roe_pct": 30.0,
+        "risk_adj_cost_ratio_pct": 61.5,
+        "opex_ex_provisions_pct": 22.0,
+        "core_deposits_usd_b": 41.9,
+        "total_client_assets_usd_b": 41.9,
+        "annual_cost_to_serve_usd": 9.6
+      },
+      "evidence_tier_counts": {
+        "verified_filing": 19,
+        "verified_company_release": 6,
+        "calibrated_placeholder_phase2": 0
+      }
+    },
+    {
+      "id": "MELI",
+      "name": "Mercado Libre (Mercado Pago)",
+      "ticker": "NASDAQ: MELI",
+      "continent": "Latin America",
+      "sub_region": "Brazil / Mexico / Argentina",
+      "market_pool": "LATAM_CORE",
+      "is_incumbent_benchmark": false,
+      "is_conglomerate_segment": true,
+      "filing_period": "FY2025 Form 10-K ($28.9B Group Rev; $3.201B Group OpInc; $18.8B Mercado Pago AUM)",
+      "pillar_scores": {
+        "pillar_1_adoption": 81.71,
+        "pillar_2_product": 66.25,
+        "pillar_3_efficiency": 69.79,
+        "pillar_4_durability": 74.6
+      },
+      "pillar_subcomponents": {
+        "p1_scale": 89.46,
+        "p1_home_penetration": 48.0,
+        "p1_continental_reach_pct": 23.68,
+        "p1_continental_reach_score": 94.74,
+        "p1_user_growth": 80.0,
+        "p1_youth_primary": 86.0,
+        "p3_risk_adj_cost_score": 45.1,
+        "p3_cost_to_serve_score": 94.81,
+        "p3_cost_advantage_vs_legacy_pct": 79.6,
+        "p3_rev_growth": 78.0,
+        "p3_profitability_score": 61.25
+      },
+      "composite_baseline": 73.44,
+      "composite_by_regime": {
+        "baseline": 73.44,
+        "adoption_heavy": 74.81,
+        "superapp_product_heavy": 71.72,
+        "unit_econ_heavy": 72.43,
+        "charter_durability_heavy": 73.39
+      },
+      "disqualification_check": {
+        "fails_d1_profitability": false,
+        "fails_d2_superapp_breadth": false,
+        "low_verticals_below_4": [
+          "brokerage_margin",
+          "lending_mortgage"
+        ],
+        "p1_p3_p4_verified_filing_pct": 100.0,
+        "fails_d3_statutory_70pct": false,
+        "eligible_for_crown": true
+      },
+      "key_inputs": {
+        "active_users_m": 72.0,
+        "revenue_usd_b": 12.14,
+        "net_income_usd_b": 1.91,
+        "pretax_margin_pct": 24.5,
+        "roe_pct": null,
+        "risk_adj_cost_ratio_pct": 75.5,
+        "opex_ex_provisions_pct": 48.2,
+        "core_deposits_usd_b": 18.8,
+        "total_client_assets_usd_b": 18.8,
+        "annual_cost_to_serve_usd": 24.5
+      },
+      "evidence_tier_counts": {
+        "verified_filing": 18,
+        "verified_company_release": 6,
+        "calibrated_placeholder_phase2": 0
+      }
+    },
+    {
+      "id": "INTR",
+      "name": "Inter & Co",
+      "ticker": "NASDAQ: INTR",
+      "continent": "Latin America",
+      "sub_region": "Brazil",
+      "market_pool": "LATAM_CORE",
+      "is_incumbent_benchmark": false,
+      "is_conglomerate_segment": false,
+      "filing_period": "FY2025 Annual Results / Form 20-F",
+      "pillar_scores": {
+        "pillar_1_adoption": 59.17,
+        "pillar_2_product": 80.4,
+        "pillar_3_efficiency": 64.99,
+        "pillar_4_durability": 85.2
+      },
+      "pillar_subcomponents": {
+        "p1_scale": 67.94,
+        "p1_home_penetration": 30.3,
+        "p1_continental_reach_pct": 8.22,
+        "p1_continental_reach_score": 32.89,
+        "p1_user_growth": 61.14,
+        "p1_youth_primary": 76.0,
+        "p3_risk_adj_cost_score": 47.8,
+        "p3_cost_to_serve_score": 90.5,
+        "p3_cost_advantage_vs_legacy_pct": 75.0,
+        "p3_rev_growth": 64.0,
+        "p3_profitability_score": 57.67
+      },
+      "composite_baseline": 71.14,
+      "composite_by_regime": {
+        "baseline": 71.14,
+        "adoption_heavy": 69.79,
+        "superapp_product_heavy": 74.03,
+        "unit_econ_heavy": 70.95,
+        "charter_durability_heavy": 74.99
+      },
+      "disqualification_check": {
+        "fails_d1_profitability": false,
+        "fails_d2_superapp_breadth": false,
+        "low_verticals_below_4": [],
+        "p1_p3_p4_verified_filing_pct": 100.0,
+        "fails_d3_statutory_70pct": false,
+        "eligible_for_crown": true
+      },
+      "key_inputs": {
+        "active_users_m": 25.0,
+        "revenue_usd_b": 1.65,
+        "net_income_usd_b": 0.23,
+        "pretax_margin_pct": 26.0,
+        "roe_pct": 15.1,
+        "risk_adj_cost_ratio_pct": 74.0,
+        "opex_ex_provisions_pct": 45.5,
+        "core_deposits_usd_b": 10.2,
+        "total_client_assets_usd_b": 31.79,
+        "annual_cost_to_serve_usd": 30.0
+      },
+      "evidence_tier_counts": {
+        "verified_filing": 20,
+        "verified_company_release": 5,
+        "calibrated_placeholder_phase2": 0
+      }
+    },
+    {
+      "id": "ITUB",
+      "name": "Itau Unibanco (Universal Bank Benchmark)",
+      "ticker": "NYSE: ITUB",
+      "continent": "Latin America",
+      "sub_region": "Brazil / LatAm",
+      "market_pool": "LATAM_CORE",
+      "is_incumbent_benchmark": true,
+      "is_conglomerate_segment": false,
+      "filing_period": "FY2025 Form 20-F / Annual Results",
+      "pillar_scores": {
+        "pillar_1_adoption": 58.58,
+        "pillar_2_product": 80.35,
+        "pillar_3_efficiency": 49.14,
+        "pillar_4_durability": 93.7
+      },
+      "pillar_subcomponents": {
+        "p1_scale": 85.02,
+        "p1_home_penetration": 70.3,
+        "p1_continental_reach_pct": 19.08,
+        "p1_continental_reach_score": 76.32,
+        "p1_user_growth": 10.0,
+        "p1_youth_primary": 66.0,
+        "p3_risk_adj_cost_score": 69.4,
+        "p3_cost_to_serve_score": 20.0,
+        "p3_cost_advantage_vs_legacy_pct": 0.0,
+        "p3_rev_growth": 19.0,
+        "p3_profitability_score": 88.17
+      },
+      "composite_baseline": 68.69,
+      "composite_by_regime": {
+        "baseline": 68.69,
+        "adoption_heavy": 68.07,
+        "superapp_product_heavy": 72.42,
+        "unit_econ_heavy": 66.18,
+        "charter_durability_heavy": 75.09
+      },
+      "disqualification_check": {
+        "fails_d1_profitability": false,
+        "fails_d2_superapp_breadth": false,
+        "low_verticals_below_4": [],
+        "p1_p3_p4_verified_filing_pct": 100.0,
+        "fails_d3_statutory_70pct": false,
+        "eligible_for_crown": true
+      },
+      "key_inputs": {
+        "active_users_m": 58.0,
+        "revenue_usd_b": 31.0,
+        "net_income_usd_b": 8.28,
+        "pretax_margin_pct": 38.0,
+        "roe_pct": 24.4,
+        "risk_adj_cost_ratio_pct": 62.0,
+        "opex_ex_provisions_pct": 38.9,
+        "core_deposits_usd_b": 185.0,
+        "total_client_assets_usd_b": 420.0,
+        "annual_cost_to_serve_usd": 120.0
+      },
+      "evidence_tier_counts": {
+        "verified_filing": 20,
+        "verified_company_release": 5,
+        "calibrated_placeholder_phase2": 0
+      }
+    },
+    {
+      "id": "REVOLUT",
+      "name": "Revolut Group",
+      "ticker": "Private (UK Companies House Audited IFRS)",
+      "continent": "Europe",
+      "sub_region": "UK / EEA",
+      "market_pool": "EUROPE_CORE",
+      "is_incumbent_benchmark": false,
+      "is_conglomerate_segment": false,
+      "filing_period": "FY2025 Annual Report (GBP 36.1B Customer Deposits; GBP 50.2B Total Balances) + Mar 2026 UK PRA License",
+      "pillar_scores": {
+        "pillar_1_adoption": 72.82,
+        "pillar_2_product": 78.4,
+        "pillar_3_efficiency": 86.94,
+        "pillar_4_durability": 85.3
+      },
+      "pillar_subcomponents": {
+        "p1_scale": 76.39,
+        "p1_home_penetration": 37.0,
+        "p1_continental_reach_pct": 11.34,
+        "p1_continental_reach_score": 45.37,
+        "p1_user_growth": 85.71,
+        "p1_youth_primary": 88.0,
+        "p3_risk_adj_cost_score": 69.22,
+        "p3_cost_to_serve_score": 89.16,
+        "p3_cost_advantage_vs_legacy_pct": 73.6,
+        "p3_rev_growth": 92.0,
+        "p3_profitability_score": 97.38
+      },
+      "composite_baseline": 80.24,
+      "composite_by_regime": {
+        "baseline": 80.24,
+        "adoption_heavy": 79.26,
+        "superapp_product_heavy": 80.37,
+        "unit_econ_heavy": 82.08,
+        "charter_durability_heavy": 81.75
+      },
+      "disqualification_check": {
+        "fails_d1_profitability": false,
+        "fails_d2_superapp_breadth": false,
+        "low_verticals_below_4": [],
+        "p1_p3_p4_verified_filing_pct": 94.4,
+        "fails_d3_statutory_70pct": false,
+        "eligible_for_crown": true
+      },
+      "key_inputs": {
+        "active_users_m": 38.0,
+        "revenue_usd_b": 5.96,
+        "net_income_usd_b": 1.72,
+        "pretax_margin_pct": 37.9,
+        "roe_pct": 35.0,
+        "risk_adj_cost_ratio_pct": 62.1,
+        "opex_ex_provisions_pct": 40.0,
+        "core_deposits_usd_b": 48.55,
+        "total_client_assets_usd_b": 67.52,
+        "annual_cost_to_serve_usd": 74.0
+      },
+      "evidence_tier_counts": {
+        "verified_filing": 18,
+        "verified_company_release": 7,
+        "calibrated_placeholder_phase2": 0
+      }
+    },
+    {
+      "id": "TRADE_REPUBLIC",
+      "name": "Trade Republic Bank",
+      "ticker": "Private (Germany Bundesanzeiger Audited)",
+      "continent": "Europe",
+      "sub_region": "Germany / Eurozone (18 Markets)",
+      "market_pool": "EUROPE_CORE",
+      "is_incumbent_benchmark": false,
+      "is_conglomerate_segment": false,
+      "filing_period": "FY2025 Bundesanzeiger Actuals (Ended Sep 2025) + Jul 2026 Post-PFOF Shift",
+      "pillar_scores": {
+        "pillar_1_adoption": 53.38,
+        "pillar_2_product": 62.15,
+        "pillar_3_efficiency": 82.3,
+        "pillar_4_durability": 81.2
+      },
+      "pillar_subcomponents": {
+        "p1_scale": 45.82,
+        "p1_home_penetration": 17.0,
+        "p1_continental_reach_pct": 2.39,
+        "p1_continental_reach_score": 9.55,
+        "p1_user_growth": 71.43,
+        "p1_youth_primary": 83.0,
+        "p3_risk_adj_cost_score": 73.0,
+        "p3_cost_to_serve_score": 93.52,
+        "p3_cost_advantage_vs_legacy_pct": 78.2,
+        "p3_rev_growth": 76.0,
+        "p3_profitability_score": 86.67
+      },
+      "composite_baseline": 68.37,
+      "composite_by_regime": {
+        "baseline": 68.37,
+        "adoption_heavy": 66.48,
+        "superapp_product_heavy": 68.24,
+        "unit_econ_heavy": 72.26,
+        "charter_durability_heavy": 72.05
+      },
+      "disqualification_check": {
+        "fails_d1_profitability": false,
+        "fails_d2_superapp_breadth": true,
+        "low_verticals_below_4": [
+          "consumer_credit",
+          "brokerage_margin",
+          "lending_mortgage"
+        ],
+        "p1_p3_p4_verified_filing_pct": 66.7,
+        "fails_d3_statutory_70pct": true,
+        "eligible_for_crown": false
+      },
+      "key_inputs": {
+        "active_users_m": 8.0,
+        "revenue_usd_b": 0.814,
+        "net_income_usd_b": 0.251,
+        "pretax_margin_pct": 40.0,
+        "roe_pct": 22.0,
+        "risk_adj_cost_ratio_pct": 60.0,
+        "opex_ex_provisions_pct": 55.7,
+        "core_deposits_usd_b": 37.8,
+        "total_client_assets_usd_b": 162.0,
+        "annual_cost_to_serve_usd": 61.0
+      },
+      "evidence_tier_counts": {
+        "verified_filing": 12,
+        "verified_company_release": 13,
+        "calibrated_placeholder_phase2": 0
+      }
+    },
+    {
+      "id": "MONZO",
+      "name": "Monzo Bank",
+      "ticker": "Private (UK Companies House Audited IFRS)",
+      "continent": "Europe",
+      "sub_region": "United Kingdom",
+      "market_pool": "EUROPE_CORE",
+      "is_incumbent_benchmark": false,
+      "is_conglomerate_segment": false,
+      "filing_period": "FY2026 Annual Report (Ended March 2026)",
+      "pillar_scores": {
+        "pillar_1_adoption": 58.12,
+        "pillar_2_product": 70.2,
+        "pillar_3_efficiency": 44.41,
+        "pillar_4_durability": 84.3
+      },
+      "pillar_subcomponents": {
+        "p1_scale": 50.74,
+        "p1_home_penetration": 38.52,
+        "p1_continental_reach_pct": 3.1,
+        "p1_continental_reach_score": 12.42,
+        "p1_user_growth": 70.29,
+        "p1_youth_primary": 86.0,
+        "p3_risk_adj_cost_score": 19.36,
+        "p3_cost_to_serve_score": 49.21,
+        "p3_cost_advantage_vs_legacy_pct": 31.1,
+        "p3_rev_growth": 78.0,
+        "p3_profitability_score": 31.08
+      },
+      "composite_baseline": 62.95,
+      "composite_by_regime": {
+        "baseline": 62.95,
+        "adoption_heavy": 63.03,
+        "superapp_product_heavy": 65.45,
+        "unit_econ_heavy": 60.29,
+        "charter_durability_heavy": 68.27
+      },
+      "disqualification_check": {
+        "fails_d1_profitability": false,
+        "fails_d2_superapp_breadth": false,
+        "low_verticals_below_4": [
+          "brokerage_margin"
+        ],
+        "p1_p3_p4_verified_filing_pct": 94.4,
+        "fails_d3_statutory_70pct": false,
+        "eligible_for_crown": true
+      },
+      "key_inputs": {
+        "active_users_m": 10.4,
+        "revenue_usd_b": 2.24,
+        "net_income_usd_b": 0.115,
+        "pretax_margin_pct": 10.2,
+        "roe_pct": 11.0,
+        "risk_adj_cost_ratio_pct": 89.8,
+        "opex_ex_provisions_pct": 76.0,
+        "core_deposits_usd_b": 34.57,
+        "total_client_assets_usd_b": 36.5,
+        "annual_cost_to_serve_usd": 193.0
+      },
+      "evidence_tier_counts": {
+        "verified_filing": 18,
+        "verified_company_release": 7,
+        "calibrated_placeholder_phase2": 0
+      }
+    },
+    {
+      "id": "WISE",
+      "name": "Wise plc",
+      "ticker": "LSE: WISE / US Dual-Listed",
+      "continent": "Europe",
+      "sub_region": "UK / Europe / Global",
+      "market_pool": "EUROPE_CORE",
+      "is_incumbent_benchmark": false,
+      "is_conglomerate_segment": false,
+      "filing_period": "FY2026 Annual Report (Ended March 31, 2026)",
+      "pillar_scores": {
+        "pillar_1_adoption": 52.45,
+        "pillar_2_product": 46.2,
+        "pillar_3_efficiency": 61.07,
+        "pillar_4_durability": 72.9
+      },
+      "pillar_subcomponents": {
+        "p1_scale": 62.47,
+        "p1_home_penetration": 16.0,
+        "p1_continental_reach_pct": 5.67,
+        "p1_continental_reach_score": 22.69,
+        "p1_user_growth": 60.0,
+        "p1_youth_primary": 68.0,
+        "p3_risk_adj_cost_score": 48.52,
+        "p3_cost_to_serve_score": 81.44,
+        "p3_cost_advantage_vs_legacy_pct": 65.4,
+        "p3_rev_growth": 38.0,
+        "p3_profitability_score": 76.33
+      },
+      "composite_baseline": 57.13,
+      "composite_by_regime": {
+        "baseline": 57.13,
+        "adoption_heavy": 57.02,
+        "superapp_product_heavy": 55.76,
+        "unit_econ_heavy": 58.74,
+        "charter_durability_heavy": 61.1
+      },
+      "disqualification_check": {
+        "fails_d1_profitability": false,
+        "fails_d2_superapp_breadth": true,
+        "low_verticals_below_4": [
+          "brokerage_wealth_retirement",
+          "consumer_credit",
+          "brokerage_margin",
+          "lending_mortgage"
+        ],
+        "p1_p3_p4_verified_filing_pct": 100.0,
+        "fails_d3_statutory_70pct": false,
+        "eligible_for_crown": false
+      },
+      "key_inputs": {
+        "active_users_m": 19.0,
+        "revenue_usd_b": 2.503,
+        "net_income_usd_b": 0.495,
+        "pretax_margin_pct": 26.4,
+        "roe_pct": 26.0,
+        "risk_adj_cost_ratio_pct": 73.6,
+        "opex_ex_provisions_pct": 64.0,
+        "core_deposits_usd_b": 39.0,
+        "total_client_assets_usd_b": 39.0,
+        "annual_cost_to_serve_usd": 97.0
+      },
+      "evidence_tier_counts": {
+        "verified_filing": 19,
+        "verified_company_release": 6,
+        "calibrated_placeholder_phase2": 0
+      }
+    },
+    {
+      "id": "HSBC",
+      "name": "HSBC Holdings (Universal Bank Benchmark)",
+      "ticker": "NYSE: HSBC / LSE: HSBA",
+      "continent": "Europe",
+      "sub_region": "UK / Europe / Global",
+      "market_pool": "EUROPE_CORE",
+      "is_incumbent_benchmark": true,
+      "is_conglomerate_segment": false,
+      "filing_period": "FY2025 Annual Report / Form 20-F",
+      "pillar_scores": {
+        "pillar_1_adoption": 44.93,
+        "pillar_2_product": 74.35,
+        "pillar_3_efficiency": 46.43,
+        "pillar_4_durability": 93.9
+      },
+      "pillar_subcomponents": {
+        "p1_scale": 72.91,
+        "p1_home_penetration": 48.0,
+        "p1_continental_reach_pct": 9.55,
+        "p1_continental_reach_score": 38.21,
+        "p1_user_growth": 5.71,
+        "p1_youth_primary": 58.0,
+        "p3_risk_adj_cost_score": 87.22,
+        "p3_cost_to_serve_score": 20.0,
+        "p3_cost_advantage_vs_legacy_pct": 0.0,
+        "p3_rev_growth": 6.0,
+        "p3_profitability_score": 72.5
+      },
+      "composite_baseline": 62.45,
+      "composite_by_regime": {
+        "baseline": 62.45,
+        "adoption_heavy": 60.91,
+        "superapp_product_heavy": 66.79,
+        "unit_econ_heavy": 61.21,
+        "charter_durability_heavy": 70.7
+      },
+      "disqualification_check": {
+        "fails_d1_profitability": false,
+        "fails_d2_superapp_breadth": false,
+        "low_verticals_below_4": [],
+        "p1_p3_p4_verified_filing_pct": 94.4,
+        "fails_d3_statutory_70pct": false,
+        "eligible_for_crown": true
+      },
+      "key_inputs": {
+        "active_users_m": 32.0,
+        "revenue_usd_b": 65.5,
+        "net_income_usd_b": 23.0,
+        "pretax_margin_pct": 47.9,
+        "roe_pct": 13.5,
+        "risk_adj_cost_ratio_pct": 52.1,
+        "opex_ex_provisions_pct": 46.5,
+        "core_deposits_usd_b": 1650.0,
+        "total_client_assets_usd_b": 2450.0,
+        "annual_cost_to_serve_usd": 280.0
+      },
+      "evidence_tier_counts": {
+        "verified_filing": 18,
+        "verified_company_release": 7,
+        "calibrated_placeholder_phase2": 0
+      }
+    },
+    {
+      "id": "KASPI",
+      "name": "Kaspi.kz (Pan-Asia Super-App)",
+      "ticker": "NASDAQ: KSPI (SEC Form 20-F)",
+      "continent": "Asia (Pan-Asia)",
+      "sub_region": "Central Asia / Turkiye",
+      "market_pool": "KZ_TR",
+      "is_incumbent_benchmark": false,
+      "is_conglomerate_segment": false,
+      "filing_period": "FY2025 Form 20-F (Filed Mar 16, 2026; KZT 4,043B Rev; KZT 2,238B OpInc = 55.35% Margin)",
+      "pillar_scores": {
+        "pillar_1_adoption": 69.27,
+        "pillar_2_product": 80.9,
+        "pillar_3_efficiency": 96.81,
+        "pillar_4_durability": 82.2
+      },
+      "pillar_subcomponents": {
+        "p1_scale": 69.85,
+        "p1_home_penetration": 100.0,
+        "p1_continental_reach_pct": 4.89,
+        "p1_continental_reach_score": 19.57,
+        "p1_user_growth": 51.43,
+        "p1_youth_primary": 96.0,
+        "p3_risk_adj_cost_score": 100.0,
+        "p3_cost_to_serve_score": 87.24,
+        "p3_cost_advantage_vs_legacy_pct": 71.5,
+        "p3_rev_growth": 100.0,
+        "p3_profitability_score": 100.0
+      },
+      "composite_baseline": 81.65,
+      "composite_by_regime": {
+        "baseline": 81.65,
+        "adoption_heavy": 79.69,
+        "superapp_product_heavy": 82.02,
+        "unit_econ_heavy": 85.2,
+        "charter_durability_heavy": 82.28
+      },
+      "disqualification_check": {
+        "fails_d1_profitability": false,
+        "fails_d2_superapp_breadth": false,
+        "low_verticals_below_4": [
+          "brokerage_margin"
+        ],
+        "p1_p3_p4_verified_filing_pct": 100.0,
+        "fails_d3_statutory_70pct": false,
+        "eligible_for_crown": true
+      },
+      "key_inputs": {
+        "active_users_m": 27.5,
+        "revenue_usd_b": 8.0,
+        "net_income_usd_b": 2.11,
+        "pretax_margin_pct": 55.35,
+        "roe_pct": 41.0,
+        "risk_adj_cost_ratio_pct": 44.65,
+        "opex_ex_provisions_pct": 32.0,
+        "core_deposits_usd_b": 13.2,
+        "total_client_assets_usd_b": 13.2,
+        "annual_cost_to_serve_usd": 24.2
+      },
+      "evidence_tier_counts": {
+        "verified_filing": 23,
+        "verified_company_release": 2,
+        "calibrated_placeholder_phase2": 0
+      }
+    },
+    {
+      "id": "SE_MONEE",
+      "name": "Sea Limited (Monee / SeaBank / MariBank)",
+      "ticker": "NYSE: SE (SEC Form 20-F)",
+      "continent": "Asia (Pan-Asia)",
+      "sub_region": "Southeast Asia (ASEAN-6 Sub-Regional Leader)",
+      "market_pool": "ASEAN_6",
+      "is_incumbent_benchmark": false,
+      "is_conglomerate_segment": true,
+      "filing_period": "FY2025 Form 20-F (Filed Apr 17, 2026; Monee Rev $3.793B, GAAP OpInc $0.973B, Deposits Payable $3.80B)",
+      "pillar_scores": {
+        "pillar_1_adoption": 71.63,
+        "pillar_2_product": 72.3,
+        "pillar_3_efficiency": 72.47,
+        "pillar_4_durability": 80.85
+      },
+      "pillar_subcomponents": {
+        "p1_scale": 80.28,
+        "p1_home_penetration": 20.9,
+        "p1_continental_reach_pct": 8.19,
+        "p1_continental_reach_score": 32.74,
+        "p1_user_growth": 91.43,
+        "p1_youth_primary": 88.0,
+        "p3_risk_adj_cost_score": 47.17,
+        "p3_cost_to_serve_score": 78.58,
+        "p3_cost_advantage_vs_legacy_pct": 62.3,
+        "p3_rev_growth": 100.0,
+        "p3_profitability_score": 64.12
+      },
+      "composite_baseline": 73.85,
+      "composite_by_regime": {
+        "baseline": 73.85,
+        "adoption_heavy": 73.78,
+        "superapp_product_heavy": 73.91,
+        "unit_econ_heavy": 73.94,
+        "charter_durability_heavy": 75.62
+      },
+      "disqualification_check": {
+        "fails_d1_profitability": false,
+        "fails_d2_superapp_breadth": false,
+        "low_verticals_below_4": [
+          "brokerage_margin",
+          "lending_mortgage"
+        ],
+        "p1_p3_p4_verified_filing_pct": 88.2,
+        "fails_d3_statutory_70pct": false,
+        "eligible_for_crown": true
+      },
+      "key_inputs": {
+        "active_users_m": 46.0,
+        "revenue_usd_b": 3.793,
+        "net_income_usd_b": 0.778,
+        "pretax_margin_pct": 25.65,
+        "roe_pct": null,
+        "risk_adj_cost_ratio_pct": 74.35,
+        "opex_ex_provisions_pct": 43.5,
+        "core_deposits_usd_b": 3.8,
+        "total_client_assets_usd_b": 3.8,
+        "annual_cost_to_serve_usd": 35.8
+      },
+      "evidence_tier_counts": {
+        "verified_filing": 16,
+        "verified_company_release": 8,
+        "calibrated_placeholder_phase2": 0
+      }
+    },
+    {
+      "id": "KAKAOBANK",
+      "name": "KakaoBank",
+      "ticker": "KRX: 323410",
+      "continent": "Asia (Pan-Asia)",
+      "sub_region": "East Asia (South Korea)",
+      "market_pool": "SOUTH_KOREA",
+      "is_incumbent_benchmark": false,
+      "is_conglomerate_segment": false,
+      "filing_period": "FY2025 Annual Results (KRX Audited IFRS)",
+      "pillar_scores": {
+        "pillar_1_adoption": 55.66,
+        "pillar_2_product": 79.0,
+        "pillar_3_efficiency": 59.99,
+        "pillar_4_durability": 89.6
+      },
+      "pillar_subcomponents": {
+        "p1_scale": 63.48,
+        "p1_home_penetration": 90.9,
+        "p1_continental_reach_pct": 3.56,
+        "p1_continental_reach_score": 14.23,
+        "p1_user_growth": 20.57,
+        "p1_youth_primary": 86.0,
+        "p3_risk_adj_cost_score": 65.8,
+        "p3_cost_to_serve_score": 88.49,
+        "p3_cost_advantage_vs_legacy_pct": 72.9,
+        "p3_rev_growth": 28.0,
+        "p3_profitability_score": 57.67
+      },
+      "composite_baseline": 69.36,
+      "composite_by_regime": {
+        "baseline": 69.36,
+        "adoption_heavy": 67.98,
+        "superapp_product_heavy": 72.65,
+        "unit_econ_heavy": 68.85,
+        "charter_durability_heavy": 74.77
+      },
+      "disqualification_check": {
+        "fails_d1_profitability": false,
+        "fails_d2_superapp_breadth": false,
+        "low_verticals_below_4": [
+          "brokerage_margin"
+        ],
+        "p1_p3_p4_verified_filing_pct": 100.0,
+        "fails_d3_statutory_70pct": false,
+        "eligible_for_crown": true
+      },
+      "key_inputs": {
+        "active_users_m": 20.0,
+        "revenue_usd_b": 2.25,
+        "net_income_usd_b": 0.348,
+        "pretax_margin_pct": 36.0,
+        "roe_pct": 7.6,
+        "risk_adj_cost_ratio_pct": 64.0,
+        "opex_ex_provisions_pct": 36.5,
+        "core_deposits_usd_b": 51.5,
+        "total_client_assets_usd_b": 51.5,
+        "annual_cost_to_serve_usd": 38.0
+      },
+      "evidence_tier_counts": {
+        "verified_filing": 20,
+        "verified_company_release": 5,
+        "calibrated_placeholder_phase2": 0
+      }
+    },
+    {
+      "id": "GRAB_FIN",
+      "name": "Grab (GXS / GXBank / GrabFin)",
+      "ticker": "NASDAQ: GRAB (SEC Form 20-F)",
+      "continent": "Asia (Pan-Asia)",
+      "sub_region": "Southeast Asia (ASEAN-6)",
+      "market_pool": "ASEAN_6",
+      "is_incumbent_benchmark": false,
+      "is_conglomerate_segment": true,
+      "filing_period": "FY2025 Form 20-F (Filed March 6, 2026)",
+      "pillar_scores": {
+        "pillar_1_adoption": 57.47,
+        "pillar_2_product": 60.8,
+        "pillar_3_efficiency": 40.79,
+        "pillar_4_durability": 77.95
+      },
+      "pillar_subcomponents": {
+        "p1_scale": 61.4,
+        "p1_home_penetration": 8.18,
+        "p1_continental_reach_pct": 3.2,
+        "p1_continental_reach_score": 12.81,
+        "p1_user_growth": 80.0,
+        "p1_youth_primary": 78.0,
+        "p3_risk_adj_cost_score": 0.0,
+        "p3_cost_to_serve_score": 89.16,
+        "p3_cost_advantage_vs_legacy_pct": 73.6,
+        "p3_rev_growth": 74.0,
+        "p3_profitability_score": 0.0
+      },
+      "composite_baseline": 58.23,
+      "composite_by_regime": {
+        "baseline": 58.23,
+        "adoption_heavy": 58.9,
+        "superapp_product_heavy": 59.56,
+        "unit_econ_heavy": 55.56,
+        "charter_durability_heavy": 62.99
+      },
+      "disqualification_check": {
+        "fails_d1_profitability": true,
+        "fails_d2_superapp_breadth": false,
+        "low_verticals_below_4": [
+          "brokerage_margin",
+          "lending_mortgage"
+        ],
+        "p1_p3_p4_verified_filing_pct": 82.4,
+        "fails_d3_statutory_70pct": false,
+        "eligible_for_crown": false
+      },
+      "key_inputs": {
+        "active_users_m": 18.0,
+        "revenue_usd_b": 0.347,
+        "net_income_usd_b": -0.11,
+        "pretax_margin_pct": -30.3,
+        "roe_pct": null,
+        "risk_adj_cost_ratio_pct": 130.3,
+        "opex_ex_provisions_pct": 96.0,
+        "core_deposits_usd_b": 1.2,
+        "total_client_assets_usd_b": 1.2,
+        "annual_cost_to_serve_usd": 25.1
+      },
+      "evidence_tier_counts": {
+        "verified_filing": 15,
+        "verified_company_release": 9,
+        "calibrated_placeholder_phase2": 0
+      }
+    },
+    {
+      "id": "DBS",
+      "name": "DBS Group (Digital Incumbent Benchmark)",
+      "ticker": "SGX: D05",
+      "continent": "Asia (Pan-Asia)",
+      "sub_region": "Singapore / Pan-Asia",
+      "market_pool": "ASEAN_6",
+      "is_incumbent_benchmark": true,
+      "is_conglomerate_segment": false,
+      "filing_period": "FY2025 Annual Report (SGX Audited IFRS)",
+      "pillar_scores": {
+        "pillar_1_adoption": 50.05,
+        "pillar_2_product": 84.3,
+        "pillar_3_efficiency": 52.0,
+        "pillar_4_durability": 95.95
+      },
+      "pillar_subcomponents": {
+        "p1_scale": 59.08,
+        "p1_home_penetration": 100.0,
+        "p1_continental_reach_pct": 2.85,
+        "p1_continental_reach_score": 11.39,
+        "p1_user_growth": 11.43,
+        "p1_youth_primary": 74.0,
+        "p3_risk_adj_cost_score": 100.0,
+        "p3_cost_to_serve_score": 20.0,
+        "p3_cost_advantage_vs_legacy_pct": 0.0,
+        "p3_rev_growth": 11.0,
+        "p3_profitability_score": 77.0
+      },
+      "composite_baseline": 68.28,
+      "composite_by_regime": {
+        "baseline": 68.28,
+        "adoption_heavy": 66.47,
+        "superapp_product_heavy": 73.32,
+        "unit_econ_heavy": 66.86,
+        "charter_durability_heavy": 75.65
+      },
+      "disqualification_check": {
+        "fails_d1_profitability": false,
+        "fails_d2_superapp_breadth": false,
+        "low_verticals_below_4": [],
+        "p1_p3_p4_verified_filing_pct": 100.0,
+        "fails_d3_statutory_70pct": false,
+        "eligible_for_crown": true
+      },
+      "key_inputs": {
+        "active_users_m": 16.0,
+        "revenue_usd_b": 16.8,
+        "net_income_usd_b": 8.4,
+        "pretax_margin_pct": 56.0,
+        "roe_pct": 16.2,
+        "risk_adj_cost_ratio_pct": 44.0,
+        "opex_ex_provisions_pct": 40.0,
+        "core_deposits_usd_b": 455.0,
+        "total_client_assets_usd_b": 780.0,
+        "annual_cost_to_serve_usd": 95.0
+      },
+      "evidence_tier_counts": {
+        "verified_filing": 20,
+        "verified_company_release": 5,
+        "calibrated_placeholder_phase2": 0
+      }
+    },
+    {
+      "id": "CAPITEC",
+      "name": "Capitec Bank (Africa Appendix Benchmark)",
+      "ticker": "JSE: CPI (Audited IFRS)",
+      "continent": "Global Appendix",
+      "sub_region": "Africa (South Africa)",
+      "market_pool": "SOUTH_AFRICA",
+      "is_incumbent_benchmark": false,
+      "is_conglomerate_segment": false,
+      "filing_period": "FY2026 Annual Report (Ended Feb 28, 2026)",
+      "pillar_scores": {
+        "pillar_1_adoption": 62.15,
+        "pillar_2_product": 72.5,
+        "pillar_3_efficiency": 72.54,
+        "pillar_4_durability": 84.8
+      },
+      "pillar_subcomponents": {
+        "p1_scale": 58.2,
+        "p1_home_penetration": 72.86,
+        "p1_continental_reach_pct": 5.84,
+        "p1_continental_reach_score": 23.36,
+        "p1_user_growth": 54.29,
+        "p1_youth_primary": 88.0,
+        "p3_risk_adj_cost_score": 83.8,
+        "p3_cost_to_serve_score": 66.37,
+        "p3_cost_advantage_vs_legacy_pct": 49.3,
+        "p3_rev_growth": 40.0,
+        "p3_profitability_score": 100.0
+      },
+      "composite_baseline": 71.87,
+      "composite_by_regime": {
+        "baseline": 71.87,
+        "adoption_heavy": 70.83,
+        "superapp_product_heavy": 72.9,
+        "unit_econ_heavy": 72.91,
+        "charter_durability_heavy": 75.36
+      },
+      "disqualification_check": {
+        "fails_d1_profitability": false,
+        "fails_d2_superapp_breadth": false,
+        "low_verticals_below_4": [
+          "brokerage_margin"
+        ],
+        "p1_p3_p4_verified_filing_pct": 100.0,
+        "fails_d3_statutory_70pct": false,
+        "eligible_for_crown": true
+      },
+      "key_inputs": {
+        "active_users_m": 15.3,
+        "revenue_usd_b": 2.45,
+        "net_income_usd_b": 0.92,
+        "pretax_margin_pct": 46.0,
+        "roe_pct": 31.0,
+        "risk_adj_cost_ratio_pct": 54.0,
+        "opex_ex_provisions_pct": 39.0,
+        "core_deposits_usd_b": 9.1,
+        "total_client_assets_usd_b": 9.1,
+        "annual_cost_to_serve_usd": 38.0
+      },
+      "evidence_tier_counts": {
+        "verified_filing": 19,
+        "verified_company_release": 6,
+        "calibrated_placeholder_phase2": 0
+      }
+    },
+    {
+      "id": "MACQUARIE_BFS",
+      "name": "Macquarie Bank BFS (Australia Appendix Benchmark)",
+      "ticker": "ASX: MQG (Audited IFRS)",
+      "continent": "Global Appendix",
+      "sub_region": "Oceania (Australia)",
+      "market_pool": "AUSTRALIA",
+      "is_incumbent_benchmark": false,
+      "is_conglomerate_segment": false,
+      "filing_period": "FY2026 Annual Report (Ended March 31, 2026)",
+      "pillar_scores": {
+        "pillar_1_adoption": 38.58,
+        "pillar_2_product": 84.45,
+        "pillar_3_efficiency": 64.22,
+        "pillar_4_durability": 93.35
+      },
+      "pillar_subcomponents": {
+        "p1_scale": 24.9,
+        "p1_home_penetration": 21.6,
+        "p1_continental_reach_pct": 0.88,
+        "p1_continental_reach_score": 3.51,
+        "p1_user_growth": 42.86,
+        "p1_youth_primary": 74.0,
+        "p3_risk_adj_cost_score": 87.4,
+        "p3_cost_to_serve_score": 62.14,
+        "p3_cost_advantage_vs_legacy_pct": 44.8,
+        "p3_rev_growth": 34.0,
+        "p3_profitability_score": 73.33
+      },
+      "composite_baseline": 67.41,
+      "composite_by_regime": {
+        "baseline": 67.41,
+        "adoption_heavy": 63.83,
+        "superapp_product_heavy": 73.01,
+        "unit_econ_heavy": 68.96,
+        "charter_durability_heavy": 74.79
+      },
+      "disqualification_check": {
+        "fails_d1_profitability": false,
+        "fails_d2_superapp_breadth": false,
+        "low_verticals_below_4": [],
+        "p1_p3_p4_verified_filing_pct": 94.4,
+        "fails_d3_statutory_70pct": false,
+        "eligible_for_crown": true
+      },
+      "key_inputs": {
+        "active_users_m": 2.3,
+        "revenue_usd_b": 2.85,
+        "net_income_usd_b": 1.05,
+        "pretax_margin_pct": 48.0,
+        "roe_pct": 14.0,
+        "risk_adj_cost_ratio_pct": 52.0,
+        "opex_ex_provisions_pct": 50.0,
+        "core_deposits_usd_b": 140.0,
+        "total_client_assets_usd_b": 245.0,
+        "annual_cost_to_serve_usd": 160.0
+      },
+      "evidence_tier_counts": {
+        "verified_filing": 18,
+        "verified_company_release": 7,
+        "calibrated_placeholder_phase2": 0
+      }
+    },
+    {
+      "id": "WEALTHSIMPLE",
+      "name": "Wealthsimple (Canada Appendix Benchmark)",
+      "ticker": "Private (Power Corp TSX: POW Majority)",
+      "continent": "Global Appendix",
+      "sub_region": "North America (Canada)",
+      "market_pool": "CANADA",
+      "is_incumbent_benchmark": false,
+      "is_conglomerate_segment": false,
+      "filing_period": "Q3 2026 / Power Corp Disclosures (Private Standalone P&L)",
+      "pillar_scores": {
+        "pillar_1_adoption": 53.1,
+        "pillar_2_product": 83.65,
+        "pillar_3_efficiency": 71.71,
+        "pillar_4_durability": 75.7
+      },
+      "pillar_subcomponents": {
+        "p1_scale": 32.71,
+        "p1_home_penetration": 23.04,
+        "p1_continental_reach_pct": 1.45,
+        "p1_continental_reach_score": 5.8,
+        "p1_user_growth": 74.29,
+        "p1_youth_primary": 91.0,
+        "p3_risk_adj_cost_score": 47.8,
+        "p3_cost_to_serve_score": 71.55,
+        "p3_cost_advantage_vs_legacy_pct": 54.8,
+        "p3_rev_growth": 100.0,
+        "p3_profitability_score": 67.5
+      },
+      "composite_baseline": 69.91,
+      "composite_by_regime": {
+        "baseline": 69.91,
+        "adoption_heavy": 67.45,
+        "superapp_product_heavy": 73.56,
+        "unit_econ_heavy": 71.18,
+        "charter_durability_heavy": 71.97
+      },
+      "disqualification_check": {
+        "fails_d1_profitability": false,
+        "fails_d2_superapp_breadth": false,
+        "low_verticals_below_4": [],
+        "p1_p3_p4_verified_filing_pct": 0.0,
+        "fails_d3_statutory_70pct": true,
+        "eligible_for_crown": false
+      },
+      "key_inputs": {
+        "active_users_m": 3.8,
+        "revenue_usd_b": 0.72,
+        "net_income_usd_b": 0.14,
+        "pretax_margin_pct": 26.0,
+        "roe_pct": 21.0,
+        "risk_adj_cost_ratio_pct": 74.0,
+        "opex_ex_provisions_pct": 72.0,
+        "core_deposits_usd_b": 18.0,
+        "total_client_assets_usd_b": 122.0,
+        "annual_cost_to_serve_usd": 140.0
+      },
+      "evidence_tier_counts": {
+        "verified_filing": 0,
+        "verified_company_release": 25,
+        "calibrated_placeholder_phase2": 0
+      }
+    }
+  ],
+  "dual_track_simulations_2025_2031": {
+    "HOOD": {
+      "firm_id": "HOOD",
+      "market_pool": "US",
+      "role": "North America #1 Challenger (Contested vs SOFI)",
+      "track_a_core_deposits": {
+        "pool_name": "US Household Checkable, Time & Savings Deposits (Fed Z.1)",
+        "pool_2025_usd_b": 20500.0,
+        "scenarios": {
+          "base": {
+            "share_2025_pct": 0.16,
+            "share_2026_pct": 0.185,
+            "share_2031_pct": 0.334,
+            "gain_2025_2031_bps": 17.4,
+            "gain_2026_2031_bps": 14.9,
+            "balance_2025_usd_b": 32.8,
+            "balance_2026_usd_b": 39.67,
+            "balance_2031_usd_b": 89.04,
+            "users_2031_m": 19.82,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 14.8,
+                "balance_per_user_usd": 2216.0,
+                "balance_usd_b": 32.8,
+                "pool_usd_b": 20500.0,
+                "share_pct": 0.16
+              },
+              {
+                "year": 2026,
+                "users_m": 15.91,
+                "balance_per_user_usd": 2493.0,
+                "balance_usd_b": 39.67,
+                "pool_usd_b": 21422.5,
+                "share_pct": 0.185
+              },
+              {
+                "year": 2027,
+                "users_m": 16.94,
+                "balance_per_user_usd": 2805.0,
+                "balance_usd_b": 47.53,
+                "pool_usd_b": 22386.5,
+                "share_pct": 0.212
+              },
+              {
+                "year": 2028,
+                "users_m": 17.88,
+                "balance_per_user_usd": 3156.0,
+                "balance_usd_b": 56.41,
+                "pool_usd_b": 23393.9,
+                "share_pct": 0.241
+              },
+              {
+                "year": 2029,
+                "users_m": 18.68,
+                "balance_per_user_usd": 3550.0,
+                "balance_usd_b": 66.31,
+                "pool_usd_b": 24446.6,
+                "share_pct": 0.271
+              },
+              {
+                "year": 2030,
+                "users_m": 19.33,
+                "balance_per_user_usd": 3994.0,
+                "balance_usd_b": 77.22,
+                "pool_usd_b": 25546.7,
+                "share_pct": 0.302
+              },
+              {
+                "year": 2031,
+                "users_m": 19.82,
+                "balance_per_user_usd": 4493.0,
+                "balance_usd_b": 89.04,
+                "pool_usd_b": 26696.3,
+                "share_pct": 0.334
+              }
+            ]
+          },
+          "upside": {
+            "share_2025_pct": 0.16,
+            "share_2026_pct": 0.202,
+            "share_2031_pct": 0.585,
+            "gain_2025_2031_bps": 42.5,
+            "gain_2026_2031_bps": 38.3,
+            "balance_2025_usd_b": 32.8,
+            "balance_2026_usd_b": 43.73,
+            "balance_2031_usd_b": 165.26,
+            "users_2031_m": 26.93,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 14.8,
+                "balance_per_user_usd": 2216.0,
+                "balance_usd_b": 32.8,
+                "pool_usd_b": 20500.0,
+                "share_pct": 0.16
+              },
+              {
+                "year": 2026,
+                "users_m": 16.65,
+                "balance_per_user_usd": 2626.0,
+                "balance_usd_b": 43.73,
+                "pool_usd_b": 21627.5,
+                "share_pct": 0.202
+              },
+              {
+                "year": 2027,
+                "users_m": 18.6,
+                "balance_per_user_usd": 3112.0,
+                "balance_usd_b": 57.88,
+                "pool_usd_b": 22817.0,
+                "share_pct": 0.254
+              },
+              {
+                "year": 2028,
+                "users_m": 20.63,
+                "balance_per_user_usd": 3688.0,
+                "balance_usd_b": 76.06,
+                "pool_usd_b": 24071.9,
+                "share_pct": 0.316
+              },
+              {
+                "year": 2029,
+                "users_m": 22.71,
+                "balance_per_user_usd": 4370.0,
+                "balance_usd_b": 99.24,
+                "pool_usd_b": 25395.9,
+                "share_pct": 0.391
+              },
+              {
+                "year": 2030,
+                "users_m": 24.82,
+                "balance_per_user_usd": 5178.0,
+                "balance_usd_b": 128.53,
+                "pool_usd_b": 26792.7,
+                "share_pct": 0.48
+              },
+              {
+                "year": 2031,
+                "users_m": 26.93,
+                "balance_per_user_usd": 6137.0,
+                "balance_usd_b": 165.26,
+                "pool_usd_b": 28266.3,
+                "share_pct": 0.585
+              }
+            ]
+          },
+          "downside_coupled_shock": {
+            "share_2025_pct": 0.16,
+            "share_2026_pct": 0.165,
+            "share_2031_pct": 0.165,
+            "gain_2025_2031_bps": 0.5,
+            "gain_2026_2031_bps": 0.0,
+            "balance_2025_usd_b": 32.8,
+            "balance_2026_usd_b": 34.67,
+            "balance_2031_usd_b": 39.31,
+            "users_2031_m": 13.81,
+            "coupled_rev_shock_pct": -26.7,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 14.8,
+                "balance_per_user_usd": 2216.0,
+                "balance_usd_b": 32.8,
+                "pool_usd_b": 20500.0,
+                "share_pct": 0.16
+              },
+              {
+                "year": 2026,
+                "users_m": 15.0,
+                "balance_per_user_usd": 2311.0,
+                "balance_usd_b": 34.67,
+                "pool_usd_b": 21012.5,
+                "share_pct": 0.165
+              },
+              {
+                "year": 2027,
+                "users_m": 15.06,
+                "balance_per_user_usd": 2409.0,
+                "balance_usd_b": 36.28,
+                "pool_usd_b": 21537.8,
+                "share_pct": 0.168
+              },
+              {
+                "year": 2028,
+                "users_m": 14.96,
+                "balance_per_user_usd": 2512.0,
+                "balance_usd_b": 37.58,
+                "pool_usd_b": 22076.3,
+                "share_pct": 0.17
+              },
+              {
+                "year": 2029,
+                "users_m": 14.72,
+                "balance_per_user_usd": 2619.0,
+                "balance_usd_b": 38.54,
+                "pool_usd_b": 22628.2,
+                "share_pct": 0.17
+              },
+              {
+                "year": 2030,
+                "users_m": 14.33,
+                "balance_per_user_usd": 2731.0,
+                "balance_usd_b": 39.13,
+                "pool_usd_b": 23193.9,
+                "share_pct": 0.169
+              },
+              {
+                "year": 2031,
+                "users_m": 13.81,
+                "balance_per_user_usd": 2847.0,
+                "balance_usd_b": 39.31,
+                "pool_usd_b": 23773.7,
+                "share_pct": 0.165
+              }
+            ]
+          }
+        }
+      },
+      "track_b_total_client_liquid_wealth": {
+        "pool_name": "US Household Deposits + Directly Held Retail Securities/ETFs/IRAs (Fed Z.1)",
+        "pool_2025_usd_b": 74500.0,
+        "non_cash_market_auc_share": 0.898,
+        "scenarios": {
+          "base": {
+            "share_2025_pct": 0.432,
+            "share_2026_pct": 0.5,
+            "share_2031_pct": 0.901,
+            "gain_2025_2031_bps": 46.9,
+            "gain_2026_2031_bps": 40.1,
+            "balance_2025_usd_b": 322.1,
+            "balance_2026_usd_b": 389.54,
+            "balance_2031_usd_b": 874.37,
+            "users_2031_m": 19.82,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 14.8,
+                "balance_per_user_usd": 21764.0,
+                "balance_usd_b": 322.1,
+                "pool_usd_b": 74500.0,
+                "share_pct": 0.432
+              },
+              {
+                "year": 2026,
+                "users_m": 15.91,
+                "balance_per_user_usd": 24484.0,
+                "balance_usd_b": 389.54,
+                "pool_usd_b": 77852.5,
+                "share_pct": 0.5
+              },
+              {
+                "year": 2027,
+                "users_m": 16.94,
+                "balance_per_user_usd": 27544.0,
+                "balance_usd_b": 466.72,
+                "pool_usd_b": 81355.9,
+                "share_pct": 0.574
+              },
+              {
+                "year": 2028,
+                "users_m": 17.88,
+                "balance_per_user_usd": 30988.0,
+                "balance_usd_b": 553.94,
+                "pool_usd_b": 85016.9,
+                "share_pct": 0.652
+              },
+              {
+                "year": 2029,
+                "users_m": 18.68,
+                "balance_per_user_usd": 34861.0,
+                "balance_usd_b": 651.22,
+                "pool_usd_b": 88842.6,
+                "share_pct": 0.733
+              },
+              {
+                "year": 2030,
+                "users_m": 19.33,
+                "balance_per_user_usd": 39219.0,
+                "balance_usd_b": 758.26,
+                "pool_usd_b": 92840.6,
+                "share_pct": 0.817
+              },
+              {
+                "year": 2031,
+                "users_m": 19.82,
+                "balance_per_user_usd": 44121.0,
+                "balance_usd_b": 874.37,
+                "pool_usd_b": 97018.4,
+                "share_pct": 0.901
+              }
+            ]
+          },
+          "upside": {
+            "share_2025_pct": 0.432,
+            "share_2026_pct": 0.546,
+            "share_2031_pct": 1.58,
+            "gain_2025_2031_bps": 114.8,
+            "gain_2026_2031_bps": 103.4,
+            "balance_2025_usd_b": 322.1,
+            "balance_2026_usd_b": 429.4,
+            "balance_2031_usd_b": 1622.84,
+            "users_2031_m": 26.93,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 14.8,
+                "balance_per_user_usd": 21764.0,
+                "balance_usd_b": 322.1,
+                "pool_usd_b": 74500.0,
+                "share_pct": 0.432
+              },
+              {
+                "year": 2026,
+                "users_m": 16.65,
+                "balance_per_user_usd": 25790.0,
+                "balance_usd_b": 429.4,
+                "pool_usd_b": 78597.5,
+                "share_pct": 0.546
+              },
+              {
+                "year": 2027,
+                "users_m": 18.6,
+                "balance_per_user_usd": 30561.0,
+                "balance_usd_b": 568.37,
+                "pool_usd_b": 82920.4,
+                "share_pct": 0.685
+              },
+              {
+                "year": 2028,
+                "users_m": 20.63,
+                "balance_per_user_usd": 36215.0,
+                "balance_usd_b": 746.94,
+                "pool_usd_b": 87481.0,
+                "share_pct": 0.854
+              },
+              {
+                "year": 2029,
+                "users_m": 22.71,
+                "balance_per_user_usd": 42914.0,
+                "balance_usd_b": 974.52,
+                "pool_usd_b": 92292.4,
+                "share_pct": 1.056
+              },
+              {
+                "year": 2030,
+                "users_m": 24.82,
+                "balance_per_user_usd": 50853.0,
+                "balance_usd_b": 1262.2,
+                "pool_usd_b": 97368.5,
+                "share_pct": 1.296
+              },
+              {
+                "year": 2031,
+                "users_m": 26.93,
+                "balance_per_user_usd": 60261.0,
+                "balance_usd_b": 1622.84,
+                "pool_usd_b": 102723.8,
+                "share_pct": 1.58
+              }
+            ]
+          },
+          "downside_coupled_shock": {
+            "share_2025_pct": 0.432,
+            "share_2026_pct": 0.326,
+            "share_2031_pct": 0.326,
+            "gain_2025_2031_bps": -10.6,
+            "gain_2026_2031_bps": 0.0,
+            "balance_2025_usd_b": 322.1,
+            "balance_2026_usd_b": 248.71,
+            "balance_2031_usd_b": 282.05,
+            "users_2031_m": 13.81,
+            "coupled_rev_shock_pct": -26.7,
+            "y1_mtm_auc_haircut_pct": 26.9,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 14.8,
+                "balance_per_user_usd": 21764.0,
+                "balance_usd_b": 322.1,
+                "pool_usd_b": 74500.0,
+                "share_pct": 0.432
+              },
+              {
+                "year": 2026,
+                "users_m": 15.0,
+                "balance_per_user_usd": 16578.0,
+                "balance_usd_b": 248.71,
+                "pool_usd_b": 76362.5,
+                "share_pct": 0.326
+              },
+              {
+                "year": 2027,
+                "users_m": 15.06,
+                "balance_per_user_usd": 17285.0,
+                "balance_usd_b": 260.26,
+                "pool_usd_b": 78271.6,
+                "share_pct": 0.333
+              },
+              {
+                "year": 2028,
+                "users_m": 14.96,
+                "balance_per_user_usd": 18023.0,
+                "balance_usd_b": 269.63,
+                "pool_usd_b": 80228.4,
+                "share_pct": 0.336
+              },
+              {
+                "year": 2029,
+                "users_m": 14.72,
+                "balance_per_user_usd": 18791.0,
+                "balance_usd_b": 276.53,
+                "pool_usd_b": 82234.1,
+                "share_pct": 0.336
+              },
+              {
+                "year": 2030,
+                "users_m": 14.33,
+                "balance_per_user_usd": 19593.0,
+                "balance_usd_b": 280.72,
+                "pool_usd_b": 84289.9,
+                "share_pct": 0.333
+              },
+              {
+                "year": 2031,
+                "users_m": 13.81,
+                "balance_per_user_usd": 20428.0,
+                "balance_usd_b": 282.05,
+                "pool_usd_b": 86397.2,
+                "share_pct": 0.326
+              }
+            ]
+          }
+        }
+      }
+    },
+    "SOFI": {
+      "firm_id": "SOFI",
+      "market_pool": "US",
+      "role": "North America #1 Under Harmonized/Charter Weights (Contested vs HOOD)",
+      "track_a_core_deposits": {
+        "pool_name": "US Household Checkable, Time & Savings Deposits (Fed Z.1)",
+        "pool_2025_usd_b": 20500.0,
+        "scenarios": {
+          "base": {
+            "share_2025_pct": 0.183,
+            "share_2026_pct": 0.24,
+            "share_2031_pct": 0.637,
+            "gain_2025_2031_bps": 45.4,
+            "gain_2026_2031_bps": 39.7,
+            "balance_2025_usd_b": 37.51,
+            "balance_2026_usd_b": 51.42,
+            "balance_2031_usd_b": 169.94,
+            "users_2031_m": 23.74,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 9.8,
+                "balance_per_user_usd": 3828.0,
+                "balance_usd_b": 37.51,
+                "pool_usd_b": 20500.0,
+                "share_pct": 0.183
+              },
+              {
+                "year": 2026,
+                "users_m": 12.1,
+                "balance_per_user_usd": 4249.0,
+                "balance_usd_b": 51.42,
+                "pool_usd_b": 21422.5,
+                "share_pct": 0.24
+              },
+              {
+                "year": 2027,
+                "users_m": 14.58,
+                "balance_per_user_usd": 4716.0,
+                "balance_usd_b": 68.78,
+                "pool_usd_b": 22386.5,
+                "share_pct": 0.307
+              },
+              {
+                "year": 2028,
+                "users_m": 17.14,
+                "balance_per_user_usd": 5235.0,
+                "balance_usd_b": 89.7,
+                "pool_usd_b": 23393.9,
+                "share_pct": 0.383
+              },
+              {
+                "year": 2029,
+                "users_m": 19.62,
+                "balance_per_user_usd": 5810.0,
+                "balance_usd_b": 114.01,
+                "pool_usd_b": 24446.6,
+                "share_pct": 0.466
+              },
+              {
+                "year": 2030,
+                "users_m": 21.88,
+                "balance_per_user_usd": 6450.0,
+                "balance_usd_b": 141.1,
+                "pool_usd_b": 25546.7,
+                "share_pct": 0.552
+              },
+              {
+                "year": 2031,
+                "users_m": 23.74,
+                "balance_per_user_usd": 7159.0,
+                "balance_usd_b": 169.94,
+                "pool_usd_b": 26696.3,
+                "share_pct": 0.637
+              }
+            ]
+          },
+          "upside": {
+            "share_2025_pct": 0.183,
+            "share_2026_pct": 0.264,
+            "share_2031_pct": 1.216,
+            "gain_2025_2031_bps": 103.3,
+            "gain_2026_2031_bps": 95.2,
+            "balance_2025_usd_b": 37.51,
+            "balance_2026_usd_b": 57.03,
+            "balance_2031_usd_b": 343.83,
+            "users_2031_m": 35.93,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 9.8,
+                "balance_per_user_usd": 3828.0,
+                "balance_usd_b": 37.51,
+                "pool_usd_b": 20500.0,
+                "share_pct": 0.183
+              },
+              {
+                "year": 2026,
+                "users_m": 12.79,
+                "balance_per_user_usd": 4459.0,
+                "balance_usd_b": 57.03,
+                "pool_usd_b": 21627.5,
+                "share_pct": 0.264
+              },
+              {
+                "year": 2027,
+                "users_m": 16.37,
+                "balance_per_user_usd": 5195.0,
+                "balance_usd_b": 85.04,
+                "pool_usd_b": 22817.0,
+                "share_pct": 0.373
+              },
+              {
+                "year": 2028,
+                "users_m": 20.54,
+                "balance_per_user_usd": 6052.0,
+                "balance_usd_b": 124.33,
+                "pool_usd_b": 24071.9,
+                "share_pct": 0.517
+              },
+              {
+                "year": 2029,
+                "users_m": 25.27,
+                "balance_per_user_usd": 7051.0,
+                "balance_usd_b": 178.16,
+                "pool_usd_b": 25395.9,
+                "share_pct": 0.702
+              },
+              {
+                "year": 2030,
+                "users_m": 30.45,
+                "balance_per_user_usd": 8214.0,
+                "balance_usd_b": 250.11,
+                "pool_usd_b": 26792.7,
+                "share_pct": 0.934
+              },
+              {
+                "year": 2031,
+                "users_m": 35.93,
+                "balance_per_user_usd": 9569.0,
+                "balance_usd_b": 343.83,
+                "pool_usd_b": 28266.3,
+                "share_pct": 1.216
+              }
+            ]
+          },
+          "downside_coupled_shock": {
+            "share_2025_pct": 0.183,
+            "share_2026_pct": 0.206,
+            "share_2031_pct": 0.253,
+            "gain_2025_2031_bps": 7.0,
+            "gain_2026_2031_bps": 4.7,
+            "balance_2025_usd_b": 37.51,
+            "balance_2026_usd_b": 43.33,
+            "balance_2031_usd_b": 60.26,
+            "users_2031_m": 13.5,
+            "coupled_rev_shock_pct": -23.8,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 9.8,
+                "balance_per_user_usd": 3828.0,
+                "balance_usd_b": 37.51,
+                "pool_usd_b": 20500.0,
+                "share_pct": 0.183
+              },
+              {
+                "year": 2026,
+                "users_m": 11.03,
+                "balance_per_user_usd": 3927.0,
+                "balance_usd_b": 43.33,
+                "pool_usd_b": 21012.5,
+                "share_pct": 0.206
+              },
+              {
+                "year": 2027,
+                "users_m": 12.12,
+                "balance_per_user_usd": 4028.0,
+                "balance_usd_b": 48.81,
+                "pool_usd_b": 21537.8,
+                "share_pct": 0.227
+              },
+              {
+                "year": 2028,
+                "users_m": 12.96,
+                "balance_per_user_usd": 4133.0,
+                "balance_usd_b": 53.57,
+                "pool_usd_b": 22076.3,
+                "share_pct": 0.243
+              },
+              {
+                "year": 2029,
+                "users_m": 13.51,
+                "balance_per_user_usd": 4240.0,
+                "balance_usd_b": 57.27,
+                "pool_usd_b": 22628.2,
+                "share_pct": 0.253
+              },
+              {
+                "year": 2030,
+                "users_m": 13.7,
+                "balance_per_user_usd": 4350.0,
+                "balance_usd_b": 59.57,
+                "pool_usd_b": 23193.9,
+                "share_pct": 0.257
+              },
+              {
+                "year": 2031,
+                "users_m": 13.5,
+                "balance_per_user_usd": 4462.0,
+                "balance_usd_b": 60.26,
+                "pool_usd_b": 23773.7,
+                "share_pct": 0.253
+              }
+            ]
+          }
+        }
+      },
+      "track_b_total_client_liquid_wealth": {
+        "pool_name": "US Household Deposits + Directly Held Retail Securities/ETFs/IRAs (Fed Z.1)",
+        "pool_2025_usd_b": 74500.0,
+        "non_cash_market_auc_share": 0.0,
+        "scenarios": {
+          "base": {
+            "share_2025_pct": 0.05,
+            "share_2026_pct": 0.066,
+            "share_2031_pct": 0.175,
+            "gain_2025_2031_bps": 12.5,
+            "gain_2026_2031_bps": 10.9,
+            "balance_2025_usd_b": 37.51,
+            "balance_2026_usd_b": 51.42,
+            "balance_2031_usd_b": 169.94,
+            "users_2031_m": 23.74,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 9.8,
+                "balance_per_user_usd": 3828.0,
+                "balance_usd_b": 37.51,
+                "pool_usd_b": 74500.0,
+                "share_pct": 0.05
+              },
+              {
+                "year": 2026,
+                "users_m": 12.1,
+                "balance_per_user_usd": 4249.0,
+                "balance_usd_b": 51.42,
+                "pool_usd_b": 77852.5,
+                "share_pct": 0.066
+              },
+              {
+                "year": 2027,
+                "users_m": 14.58,
+                "balance_per_user_usd": 4716.0,
+                "balance_usd_b": 68.78,
+                "pool_usd_b": 81355.9,
+                "share_pct": 0.085
+              },
+              {
+                "year": 2028,
+                "users_m": 17.14,
+                "balance_per_user_usd": 5235.0,
+                "balance_usd_b": 89.7,
+                "pool_usd_b": 85016.9,
+                "share_pct": 0.106
+              },
+              {
+                "year": 2029,
+                "users_m": 19.62,
+                "balance_per_user_usd": 5810.0,
+                "balance_usd_b": 114.01,
+                "pool_usd_b": 88842.6,
+                "share_pct": 0.128
+              },
+              {
+                "year": 2030,
+                "users_m": 21.88,
+                "balance_per_user_usd": 6450.0,
+                "balance_usd_b": 141.1,
+                "pool_usd_b": 92840.6,
+                "share_pct": 0.152
+              },
+              {
+                "year": 2031,
+                "users_m": 23.74,
+                "balance_per_user_usd": 7159.0,
+                "balance_usd_b": 169.94,
+                "pool_usd_b": 97018.4,
+                "share_pct": 0.175
+              }
+            ]
+          },
+          "upside": {
+            "share_2025_pct": 0.05,
+            "share_2026_pct": 0.073,
+            "share_2031_pct": 0.335,
+            "gain_2025_2031_bps": 28.5,
+            "gain_2026_2031_bps": 26.2,
+            "balance_2025_usd_b": 37.51,
+            "balance_2026_usd_b": 57.03,
+            "balance_2031_usd_b": 343.83,
+            "users_2031_m": 35.93,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 9.8,
+                "balance_per_user_usd": 3828.0,
+                "balance_usd_b": 37.51,
+                "pool_usd_b": 74500.0,
+                "share_pct": 0.05
+              },
+              {
+                "year": 2026,
+                "users_m": 12.79,
+                "balance_per_user_usd": 4459.0,
+                "balance_usd_b": 57.03,
+                "pool_usd_b": 78597.5,
+                "share_pct": 0.073
+              },
+              {
+                "year": 2027,
+                "users_m": 16.37,
+                "balance_per_user_usd": 5195.0,
+                "balance_usd_b": 85.04,
+                "pool_usd_b": 82920.4,
+                "share_pct": 0.103
+              },
+              {
+                "year": 2028,
+                "users_m": 20.54,
+                "balance_per_user_usd": 6052.0,
+                "balance_usd_b": 124.33,
+                "pool_usd_b": 87481.0,
+                "share_pct": 0.142
+              },
+              {
+                "year": 2029,
+                "users_m": 25.27,
+                "balance_per_user_usd": 7051.0,
+                "balance_usd_b": 178.16,
+                "pool_usd_b": 92292.4,
+                "share_pct": 0.193
+              },
+              {
+                "year": 2030,
+                "users_m": 30.45,
+                "balance_per_user_usd": 8214.0,
+                "balance_usd_b": 250.11,
+                "pool_usd_b": 97368.5,
+                "share_pct": 0.257
+              },
+              {
+                "year": 2031,
+                "users_m": 35.93,
+                "balance_per_user_usd": 9569.0,
+                "balance_usd_b": 343.83,
+                "pool_usd_b": 102723.8,
+                "share_pct": 0.335
+              }
+            ]
+          },
+          "downside_coupled_shock": {
+            "share_2025_pct": 0.05,
+            "share_2026_pct": 0.057,
+            "share_2031_pct": 0.07,
+            "gain_2025_2031_bps": 2.0,
+            "gain_2026_2031_bps": 1.3,
+            "balance_2025_usd_b": 37.51,
+            "balance_2026_usd_b": 43.33,
+            "balance_2031_usd_b": 60.26,
+            "users_2031_m": 13.5,
+            "coupled_rev_shock_pct": -23.8,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 9.8,
+                "balance_per_user_usd": 3828.0,
+                "balance_usd_b": 37.51,
+                "pool_usd_b": 74500.0,
+                "share_pct": 0.05
+              },
+              {
+                "year": 2026,
+                "users_m": 11.03,
+                "balance_per_user_usd": 3927.0,
+                "balance_usd_b": 43.33,
+                "pool_usd_b": 76362.5,
+                "share_pct": 0.057
+              },
+              {
+                "year": 2027,
+                "users_m": 12.12,
+                "balance_per_user_usd": 4028.0,
+                "balance_usd_b": 48.81,
+                "pool_usd_b": 78271.6,
+                "share_pct": 0.062
+              },
+              {
+                "year": 2028,
+                "users_m": 12.96,
+                "balance_per_user_usd": 4133.0,
+                "balance_usd_b": 53.57,
+                "pool_usd_b": 80228.4,
+                "share_pct": 0.067
+              },
+              {
+                "year": 2029,
+                "users_m": 13.51,
+                "balance_per_user_usd": 4240.0,
+                "balance_usd_b": 57.27,
+                "pool_usd_b": 82234.1,
+                "share_pct": 0.07
+              },
+              {
+                "year": 2030,
+                "users_m": 13.7,
+                "balance_per_user_usd": 4350.0,
+                "balance_usd_b": 59.57,
+                "pool_usd_b": 84289.9,
+                "share_pct": 0.071
+              },
+              {
+                "year": 2031,
+                "users_m": 13.5,
+                "balance_per_user_usd": 4462.0,
+                "balance_usd_b": 60.26,
+                "pool_usd_b": 86397.2,
+                "share_pct": 0.07
+              }
+            ]
+          }
+        }
+      }
+    },
+    "NU": {
+      "firm_id": "NU",
+      "market_pool": "LATAM_CORE",
+      "role": "Latin America Robust Winner",
+      "track_a_core_deposits": {
+        "pool_name": "Brazil + Mexico + Colombia Core Retail Bank Deposits (Ex-Credit)",
+        "pool_2025_usd_b": 1150.0,
+        "scenarios": {
+          "base": {
+            "share_2025_pct": 3.643,
+            "share_2026_pct": 4.305,
+            "share_2031_pct": 8.055,
+            "gain_2025_2031_bps": 441.2,
+            "gain_2026_2031_bps": 375.0,
+            "balance_2025_usd_b": 41.9,
+            "balance_2026_usd_b": 53.72,
+            "balance_2031_usd_b": 151.13,
+            "users_2031_m": 165.15,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 108.7,
+                "balance_per_user_usd": 385.0,
+                "balance_usd_b": 41.9,
+                "pool_usd_b": 1150.0,
+                "share_pct": 3.643
+              },
+              {
+                "year": 2026,
+                "users_m": 120.66,
+                "balance_per_user_usd": 445.0,
+                "balance_usd_b": 53.72,
+                "pool_usd_b": 1247.8,
+                "share_pct": 4.305
+              },
+              {
+                "year": 2027,
+                "users_m": 132.12,
+                "balance_per_user_usd": 514.0,
+                "balance_usd_b": 67.94,
+                "pool_usd_b": 1353.8,
+                "share_pct": 5.018
+              },
+              {
+                "year": 2028,
+                "users_m": 142.69,
+                "balance_per_user_usd": 594.0,
+                "balance_usd_b": 84.75,
+                "pool_usd_b": 1468.9,
+                "share_pct": 5.769
+              },
+              {
+                "year": 2029,
+                "users_m": 151.96,
+                "balance_per_user_usd": 686.0,
+                "balance_usd_b": 104.24,
+                "pool_usd_b": 1593.7,
+                "share_pct": 6.541
+              },
+              {
+                "year": 2030,
+                "users_m": 159.56,
+                "balance_per_user_usd": 792.0,
+                "balance_usd_b": 126.42,
+                "pool_usd_b": 1729.2,
+                "share_pct": 7.311
+              },
+              {
+                "year": 2031,
+                "users_m": 165.15,
+                "balance_per_user_usd": 915.0,
+                "balance_usd_b": 151.13,
+                "pool_usd_b": 1876.2,
+                "share_pct": 8.055
+              }
+            ]
+          },
+          "upside": {
+            "share_2025_pct": 3.643,
+            "share_2026_pct": 4.66,
+            "share_2031_pct": 13.616,
+            "gain_2025_2031_bps": 997.3,
+            "gain_2026_2031_bps": 895.6,
+            "balance_2025_usd_b": 41.9,
+            "balance_2026_usd_b": 58.95,
+            "balance_2031_usd_b": 277.39,
+            "users_2031_m": 223.69,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 108.7,
+                "balance_per_user_usd": 385.0,
+                "balance_usd_b": 41.9,
+                "pool_usd_b": 1150.0,
+                "share_pct": 3.643
+              },
+              {
+                "year": 2026,
+                "users_m": 125.87,
+                "balance_per_user_usd": 468.0,
+                "balance_usd_b": 58.95,
+                "pool_usd_b": 1265.0,
+                "share_pct": 4.66
+              },
+              {
+                "year": 2027,
+                "users_m": 144.25,
+                "balance_per_user_usd": 569.0,
+                "balance_usd_b": 82.08,
+                "pool_usd_b": 1391.5,
+                "share_pct": 5.899
+              },
+              {
+                "year": 2028,
+                "users_m": 163.58,
+                "balance_per_user_usd": 691.0,
+                "balance_usd_b": 113.1,
+                "pool_usd_b": 1530.7,
+                "share_pct": 7.389
+              },
+              {
+                "year": 2029,
+                "users_m": 183.54,
+                "balance_per_user_usd": 840.0,
+                "balance_usd_b": 154.18,
+                "pool_usd_b": 1683.7,
+                "share_pct": 9.157
+              },
+              {
+                "year": 2030,
+                "users_m": 203.73,
+                "balance_per_user_usd": 1021.0,
+                "balance_usd_b": 207.93,
+                "pool_usd_b": 1852.1,
+                "share_pct": 11.227
+              },
+              {
+                "year": 2031,
+                "users_m": 223.69,
+                "balance_per_user_usd": 1240.0,
+                "balance_usd_b": 277.39,
+                "pool_usd_b": 2037.3,
+                "share_pct": 13.616
+              }
+            ]
+          },
+          "downside_coupled_shock": {
+            "share_2025_pct": 3.643,
+            "share_2026_pct": 3.668,
+            "share_2031_pct": 3.032,
+            "gain_2025_2031_bps": -61.1,
+            "gain_2026_2031_bps": -63.6,
+            "balance_2025_usd_b": 41.9,
+            "balance_2026_usd_b": 44.29,
+            "balance_2031_usd_b": 46.73,
+            "users_2031_m": 104.19,
+            "coupled_rev_shock_pct": -27.8,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 108.7,
+                "balance_per_user_usd": 385.0,
+                "balance_usd_b": 41.9,
+                "pool_usd_b": 1150.0,
+                "share_pct": 3.643
+              },
+              {
+                "year": 2026,
+                "users_m": 112.05,
+                "balance_per_user_usd": 395.0,
+                "balance_usd_b": 44.29,
+                "pool_usd_b": 1207.5,
+                "share_pct": 3.668
+              },
+              {
+                "year": 2027,
+                "users_m": 113.82,
+                "balance_per_user_usd": 405.0,
+                "balance_usd_b": 46.14,
+                "pool_usd_b": 1267.9,
+                "share_pct": 3.64
+              },
+              {
+                "year": 2028,
+                "users_m": 113.91,
+                "balance_per_user_usd": 416.0,
+                "balance_usd_b": 47.36,
+                "pool_usd_b": 1331.3,
+                "share_pct": 3.558
+              },
+              {
+                "year": 2029,
+                "users_m": 112.29,
+                "balance_per_user_usd": 426.0,
+                "balance_usd_b": 47.88,
+                "pool_usd_b": 1397.8,
+                "share_pct": 3.425
+              },
+              {
+                "year": 2030,
+                "users_m": 109.01,
+                "balance_per_user_usd": 437.0,
+                "balance_usd_b": 47.67,
+                "pool_usd_b": 1467.7,
+                "share_pct": 3.248
+              },
+              {
+                "year": 2031,
+                "users_m": 104.19,
+                "balance_per_user_usd": 449.0,
+                "balance_usd_b": 46.73,
+                "pool_usd_b": 1541.1,
+                "share_pct": 3.032
+              }
+            ]
+          }
+        }
+      },
+      "track_b_total_client_liquid_wealth": {
+        "pool_name": "Brazil + Mexico + Colombia Retail Deposits + Retail Investment AUC",
+        "pool_2025_usd_b": 1650.0,
+        "non_cash_market_auc_share": 0.0,
+        "scenarios": {
+          "base": {
+            "share_2025_pct": 2.539,
+            "share_2026_pct": 3.001,
+            "share_2031_pct": 5.614,
+            "gain_2025_2031_bps": 307.5,
+            "gain_2026_2031_bps": 261.3,
+            "balance_2025_usd_b": 41.9,
+            "balance_2026_usd_b": 53.72,
+            "balance_2031_usd_b": 151.13,
+            "users_2031_m": 165.15,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 108.7,
+                "balance_per_user_usd": 385.0,
+                "balance_usd_b": 41.9,
+                "pool_usd_b": 1650.0,
+                "share_pct": 2.539
+              },
+              {
+                "year": 2026,
+                "users_m": 120.66,
+                "balance_per_user_usd": 445.0,
+                "balance_usd_b": 53.72,
+                "pool_usd_b": 1790.2,
+                "share_pct": 3.001
+              },
+              {
+                "year": 2027,
+                "users_m": 132.12,
+                "balance_per_user_usd": 514.0,
+                "balance_usd_b": 67.94,
+                "pool_usd_b": 1942.4,
+                "share_pct": 3.498
+              },
+              {
+                "year": 2028,
+                "users_m": 142.69,
+                "balance_per_user_usd": 594.0,
+                "balance_usd_b": 84.75,
+                "pool_usd_b": 2107.5,
+                "share_pct": 4.021
+              },
+              {
+                "year": 2029,
+                "users_m": 151.96,
+                "balance_per_user_usd": 686.0,
+                "balance_usd_b": 104.24,
+                "pool_usd_b": 2286.7,
+                "share_pct": 4.559
+              },
+              {
+                "year": 2030,
+                "users_m": 159.56,
+                "balance_per_user_usd": 792.0,
+                "balance_usd_b": 126.42,
+                "pool_usd_b": 2481.0,
+                "share_pct": 5.096
+              },
+              {
+                "year": 2031,
+                "users_m": 165.15,
+                "balance_per_user_usd": 915.0,
+                "balance_usd_b": 151.13,
+                "pool_usd_b": 2691.9,
+                "share_pct": 5.614
+              }
+            ]
+          },
+          "upside": {
+            "share_2025_pct": 2.539,
+            "share_2026_pct": 3.248,
+            "share_2031_pct": 9.49,
+            "gain_2025_2031_bps": 695.1,
+            "gain_2026_2031_bps": 624.2,
+            "balance_2025_usd_b": 41.9,
+            "balance_2026_usd_b": 58.95,
+            "balance_2031_usd_b": 277.39,
+            "users_2031_m": 223.69,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 108.7,
+                "balance_per_user_usd": 385.0,
+                "balance_usd_b": 41.9,
+                "pool_usd_b": 1650.0,
+                "share_pct": 2.539
+              },
+              {
+                "year": 2026,
+                "users_m": 125.87,
+                "balance_per_user_usd": 468.0,
+                "balance_usd_b": 58.95,
+                "pool_usd_b": 1815.0,
+                "share_pct": 3.248
+              },
+              {
+                "year": 2027,
+                "users_m": 144.25,
+                "balance_per_user_usd": 569.0,
+                "balance_usd_b": 82.08,
+                "pool_usd_b": 1996.5,
+                "share_pct": 4.111
+              },
+              {
+                "year": 2028,
+                "users_m": 163.58,
+                "balance_per_user_usd": 691.0,
+                "balance_usd_b": 113.1,
+                "pool_usd_b": 2196.2,
+                "share_pct": 5.15
+              },
+              {
+                "year": 2029,
+                "users_m": 183.54,
+                "balance_per_user_usd": 840.0,
+                "balance_usd_b": 154.18,
+                "pool_usd_b": 2415.8,
+                "share_pct": 6.382
+              },
+              {
+                "year": 2030,
+                "users_m": 203.73,
+                "balance_per_user_usd": 1021.0,
+                "balance_usd_b": 207.93,
+                "pool_usd_b": 2657.3,
+                "share_pct": 7.825
+              },
+              {
+                "year": 2031,
+                "users_m": 223.69,
+                "balance_per_user_usd": 1240.0,
+                "balance_usd_b": 277.39,
+                "pool_usd_b": 2923.1,
+                "share_pct": 9.49
+              }
+            ]
+          },
+          "downside_coupled_shock": {
+            "share_2025_pct": 2.539,
+            "share_2026_pct": 2.557,
+            "share_2031_pct": 2.113,
+            "gain_2025_2031_bps": -42.6,
+            "gain_2026_2031_bps": -44.4,
+            "balance_2025_usd_b": 41.9,
+            "balance_2026_usd_b": 44.29,
+            "balance_2031_usd_b": 46.73,
+            "users_2031_m": 104.19,
+            "coupled_rev_shock_pct": -27.8,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 108.7,
+                "balance_per_user_usd": 385.0,
+                "balance_usd_b": 41.9,
+                "pool_usd_b": 1650.0,
+                "share_pct": 2.539
+              },
+              {
+                "year": 2026,
+                "users_m": 112.05,
+                "balance_per_user_usd": 395.0,
+                "balance_usd_b": 44.29,
+                "pool_usd_b": 1732.5,
+                "share_pct": 2.557
+              },
+              {
+                "year": 2027,
+                "users_m": 113.82,
+                "balance_per_user_usd": 405.0,
+                "balance_usd_b": 46.14,
+                "pool_usd_b": 1819.1,
+                "share_pct": 2.537
+              },
+              {
+                "year": 2028,
+                "users_m": 113.91,
+                "balance_per_user_usd": 416.0,
+                "balance_usd_b": 47.36,
+                "pool_usd_b": 1910.1,
+                "share_pct": 2.48
+              },
+              {
+                "year": 2029,
+                "users_m": 112.29,
+                "balance_per_user_usd": 426.0,
+                "balance_usd_b": 47.88,
+                "pool_usd_b": 2005.6,
+                "share_pct": 2.387
+              },
+              {
+                "year": 2030,
+                "users_m": 109.01,
+                "balance_per_user_usd": 437.0,
+                "balance_usd_b": 47.67,
+                "pool_usd_b": 2105.9,
+                "share_pct": 2.264
+              },
+              {
+                "year": 2031,
+                "users_m": 104.19,
+                "balance_per_user_usd": 449.0,
+                "balance_usd_b": 46.73,
+                "pool_usd_b": 2211.2,
+                "share_pct": 2.113
+              }
+            ]
+          }
+        }
+      }
+    },
+    "REVOLUT": {
+      "firm_id": "REVOLUT",
+      "market_pool": "EUROPE_CORE",
+      "role": "Europe Robust Winner",
+      "track_a_core_deposits": {
+        "pool_name": "Euro Area + UK Household Bank Deposits (ECB + Bank of England)",
+        "pool_2025_usd_b": 13400.0,
+        "scenarios": {
+          "base": {
+            "share_2025_pct": 0.362,
+            "share_2026_pct": 0.473,
+            "share_2031_pct": 1.306,
+            "gain_2025_2031_bps": 94.4,
+            "gain_2026_2031_bps": 83.3,
+            "balance_2025_usd_b": 48.55,
+            "balance_2026_usd_b": 65.6,
+            "balance_2031_usd_b": 215.07,
+            "users_2031_m": 74.7,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 38.0,
+                "balance_per_user_usd": 1278.0,
+                "balance_usd_b": 48.55,
+                "pool_usd_b": 13400.0,
+                "share_pct": 0.362
+              },
+              {
+                "year": 2026,
+                "users_m": 44.84,
+                "balance_per_user_usd": 1463.0,
+                "balance_usd_b": 65.6,
+                "pool_usd_b": 13869.0,
+                "share_pct": 0.473
+              },
+              {
+                "year": 2027,
+                "users_m": 51.84,
+                "balance_per_user_usd": 1675.0,
+                "balance_usd_b": 86.82,
+                "pool_usd_b": 14354.4,
+                "share_pct": 0.605
+              },
+              {
+                "year": 2028,
+                "users_m": 58.68,
+                "balance_per_user_usd": 1918.0,
+                "balance_usd_b": 112.54,
+                "pool_usd_b": 14856.8,
+                "share_pct": 0.757
+              },
+              {
+                "year": 2029,
+                "users_m": 65.01,
+                "balance_per_user_usd": 2196.0,
+                "balance_usd_b": 142.77,
+                "pool_usd_b": 15376.8,
+                "share_pct": 0.928
+              },
+              {
+                "year": 2030,
+                "users_m": 70.48,
+                "balance_per_user_usd": 2514.0,
+                "balance_usd_b": 177.2,
+                "pool_usd_b": 15915.0,
+                "share_pct": 1.113
+              },
+              {
+                "year": 2031,
+                "users_m": 74.7,
+                "balance_per_user_usd": 2879.0,
+                "balance_usd_b": 215.07,
+                "pool_usd_b": 16472.0,
+                "share_pct": 1.306
+              }
+            ]
+          },
+          "upside": {
+            "share_2025_pct": 0.362,
+            "share_2026_pct": 0.522,
+            "share_2031_pct": 2.537,
+            "gain_2025_2031_bps": 217.5,
+            "gain_2026_2031_bps": 201.5,
+            "balance_2025_usd_b": 48.55,
+            "balance_2026_usd_b": 73.13,
+            "balance_2031_usd_b": 442.73,
+            "users_2031_m": 113.19,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 38.0,
+                "balance_per_user_usd": 1278.0,
+                "balance_usd_b": 48.55,
+                "pool_usd_b": 13400.0,
+                "share_pct": 0.362
+              },
+              {
+                "year": 2026,
+                "users_m": 47.5,
+                "balance_per_user_usd": 1540.0,
+                "balance_usd_b": 73.13,
+                "pool_usd_b": 14003.0,
+                "share_pct": 0.522
+              },
+              {
+                "year": 2027,
+                "users_m": 58.42,
+                "balance_per_user_usd": 1855.0,
+                "balance_usd_b": 108.39,
+                "pool_usd_b": 14633.1,
+                "share_pct": 0.741
+              },
+              {
+                "year": 2028,
+                "users_m": 70.69,
+                "balance_per_user_usd": 2235.0,
+                "balance_usd_b": 158.03,
+                "pool_usd_b": 15291.6,
+                "share_pct": 1.033
+              },
+              {
+                "year": 2029,
+                "users_m": 84.13,
+                "balance_per_user_usd": 2694.0,
+                "balance_usd_b": 226.61,
+                "pool_usd_b": 15979.7,
+                "share_pct": 1.418
+              },
+              {
+                "year": 2030,
+                "users_m": 98.43,
+                "balance_per_user_usd": 3246.0,
+                "balance_usd_b": 319.49,
+                "pool_usd_b": 16698.8,
+                "share_pct": 1.913
+              },
+              {
+                "year": 2031,
+                "users_m": 113.19,
+                "balance_per_user_usd": 3911.0,
+                "balance_usd_b": 442.73,
+                "pool_usd_b": 17450.3,
+                "share_pct": 2.537
+              }
+            ]
+          },
+          "downside_coupled_shock": {
+            "share_2025_pct": 0.362,
+            "share_2026_pct": 0.405,
+            "share_2031_pct": 0.518,
+            "gain_2025_2031_bps": 15.6,
+            "gain_2026_2031_bps": 11.3,
+            "balance_2025_usd_b": 48.55,
+            "balance_2026_usd_b": 55.4,
+            "balance_2031_usd_b": 78.12,
+            "users_2031_m": 44.76,
+            "coupled_rev_shock_pct": -20.8,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 38.0,
+                "balance_per_user_usd": 1278.0,
+                "balance_usd_b": 48.55,
+                "pool_usd_b": 13400.0,
+                "share_pct": 0.362
+              },
+              {
+                "year": 2026,
+                "users_m": 41.17,
+                "balance_per_user_usd": 1346.0,
+                "balance_usd_b": 55.4,
+                "pool_usd_b": 13668.0,
+                "share_pct": 0.405
+              },
+              {
+                "year": 2027,
+                "users_m": 43.69,
+                "balance_per_user_usd": 1418.0,
+                "balance_usd_b": 61.94,
+                "pool_usd_b": 13941.4,
+                "share_pct": 0.444
+              },
+              {
+                "year": 2028,
+                "users_m": 45.41,
+                "balance_per_user_usd": 1493.0,
+                "balance_usd_b": 67.81,
+                "pool_usd_b": 14220.2,
+                "share_pct": 0.477
+              },
+              {
+                "year": 2029,
+                "users_m": 46.2,
+                "balance_per_user_usd": 1573.0,
+                "balance_usd_b": 72.67,
+                "pool_usd_b": 14504.6,
+                "share_pct": 0.501
+              },
+              {
+                "year": 2030,
+                "users_m": 45.99,
+                "balance_per_user_usd": 1657.0,
+                "balance_usd_b": 76.2,
+                "pool_usd_b": 14794.7,
+                "share_pct": 0.515
+              },
+              {
+                "year": 2031,
+                "users_m": 44.76,
+                "balance_per_user_usd": 1745.0,
+                "balance_usd_b": 78.12,
+                "pool_usd_b": 15090.6,
+                "share_pct": 0.518
+              }
+            ]
+          }
+        }
+      },
+      "track_b_total_client_liquid_wealth": {
+        "pool_name": "Euro Area + UK Household Deposits + Retail Securities/Funds",
+        "pool_2025_usd_b": 18200.0,
+        "non_cash_market_auc_share": 0.281,
+        "scenarios": {
+          "base": {
+            "share_2025_pct": 0.371,
+            "share_2026_pct": 0.484,
+            "share_2031_pct": 1.337,
+            "gain_2025_2031_bps": 96.6,
+            "gain_2026_2031_bps": 85.3,
+            "balance_2025_usd_b": 67.52,
+            "balance_2026_usd_b": 91.23,
+            "balance_2031_usd_b": 299.11,
+            "users_2031_m": 74.7,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 38.0,
+                "balance_per_user_usd": 1777.0,
+                "balance_usd_b": 67.52,
+                "pool_usd_b": 18200.0,
+                "share_pct": 0.371
+              },
+              {
+                "year": 2026,
+                "users_m": 44.84,
+                "balance_per_user_usd": 2034.0,
+                "balance_usd_b": 91.23,
+                "pool_usd_b": 18837.0,
+                "share_pct": 0.484
+              },
+              {
+                "year": 2027,
+                "users_m": 51.84,
+                "balance_per_user_usd": 2329.0,
+                "balance_usd_b": 120.75,
+                "pool_usd_b": 19496.3,
+                "share_pct": 0.619
+              },
+              {
+                "year": 2028,
+                "users_m": 58.68,
+                "balance_per_user_usd": 2667.0,
+                "balance_usd_b": 156.51,
+                "pool_usd_b": 20178.7,
+                "share_pct": 0.776
+              },
+              {
+                "year": 2029,
+                "users_m": 65.01,
+                "balance_per_user_usd": 3054.0,
+                "balance_usd_b": 198.55,
+                "pool_usd_b": 20884.9,
+                "share_pct": 0.951
+              },
+              {
+                "year": 2030,
+                "users_m": 70.48,
+                "balance_per_user_usd": 3497.0,
+                "balance_usd_b": 246.44,
+                "pool_usd_b": 21615.9,
+                "share_pct": 1.14
+              },
+              {
+                "year": 2031,
+                "users_m": 74.7,
+                "balance_per_user_usd": 4004.0,
+                "balance_usd_b": 299.11,
+                "pool_usd_b": 22372.4,
+                "share_pct": 1.337
+              }
+            ]
+          },
+          "upside": {
+            "share_2025_pct": 0.371,
+            "share_2026_pct": 0.535,
+            "share_2031_pct": 2.598,
+            "gain_2025_2031_bps": 222.7,
+            "gain_2026_2031_bps": 206.3,
+            "balance_2025_usd_b": 67.52,
+            "balance_2026_usd_b": 101.7,
+            "balance_2031_usd_b": 615.72,
+            "users_2031_m": 113.19,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 38.0,
+                "balance_per_user_usd": 1777.0,
+                "balance_usd_b": 67.52,
+                "pool_usd_b": 18200.0,
+                "share_pct": 0.371
+              },
+              {
+                "year": 2026,
+                "users_m": 47.5,
+                "balance_per_user_usd": 2141.0,
+                "balance_usd_b": 101.7,
+                "pool_usd_b": 19019.0,
+                "share_pct": 0.535
+              },
+              {
+                "year": 2027,
+                "users_m": 58.42,
+                "balance_per_user_usd": 2580.0,
+                "balance_usd_b": 150.74,
+                "pool_usd_b": 19874.9,
+                "share_pct": 0.758
+              },
+              {
+                "year": 2028,
+                "users_m": 70.69,
+                "balance_per_user_usd": 3109.0,
+                "balance_usd_b": 219.78,
+                "pool_usd_b": 20769.2,
+                "share_pct": 1.058
+              },
+              {
+                "year": 2029,
+                "users_m": 84.13,
+                "balance_per_user_usd": 3746.0,
+                "balance_usd_b": 315.16,
+                "pool_usd_b": 21703.8,
+                "share_pct": 1.452
+              },
+              {
+                "year": 2030,
+                "users_m": 98.43,
+                "balance_per_user_usd": 4514.0,
+                "balance_usd_b": 444.33,
+                "pool_usd_b": 22680.5,
+                "share_pct": 1.959
+              },
+              {
+                "year": 2031,
+                "users_m": 113.19,
+                "balance_per_user_usd": 5440.0,
+                "balance_usd_b": 615.72,
+                "pool_usd_b": 23701.1,
+                "share_pct": 2.598
+              }
+            ]
+          },
+          "downside_coupled_shock": {
+            "share_2025_pct": 0.371,
+            "share_2026_pct": 0.386,
+            "share_2031_pct": 0.493,
+            "gain_2025_2031_bps": 12.2,
+            "gain_2026_2031_bps": 10.7,
+            "balance_2025_usd_b": 67.52,
+            "balance_2026_usd_b": 71.64,
+            "balance_2031_usd_b": 101.02,
+            "users_2031_m": 44.76,
+            "coupled_rev_shock_pct": -20.8,
+            "y1_mtm_auc_haircut_pct": 7.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 38.0,
+                "balance_per_user_usd": 1777.0,
+                "balance_usd_b": 67.52,
+                "pool_usd_b": 18200.0,
+                "share_pct": 0.371
+              },
+              {
+                "year": 2026,
+                "users_m": 41.17,
+                "balance_per_user_usd": 1740.0,
+                "balance_usd_b": 71.64,
+                "pool_usd_b": 18564.0,
+                "share_pct": 0.386
+              },
+              {
+                "year": 2027,
+                "users_m": 43.69,
+                "balance_per_user_usd": 1833.0,
+                "balance_usd_b": 80.09,
+                "pool_usd_b": 18935.3,
+                "share_pct": 0.423
+              },
+              {
+                "year": 2028,
+                "users_m": 45.41,
+                "balance_per_user_usd": 1931.0,
+                "balance_usd_b": 87.69,
+                "pool_usd_b": 19314.0,
+                "share_pct": 0.454
+              },
+              {
+                "year": 2029,
+                "users_m": 46.2,
+                "balance_per_user_usd": 2034.0,
+                "balance_usd_b": 93.97,
+                "pool_usd_b": 19700.3,
+                "share_pct": 0.477
+              },
+              {
+                "year": 2030,
+                "users_m": 45.99,
+                "balance_per_user_usd": 2142.0,
+                "balance_usd_b": 98.52,
+                "pool_usd_b": 20094.3,
+                "share_pct": 0.49
+              },
+              {
+                "year": 2031,
+                "users_m": 44.76,
+                "balance_per_user_usd": 2257.0,
+                "balance_usd_b": 101.02,
+                "pool_usd_b": 20496.2,
+                "share_pct": 0.493
+              }
+            ]
+          }
+        }
+      }
+    },
+    "KASPI": {
+      "firm_id": "KASPI",
+      "market_pool": "KZ_TR",
+      "role": "Pan-Asia Robust Winner (KZ + Turkiye Pool)",
+      "track_a_core_deposits": {
+        "pool_name": "Kazakhstan + Turkiye Retail Bank Deposits (NBK + BRSA)",
+        "pool_2025_usd_b": 340.0,
+        "scenarios": {
+          "base": {
+            "share_2025_pct": 3.882,
+            "share_2026_pct": 4.447,
+            "share_2031_pct": 7.222,
+            "gain_2025_2031_bps": 334.0,
+            "gain_2026_2031_bps": 277.5,
+            "balance_2025_usd_b": 13.2,
+            "balance_2026_usd_b": 16.48,
+            "balance_2031_usd_b": 41.18,
+            "users_2031_m": 41.21,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 27.5,
+                "balance_per_user_usd": 480.0,
+                "balance_usd_b": 13.2,
+                "pool_usd_b": 340.0,
+                "share_pct": 3.882
+              },
+              {
+                "year": 2026,
+                "users_m": 30.39,
+                "balance_per_user_usd": 542.0,
+                "balance_usd_b": 16.48,
+                "pool_usd_b": 370.6,
+                "share_pct": 4.447
+              },
+              {
+                "year": 2027,
+                "users_m": 33.15,
+                "balance_per_user_usd": 613.0,
+                "balance_usd_b": 20.32,
+                "pool_usd_b": 404.0,
+                "share_pct": 5.03
+              },
+              {
+                "year": 2028,
+                "users_m": 35.71,
+                "balance_per_user_usd": 693.0,
+                "balance_usd_b": 24.73,
+                "pool_usd_b": 440.3,
+                "share_pct": 5.616
+              },
+              {
+                "year": 2029,
+                "users_m": 37.95,
+                "balance_per_user_usd": 783.0,
+                "balance_usd_b": 29.7,
+                "pool_usd_b": 479.9,
+                "share_pct": 6.189
+              },
+              {
+                "year": 2030,
+                "users_m": 39.81,
+                "balance_per_user_usd": 884.0,
+                "balance_usd_b": 35.21,
+                "pool_usd_b": 523.1,
+                "share_pct": 6.731
+              },
+              {
+                "year": 2031,
+                "users_m": 41.21,
+                "balance_per_user_usd": 999.0,
+                "balance_usd_b": 41.18,
+                "pool_usd_b": 570.2,
+                "share_pct": 7.222
+              }
+            ]
+          },
+          "upside": {
+            "share_2025_pct": 3.882,
+            "share_2026_pct": 4.746,
+            "share_2031_pct": 11.352,
+            "gain_2025_2031_bps": 747.0,
+            "gain_2026_2031_bps": 660.6,
+            "balance_2025_usd_b": 13.2,
+            "balance_2026_usd_b": 17.91,
+            "balance_2031_usd_b": 72.19,
+            "users_2031_m": 55.71,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 27.5,
+                "balance_per_user_usd": 480.0,
+                "balance_usd_b": 13.2,
+                "pool_usd_b": 340.0,
+                "share_pct": 3.882
+              },
+              {
+                "year": 2026,
+                "users_m": 31.62,
+                "balance_per_user_usd": 566.0,
+                "balance_usd_b": 17.91,
+                "pool_usd_b": 377.4,
+                "share_pct": 4.746
+              },
+              {
+                "year": 2027,
+                "users_m": 36.05,
+                "balance_per_user_usd": 668.0,
+                "balance_usd_b": 24.1,
+                "pool_usd_b": 418.9,
+                "share_pct": 5.752
+              },
+              {
+                "year": 2028,
+                "users_m": 40.74,
+                "balance_per_user_usd": 789.0,
+                "balance_usd_b": 32.13,
+                "pool_usd_b": 465.0,
+                "share_pct": 6.91
+              },
+              {
+                "year": 2029,
+                "users_m": 45.63,
+                "balance_per_user_usd": 931.0,
+                "balance_usd_b": 42.46,
+                "pool_usd_b": 516.1,
+                "share_pct": 8.227
+              },
+              {
+                "year": 2030,
+                "users_m": 50.65,
+                "balance_per_user_usd": 1098.0,
+                "balance_usd_b": 55.62,
+                "pool_usd_b": 572.9,
+                "share_pct": 9.708
+              },
+              {
+                "year": 2031,
+                "users_m": 55.71,
+                "balance_per_user_usd": 1296.0,
+                "balance_usd_b": 72.19,
+                "pool_usd_b": 635.9,
+                "share_pct": 11.352
+              }
+            ]
+          },
+          "downside_coupled_shock": {
+            "share_2025_pct": 3.882,
+            "share_2026_pct": 3.856,
+            "share_2031_pct": 3.034,
+            "gain_2025_2031_bps": -84.8,
+            "gain_2026_2031_bps": -82.2,
+            "balance_2025_usd_b": 13.2,
+            "balance_2026_usd_b": 13.7,
+            "balance_2031_usd_b": 13.43,
+            "users_2031_m": 25.8,
+            "coupled_rev_shock_pct": -22.7,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 27.5,
+                "balance_per_user_usd": 480.0,
+                "balance_usd_b": 13.2,
+                "pool_usd_b": 340.0,
+                "share_pct": 3.882
+              },
+              {
+                "year": 2026,
+                "users_m": 28.16,
+                "balance_per_user_usd": 487.0,
+                "balance_usd_b": 13.7,
+                "pool_usd_b": 355.3,
+                "share_pct": 3.856
+              },
+              {
+                "year": 2027,
+                "users_m": 28.43,
+                "balance_per_user_usd": 493.0,
+                "balance_usd_b": 14.02,
+                "pool_usd_b": 371.3,
+                "share_pct": 3.777
+              },
+              {
+                "year": 2028,
+                "users_m": 28.31,
+                "balance_per_user_usd": 500.0,
+                "balance_usd_b": 14.16,
+                "pool_usd_b": 388.0,
+                "share_pct": 3.648
+              },
+              {
+                "year": 2029,
+                "users_m": 27.8,
+                "balance_per_user_usd": 507.0,
+                "balance_usd_b": 14.09,
+                "pool_usd_b": 405.5,
+                "share_pct": 3.475
+              },
+              {
+                "year": 2030,
+                "users_m": 26.91,
+                "balance_per_user_usd": 514.0,
+                "balance_usd_b": 13.82,
+                "pool_usd_b": 423.7,
+                "share_pct": 3.262
+              },
+              {
+                "year": 2031,
+                "users_m": 25.8,
+                "balance_per_user_usd": 521.0,
+                "balance_usd_b": 13.43,
+                "pool_usd_b": 442.8,
+                "share_pct": 3.034
+              }
+            ]
+          }
+        }
+      },
+      "track_b_total_client_liquid_wealth": {
+        "pool_name": "Kazakhstan + Turkiye Retail Deposits + Retail Securities",
+        "pool_2025_usd_b": 385.0,
+        "non_cash_market_auc_share": 0.0,
+        "scenarios": {
+          "base": {
+            "share_2025_pct": 3.429,
+            "share_2026_pct": 3.928,
+            "share_2031_pct": 6.378,
+            "gain_2025_2031_bps": 294.9,
+            "gain_2026_2031_bps": 245.0,
+            "balance_2025_usd_b": 13.2,
+            "balance_2026_usd_b": 16.48,
+            "balance_2031_usd_b": 41.18,
+            "users_2031_m": 41.21,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 27.5,
+                "balance_per_user_usd": 480.0,
+                "balance_usd_b": 13.2,
+                "pool_usd_b": 385.0,
+                "share_pct": 3.429
+              },
+              {
+                "year": 2026,
+                "users_m": 30.39,
+                "balance_per_user_usd": 542.0,
+                "balance_usd_b": 16.48,
+                "pool_usd_b": 419.7,
+                "share_pct": 3.928
+              },
+              {
+                "year": 2027,
+                "users_m": 33.15,
+                "balance_per_user_usd": 613.0,
+                "balance_usd_b": 20.32,
+                "pool_usd_b": 457.4,
+                "share_pct": 4.442
+              },
+              {
+                "year": 2028,
+                "users_m": 35.71,
+                "balance_per_user_usd": 693.0,
+                "balance_usd_b": 24.73,
+                "pool_usd_b": 498.6,
+                "share_pct": 4.96
+              },
+              {
+                "year": 2029,
+                "users_m": 37.95,
+                "balance_per_user_usd": 783.0,
+                "balance_usd_b": 29.7,
+                "pool_usd_b": 543.5,
+                "share_pct": 5.466
+              },
+              {
+                "year": 2030,
+                "users_m": 39.81,
+                "balance_per_user_usd": 884.0,
+                "balance_usd_b": 35.21,
+                "pool_usd_b": 592.4,
+                "share_pct": 5.944
+              },
+              {
+                "year": 2031,
+                "users_m": 41.21,
+                "balance_per_user_usd": 999.0,
+                "balance_usd_b": 41.18,
+                "pool_usd_b": 645.7,
+                "share_pct": 6.378
+              }
+            ]
+          },
+          "upside": {
+            "share_2025_pct": 3.429,
+            "share_2026_pct": 4.192,
+            "share_2031_pct": 10.025,
+            "gain_2025_2031_bps": 659.6,
+            "gain_2026_2031_bps": 583.3,
+            "balance_2025_usd_b": 13.2,
+            "balance_2026_usd_b": 17.91,
+            "balance_2031_usd_b": 72.19,
+            "users_2031_m": 55.71,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 27.5,
+                "balance_per_user_usd": 480.0,
+                "balance_usd_b": 13.2,
+                "pool_usd_b": 385.0,
+                "share_pct": 3.429
+              },
+              {
+                "year": 2026,
+                "users_m": 31.62,
+                "balance_per_user_usd": 566.0,
+                "balance_usd_b": 17.91,
+                "pool_usd_b": 427.4,
+                "share_pct": 4.192
+              },
+              {
+                "year": 2027,
+                "users_m": 36.05,
+                "balance_per_user_usd": 668.0,
+                "balance_usd_b": 24.1,
+                "pool_usd_b": 474.4,
+                "share_pct": 5.08
+              },
+              {
+                "year": 2028,
+                "users_m": 40.74,
+                "balance_per_user_usd": 789.0,
+                "balance_usd_b": 32.13,
+                "pool_usd_b": 526.5,
+                "share_pct": 6.102
+              },
+              {
+                "year": 2029,
+                "users_m": 45.63,
+                "balance_per_user_usd": 931.0,
+                "balance_usd_b": 42.46,
+                "pool_usd_b": 584.5,
+                "share_pct": 7.265
+              },
+              {
+                "year": 2030,
+                "users_m": 50.65,
+                "balance_per_user_usd": 1098.0,
+                "balance_usd_b": 55.62,
+                "pool_usd_b": 648.7,
+                "share_pct": 8.573
+              },
+              {
+                "year": 2031,
+                "users_m": 55.71,
+                "balance_per_user_usd": 1296.0,
+                "balance_usd_b": 72.19,
+                "pool_usd_b": 720.1,
+                "share_pct": 10.025
+              }
+            ]
+          },
+          "downside_coupled_shock": {
+            "share_2025_pct": 3.429,
+            "share_2026_pct": 3.405,
+            "share_2031_pct": 2.679,
+            "gain_2025_2031_bps": -75.0,
+            "gain_2026_2031_bps": -72.6,
+            "balance_2025_usd_b": 13.2,
+            "balance_2026_usd_b": 13.7,
+            "balance_2031_usd_b": 13.43,
+            "users_2031_m": 25.8,
+            "coupled_rev_shock_pct": -22.7,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 27.5,
+                "balance_per_user_usd": 480.0,
+                "balance_usd_b": 13.2,
+                "pool_usd_b": 385.0,
+                "share_pct": 3.429
+              },
+              {
+                "year": 2026,
+                "users_m": 28.16,
+                "balance_per_user_usd": 487.0,
+                "balance_usd_b": 13.7,
+                "pool_usd_b": 402.3,
+                "share_pct": 3.405
+              },
+              {
+                "year": 2027,
+                "users_m": 28.43,
+                "balance_per_user_usd": 493.0,
+                "balance_usd_b": 14.02,
+                "pool_usd_b": 420.4,
+                "share_pct": 3.335
+              },
+              {
+                "year": 2028,
+                "users_m": 28.31,
+                "balance_per_user_usd": 500.0,
+                "balance_usd_b": 14.16,
+                "pool_usd_b": 439.3,
+                "share_pct": 3.222
+              },
+              {
+                "year": 2029,
+                "users_m": 27.8,
+                "balance_per_user_usd": 507.0,
+                "balance_usd_b": 14.09,
+                "pool_usd_b": 459.1,
+                "share_pct": 3.068
+              },
+              {
+                "year": 2030,
+                "users_m": 26.91,
+                "balance_per_user_usd": 514.0,
+                "balance_usd_b": 13.82,
+                "pool_usd_b": 479.8,
+                "share_pct": 2.881
+              },
+              {
+                "year": 2031,
+                "users_m": 25.8,
+                "balance_per_user_usd": 521.0,
+                "balance_usd_b": 13.43,
+                "pool_usd_b": 501.4,
+                "share_pct": 2.679
+              }
+            ]
+          }
+        }
+      }
+    },
+    "SE_MONEE": {
+      "firm_id": "SE_MONEE",
+      "market_pool": "ASEAN_6",
+      "role": "Southeast Asia (ASEAN-6) Sub-Regional Leader",
+      "track_a_core_deposits": {
+        "pool_name": "ASEAN-6 Pure Retail Bank Deposits (Ex-Consumer Credit)",
+        "pool_2025_usd_b": 2250.0,
+        "scenarios": {
+          "base": {
+            "share_2025_pct": 0.169,
+            "share_2026_pct": 0.225,
+            "share_2031_pct": 0.662,
+            "gain_2025_2031_bps": 49.3,
+            "gain_2026_2031_bps": 43.7,
+            "balance_2025_usd_b": 3.8,
+            "balance_2026_usd_b": 5.45,
+            "balance_2031_usd_b": 22.99,
+            "users_2031_m": 103.11,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 46.0,
+                "balance_per_user_usd": 83.0,
+                "balance_usd_b": 3.8,
+                "pool_usd_b": 2250.0,
+                "share_pct": 0.169
+              },
+              {
+                "year": 2026,
+                "users_m": 55.89,
+                "balance_per_user_usd": 97.0,
+                "balance_usd_b": 5.45,
+                "pool_usd_b": 2418.8,
+                "share_pct": 0.225
+              },
+              {
+                "year": 2027,
+                "users_m": 66.34,
+                "balance_per_user_usd": 115.0,
+                "balance_usd_b": 7.63,
+                "pool_usd_b": 2600.2,
+                "share_pct": 0.293
+              },
+              {
+                "year": 2028,
+                "users_m": 76.89,
+                "balance_per_user_usd": 136.0,
+                "balance_usd_b": 10.44,
+                "pool_usd_b": 2795.2,
+                "share_pct": 0.373
+              },
+              {
+                "year": 2029,
+                "users_m": 86.96,
+                "balance_per_user_usd": 160.0,
+                "balance_usd_b": 13.93,
+                "pool_usd_b": 3004.8,
+                "share_pct": 0.464
+              },
+              {
+                "year": 2030,
+                "users_m": 95.92,
+                "balance_per_user_usd": 189.0,
+                "balance_usd_b": 18.13,
+                "pool_usd_b": 3230.2,
+                "share_pct": 0.561
+              },
+              {
+                "year": 2031,
+                "users_m": 103.11,
+                "balance_per_user_usd": 223.0,
+                "balance_usd_b": 22.99,
+                "pool_usd_b": 3472.4,
+                "share_pct": 0.662
+              }
+            ]
+          },
+          "upside": {
+            "share_2025_pct": 0.169,
+            "share_2026_pct": 0.248,
+            "share_2031_pct": 1.295,
+            "gain_2025_2031_bps": 112.6,
+            "gain_2026_2031_bps": 104.7,
+            "balance_2025_usd_b": 3.8,
+            "balance_2026_usd_b": 6.08,
+            "balance_2031_usd_b": 48.87,
+            "users_2031_m": 158.84,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 46.0,
+                "balance_per_user_usd": 83.0,
+                "balance_usd_b": 3.8,
+                "pool_usd_b": 2250.0,
+                "share_pct": 0.169
+              },
+              {
+                "year": 2026,
+                "users_m": 59.11,
+                "balance_per_user_usd": 103.0,
+                "balance_usd_b": 6.08,
+                "pool_usd_b": 2452.5,
+                "share_pct": 0.248
+              },
+              {
+                "year": 2027,
+                "users_m": 74.66,
+                "balance_per_user_usd": 128.0,
+                "balance_usd_b": 9.56,
+                "pool_usd_b": 2673.2,
+                "share_pct": 0.358
+              },
+              {
+                "year": 2028,
+                "users_m": 92.65,
+                "balance_per_user_usd": 159.0,
+                "balance_usd_b": 14.77,
+                "pool_usd_b": 2913.8,
+                "share_pct": 0.507
+              },
+              {
+                "year": 2029,
+                "users_m": 112.94,
+                "balance_per_user_usd": 198.0,
+                "balance_usd_b": 22.42,
+                "pool_usd_b": 3176.1,
+                "share_pct": 0.706
+              },
+              {
+                "year": 2030,
+                "users_m": 135.19,
+                "balance_per_user_usd": 247.0,
+                "balance_usd_b": 33.4,
+                "pool_usd_b": 3461.9,
+                "share_pct": 0.965
+              },
+              {
+                "year": 2031,
+                "users_m": 158.84,
+                "balance_per_user_usd": 308.0,
+                "balance_usd_b": 48.87,
+                "pool_usd_b": 3773.5,
+                "share_pct": 1.295
+              }
+            ]
+          },
+          "downside_coupled_shock": {
+            "share_2025_pct": 0.169,
+            "share_2026_pct": 0.182,
+            "share_2031_pct": 0.176,
+            "gain_2025_2031_bps": 0.7,
+            "gain_2026_2031_bps": -0.6,
+            "balance_2025_usd_b": 3.8,
+            "balance_2026_usd_b": 4.28,
+            "balance_2031_usd_b": 5.15,
+            "users_2031_m": 50.87,
+            "coupled_rev_shock_pct": -27.4,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 46.0,
+                "balance_per_user_usd": 83.0,
+                "balance_usd_b": 3.8,
+                "pool_usd_b": 2250.0,
+                "share_pct": 0.169
+              },
+              {
+                "year": 2026,
+                "users_m": 50.05,
+                "balance_per_user_usd": 85.0,
+                "balance_usd_b": 4.28,
+                "pool_usd_b": 2351.2,
+                "share_pct": 0.182
+              },
+              {
+                "year": 2027,
+                "users_m": 53.06,
+                "balance_per_user_usd": 88.0,
+                "balance_usd_b": 4.69,
+                "pool_usd_b": 2457.1,
+                "share_pct": 0.191
+              },
+              {
+                "year": 2028,
+                "users_m": 54.76,
+                "balance_per_user_usd": 91.0,
+                "balance_usd_b": 5.01,
+                "pool_usd_b": 2567.6,
+                "share_pct": 0.195
+              },
+              {
+                "year": 2029,
+                "users_m": 54.98,
+                "balance_per_user_usd": 95.0,
+                "balance_usd_b": 5.2,
+                "pool_usd_b": 2683.2,
+                "share_pct": 0.194
+              },
+              {
+                "year": 2030,
+                "users_m": 53.66,
+                "balance_per_user_usd": 98.0,
+                "balance_usd_b": 5.25,
+                "pool_usd_b": 2803.9,
+                "share_pct": 0.187
+              },
+              {
+                "year": 2031,
+                "users_m": 50.87,
+                "balance_per_user_usd": 101.0,
+                "balance_usd_b": 5.15,
+                "pool_usd_b": 2930.1,
+                "share_pct": 0.176
+              }
+            ]
+          }
+        }
+      },
+      "track_b_total_client_liquid_wealth": {
+        "pool_name": "ASEAN-6 Retail Bank Deposits + Retail Wealth/MMF AUM",
+        "pool_2025_usd_b": 2950.0,
+        "non_cash_market_auc_share": 0.0,
+        "scenarios": {
+          "base": {
+            "share_2025_pct": 0.129,
+            "share_2026_pct": 0.172,
+            "share_2031_pct": 0.505,
+            "gain_2025_2031_bps": 37.6,
+            "gain_2026_2031_bps": 33.3,
+            "balance_2025_usd_b": 3.8,
+            "balance_2026_usd_b": 5.45,
+            "balance_2031_usd_b": 22.99,
+            "users_2031_m": 103.11,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 46.0,
+                "balance_per_user_usd": 83.0,
+                "balance_usd_b": 3.8,
+                "pool_usd_b": 2950.0,
+                "share_pct": 0.129
+              },
+              {
+                "year": 2026,
+                "users_m": 55.89,
+                "balance_per_user_usd": 97.0,
+                "balance_usd_b": 5.45,
+                "pool_usd_b": 3171.2,
+                "share_pct": 0.172
+              },
+              {
+                "year": 2027,
+                "users_m": 66.34,
+                "balance_per_user_usd": 115.0,
+                "balance_usd_b": 7.63,
+                "pool_usd_b": 3409.1,
+                "share_pct": 0.224
+              },
+              {
+                "year": 2028,
+                "users_m": 76.89,
+                "balance_per_user_usd": 136.0,
+                "balance_usd_b": 10.44,
+                "pool_usd_b": 3664.8,
+                "share_pct": 0.285
+              },
+              {
+                "year": 2029,
+                "users_m": 86.96,
+                "balance_per_user_usd": 160.0,
+                "balance_usd_b": 13.93,
+                "pool_usd_b": 3939.6,
+                "share_pct": 0.354
+              },
+              {
+                "year": 2030,
+                "users_m": 95.92,
+                "balance_per_user_usd": 189.0,
+                "balance_usd_b": 18.13,
+                "pool_usd_b": 4235.1,
+                "share_pct": 0.428
+              },
+              {
+                "year": 2031,
+                "users_m": 103.11,
+                "balance_per_user_usd": 223.0,
+                "balance_usd_b": 22.99,
+                "pool_usd_b": 4552.7,
+                "share_pct": 0.505
+              }
+            ]
+          },
+          "upside": {
+            "share_2025_pct": 0.129,
+            "share_2026_pct": 0.189,
+            "share_2031_pct": 0.988,
+            "gain_2025_2031_bps": 85.9,
+            "gain_2026_2031_bps": 79.9,
+            "balance_2025_usd_b": 3.8,
+            "balance_2026_usd_b": 6.08,
+            "balance_2031_usd_b": 48.87,
+            "users_2031_m": 158.84,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 46.0,
+                "balance_per_user_usd": 83.0,
+                "balance_usd_b": 3.8,
+                "pool_usd_b": 2950.0,
+                "share_pct": 0.129
+              },
+              {
+                "year": 2026,
+                "users_m": 59.11,
+                "balance_per_user_usd": 103.0,
+                "balance_usd_b": 6.08,
+                "pool_usd_b": 3215.5,
+                "share_pct": 0.189
+              },
+              {
+                "year": 2027,
+                "users_m": 74.66,
+                "balance_per_user_usd": 128.0,
+                "balance_usd_b": 9.56,
+                "pool_usd_b": 3504.9,
+                "share_pct": 0.273
+              },
+              {
+                "year": 2028,
+                "users_m": 92.65,
+                "balance_per_user_usd": 159.0,
+                "balance_usd_b": 14.77,
+                "pool_usd_b": 3820.3,
+                "share_pct": 0.387
+              },
+              {
+                "year": 2029,
+                "users_m": 112.94,
+                "balance_per_user_usd": 198.0,
+                "balance_usd_b": 22.42,
+                "pool_usd_b": 4164.2,
+                "share_pct": 0.538
+              },
+              {
+                "year": 2030,
+                "users_m": 135.19,
+                "balance_per_user_usd": 247.0,
+                "balance_usd_b": 33.4,
+                "pool_usd_b": 4538.9,
+                "share_pct": 0.736
+              },
+              {
+                "year": 2031,
+                "users_m": 158.84,
+                "balance_per_user_usd": 308.0,
+                "balance_usd_b": 48.87,
+                "pool_usd_b": 4947.4,
+                "share_pct": 0.988
+              }
+            ]
+          },
+          "downside_coupled_shock": {
+            "share_2025_pct": 0.129,
+            "share_2026_pct": 0.139,
+            "share_2031_pct": 0.134,
+            "gain_2025_2031_bps": 0.5,
+            "gain_2026_2031_bps": -0.5,
+            "balance_2025_usd_b": 3.8,
+            "balance_2026_usd_b": 4.28,
+            "balance_2031_usd_b": 5.15,
+            "users_2031_m": 50.87,
+            "coupled_rev_shock_pct": -27.4,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 46.0,
+                "balance_per_user_usd": 83.0,
+                "balance_usd_b": 3.8,
+                "pool_usd_b": 2950.0,
+                "share_pct": 0.129
+              },
+              {
+                "year": 2026,
+                "users_m": 50.05,
+                "balance_per_user_usd": 85.0,
+                "balance_usd_b": 4.28,
+                "pool_usd_b": 3082.8,
+                "share_pct": 0.139
+              },
+              {
+                "year": 2027,
+                "users_m": 53.06,
+                "balance_per_user_usd": 88.0,
+                "balance_usd_b": 4.69,
+                "pool_usd_b": 3221.5,
+                "share_pct": 0.146
+              },
+              {
+                "year": 2028,
+                "users_m": 54.76,
+                "balance_per_user_usd": 91.0,
+                "balance_usd_b": 5.01,
+                "pool_usd_b": 3366.4,
+                "share_pct": 0.149
+              },
+              {
+                "year": 2029,
+                "users_m": 54.98,
+                "balance_per_user_usd": 95.0,
+                "balance_usd_b": 5.2,
+                "pool_usd_b": 3517.9,
+                "share_pct": 0.148
+              },
+              {
+                "year": 2030,
+                "users_m": 53.66,
+                "balance_per_user_usd": 98.0,
+                "balance_usd_b": 5.25,
+                "pool_usd_b": 3676.2,
+                "share_pct": 0.143
+              },
+              {
+                "year": 2031,
+                "users_m": 50.87,
+                "balance_per_user_usd": 101.0,
+                "balance_usd_b": 5.15,
+                "pool_usd_b": 3841.7,
+                "share_pct": 0.134
+              }
+            ]
+          }
+        }
+      }
+    },
+    "CAPITEC": {
+      "firm_id": "CAPITEC",
+      "market_pool": "SOUTH_AFRICA",
+      "role": "Global Appendix Benchmark (South Africa)",
+      "track_a_core_deposits": {
+        "pool_name": "South Africa Household Bank Deposits (SARB)",
+        "pool_2025_usd_b": 240.0,
+        "scenarios": {
+          "base": {
+            "share_2025_pct": 3.792,
+            "share_2026_pct": 4.327,
+            "share_2031_pct": 7.084,
+            "gain_2025_2031_bps": 329.2,
+            "gain_2026_2031_bps": 275.7,
+            "balance_2025_usd_b": 9.1,
+            "balance_2026_usd_b": 11.06,
+            "balance_2031_usd_b": 24.81,
+            "users_2031_m": 22.3,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 15.3,
+                "balance_per_user_usd": 595.0,
+                "balance_usd_b": 9.1,
+                "pool_usd_b": 240.0,
+                "share_pct": 3.792
+              },
+              {
+                "year": 2026,
+                "users_m": 16.75,
+                "balance_per_user_usd": 660.0,
+                "balance_usd_b": 11.06,
+                "pool_usd_b": 255.6,
+                "share_pct": 4.327
+              },
+              {
+                "year": 2027,
+                "users_m": 18.14,
+                "balance_per_user_usd": 733.0,
+                "balance_usd_b": 13.3,
+                "pool_usd_b": 272.2,
+                "share_pct": 4.884
+              },
+              {
+                "year": 2028,
+                "users_m": 19.43,
+                "balance_per_user_usd": 813.0,
+                "balance_usd_b": 15.81,
+                "pool_usd_b": 289.9,
+                "share_pct": 5.452
+              },
+              {
+                "year": 2029,
+                "users_m": 20.58,
+                "balance_per_user_usd": 903.0,
+                "balance_usd_b": 18.58,
+                "pool_usd_b": 308.8,
+                "share_pct": 6.018
+              },
+              {
+                "year": 2030,
+                "users_m": 21.55,
+                "balance_per_user_usd": 1002.0,
+                "balance_usd_b": 21.59,
+                "pool_usd_b": 328.8,
+                "share_pct": 6.567
+              },
+              {
+                "year": 2031,
+                "users_m": 22.3,
+                "balance_per_user_usd": 1112.0,
+                "balance_usd_b": 24.81,
+                "pool_usd_b": 350.2,
+                "share_pct": 7.084
+              }
+            ]
+          },
+          "upside": {
+            "share_2025_pct": 3.792,
+            "share_2026_pct": 4.562,
+            "share_2031_pct": 10.054,
+            "gain_2025_2031_bps": 626.2,
+            "gain_2026_2031_bps": 549.2,
+            "balance_2025_usd_b": 9.1,
+            "balance_2026_usd_b": 11.83,
+            "balance_2031_usd_b": 38.29,
+            "users_2031_m": 27.83,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 15.3,
+                "balance_per_user_usd": 595.0,
+                "balance_usd_b": 9.1,
+                "pool_usd_b": 240.0,
+                "share_pct": 3.792
+              },
+              {
+                "year": 2026,
+                "users_m": 17.29,
+                "balance_per_user_usd": 684.0,
+                "balance_usd_b": 11.83,
+                "pool_usd_b": 259.2,
+                "share_pct": 4.562
+              },
+              {
+                "year": 2027,
+                "users_m": 19.36,
+                "balance_per_user_usd": 787.0,
+                "balance_usd_b": 15.23,
+                "pool_usd_b": 279.9,
+                "share_pct": 5.441
+              },
+              {
+                "year": 2028,
+                "users_m": 21.49,
+                "balance_per_user_usd": 905.0,
+                "balance_usd_b": 19.44,
+                "pool_usd_b": 302.3,
+                "share_pct": 6.431
+              },
+              {
+                "year": 2029,
+                "users_m": 23.64,
+                "balance_per_user_usd": 1040.0,
+                "balance_usd_b": 24.59,
+                "pool_usd_b": 326.5,
+                "share_pct": 7.532
+              },
+              {
+                "year": 2030,
+                "users_m": 25.77,
+                "balance_per_user_usd": 1196.0,
+                "balance_usd_b": 30.83,
+                "pool_usd_b": 352.6,
+                "share_pct": 8.743
+              },
+              {
+                "year": 2031,
+                "users_m": 27.83,
+                "balance_per_user_usd": 1376.0,
+                "balance_usd_b": 38.29,
+                "pool_usd_b": 380.8,
+                "share_pct": 10.054
+              }
+            ]
+          },
+          "downside_coupled_shock": {
+            "share_2025_pct": 3.792,
+            "share_2026_pct": 3.795,
+            "share_2031_pct": 3.185,
+            "gain_2025_2031_bps": -60.7,
+            "gain_2026_2031_bps": -61.0,
+            "balance_2025_usd_b": 9.1,
+            "balance_2026_usd_b": 9.43,
+            "balance_2031_usd_b": 9.4,
+            "users_2031_m": 14.94,
+            "coupled_rev_shock_pct": -23.5,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 15.3,
+                "balance_per_user_usd": 595.0,
+                "balance_usd_b": 9.1,
+                "pool_usd_b": 240.0,
+                "share_pct": 3.792
+              },
+              {
+                "year": 2026,
+                "users_m": 15.7,
+                "balance_per_user_usd": 600.0,
+                "balance_usd_b": 9.43,
+                "pool_usd_b": 248.4,
+                "share_pct": 3.795
+              },
+              {
+                "year": 2027,
+                "users_m": 15.92,
+                "balance_per_user_usd": 606.0,
+                "balance_usd_b": 9.65,
+                "pool_usd_b": 257.1,
+                "share_pct": 3.754
+              },
+              {
+                "year": 2028,
+                "users_m": 15.96,
+                "balance_per_user_usd": 612.0,
+                "balance_usd_b": 9.76,
+                "pool_usd_b": 266.1,
+                "share_pct": 3.669
+              },
+              {
+                "year": 2029,
+                "users_m": 15.8,
+                "balance_per_user_usd": 618.0,
+                "balance_usd_b": 9.76,
+                "pool_usd_b": 275.4,
+                "share_pct": 3.543
+              },
+              {
+                "year": 2030,
+                "users_m": 15.46,
+                "balance_per_user_usd": 623.0,
+                "balance_usd_b": 9.64,
+                "pool_usd_b": 285.0,
+                "share_pct": 3.38
+              },
+              {
+                "year": 2031,
+                "users_m": 14.94,
+                "balance_per_user_usd": 629.0,
+                "balance_usd_b": 9.4,
+                "pool_usd_b": 295.0,
+                "share_pct": 3.185
+              }
+            ]
+          }
+        }
+      },
+      "track_b_total_client_liquid_wealth": {
+        "pool_name": "South Africa Household Deposits + Retail Unit Trusts/Equities",
+        "pool_2025_usd_b": 420.0,
+        "non_cash_market_auc_share": 0.0,
+        "scenarios": {
+          "base": {
+            "share_2025_pct": 2.167,
+            "share_2026_pct": 2.473,
+            "share_2031_pct": 4.048,
+            "gain_2025_2031_bps": 188.1,
+            "gain_2026_2031_bps": 157.5,
+            "balance_2025_usd_b": 9.1,
+            "balance_2026_usd_b": 11.06,
+            "balance_2031_usd_b": 24.81,
+            "users_2031_m": 22.3,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 15.3,
+                "balance_per_user_usd": 595.0,
+                "balance_usd_b": 9.1,
+                "pool_usd_b": 420.0,
+                "share_pct": 2.167
+              },
+              {
+                "year": 2026,
+                "users_m": 16.75,
+                "balance_per_user_usd": 660.0,
+                "balance_usd_b": 11.06,
+                "pool_usd_b": 447.3,
+                "share_pct": 2.473
+              },
+              {
+                "year": 2027,
+                "users_m": 18.14,
+                "balance_per_user_usd": 733.0,
+                "balance_usd_b": 13.3,
+                "pool_usd_b": 476.4,
+                "share_pct": 2.791
+              },
+              {
+                "year": 2028,
+                "users_m": 19.43,
+                "balance_per_user_usd": 813.0,
+                "balance_usd_b": 15.81,
+                "pool_usd_b": 507.3,
+                "share_pct": 3.116
+              },
+              {
+                "year": 2029,
+                "users_m": 20.58,
+                "balance_per_user_usd": 903.0,
+                "balance_usd_b": 18.58,
+                "pool_usd_b": 540.3,
+                "share_pct": 3.439
+              },
+              {
+                "year": 2030,
+                "users_m": 21.55,
+                "balance_per_user_usd": 1002.0,
+                "balance_usd_b": 21.59,
+                "pool_usd_b": 575.4,
+                "share_pct": 3.753
+              },
+              {
+                "year": 2031,
+                "users_m": 22.3,
+                "balance_per_user_usd": 1112.0,
+                "balance_usd_b": 24.81,
+                "pool_usd_b": 612.8,
+                "share_pct": 4.048
+              }
+            ]
+          },
+          "upside": {
+            "share_2025_pct": 2.167,
+            "share_2026_pct": 2.607,
+            "share_2031_pct": 5.745,
+            "gain_2025_2031_bps": 357.8,
+            "gain_2026_2031_bps": 313.8,
+            "balance_2025_usd_b": 9.1,
+            "balance_2026_usd_b": 11.83,
+            "balance_2031_usd_b": 38.29,
+            "users_2031_m": 27.83,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 15.3,
+                "balance_per_user_usd": 595.0,
+                "balance_usd_b": 9.1,
+                "pool_usd_b": 420.0,
+                "share_pct": 2.167
+              },
+              {
+                "year": 2026,
+                "users_m": 17.29,
+                "balance_per_user_usd": 684.0,
+                "balance_usd_b": 11.83,
+                "pool_usd_b": 453.6,
+                "share_pct": 2.607
+              },
+              {
+                "year": 2027,
+                "users_m": 19.36,
+                "balance_per_user_usd": 787.0,
+                "balance_usd_b": 15.23,
+                "pool_usd_b": 489.9,
+                "share_pct": 3.109
+              },
+              {
+                "year": 2028,
+                "users_m": 21.49,
+                "balance_per_user_usd": 905.0,
+                "balance_usd_b": 19.44,
+                "pool_usd_b": 529.1,
+                "share_pct": 3.675
+              },
+              {
+                "year": 2029,
+                "users_m": 23.64,
+                "balance_per_user_usd": 1040.0,
+                "balance_usd_b": 24.59,
+                "pool_usd_b": 571.4,
+                "share_pct": 4.304
+              },
+              {
+                "year": 2030,
+                "users_m": 25.77,
+                "balance_per_user_usd": 1196.0,
+                "balance_usd_b": 30.83,
+                "pool_usd_b": 617.1,
+                "share_pct": 4.996
+              },
+              {
+                "year": 2031,
+                "users_m": 27.83,
+                "balance_per_user_usd": 1376.0,
+                "balance_usd_b": 38.29,
+                "pool_usd_b": 666.5,
+                "share_pct": 5.745
+              }
+            ]
+          },
+          "downside_coupled_shock": {
+            "share_2025_pct": 2.167,
+            "share_2026_pct": 2.168,
+            "share_2031_pct": 1.82,
+            "gain_2025_2031_bps": -34.7,
+            "gain_2026_2031_bps": -34.8,
+            "balance_2025_usd_b": 9.1,
+            "balance_2026_usd_b": 9.43,
+            "balance_2031_usd_b": 9.4,
+            "users_2031_m": 14.94,
+            "coupled_rev_shock_pct": -23.5,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 15.3,
+                "balance_per_user_usd": 595.0,
+                "balance_usd_b": 9.1,
+                "pool_usd_b": 420.0,
+                "share_pct": 2.167
+              },
+              {
+                "year": 2026,
+                "users_m": 15.7,
+                "balance_per_user_usd": 600.0,
+                "balance_usd_b": 9.43,
+                "pool_usd_b": 434.7,
+                "share_pct": 2.168
+              },
+              {
+                "year": 2027,
+                "users_m": 15.92,
+                "balance_per_user_usd": 606.0,
+                "balance_usd_b": 9.65,
+                "pool_usd_b": 449.9,
+                "share_pct": 2.145
+              },
+              {
+                "year": 2028,
+                "users_m": 15.96,
+                "balance_per_user_usd": 612.0,
+                "balance_usd_b": 9.76,
+                "pool_usd_b": 465.7,
+                "share_pct": 2.097
+              },
+              {
+                "year": 2029,
+                "users_m": 15.8,
+                "balance_per_user_usd": 618.0,
+                "balance_usd_b": 9.76,
+                "pool_usd_b": 482.0,
+                "share_pct": 2.025
+              },
+              {
+                "year": 2030,
+                "users_m": 15.46,
+                "balance_per_user_usd": 623.0,
+                "balance_usd_b": 9.64,
+                "pool_usd_b": 498.8,
+                "share_pct": 1.932
+              },
+              {
+                "year": 2031,
+                "users_m": 14.94,
+                "balance_per_user_usd": 629.0,
+                "balance_usd_b": 9.4,
+                "pool_usd_b": 516.3,
+                "share_pct": 1.82
+              }
+            ]
+          }
+        }
+      }
+    },
+    "MACQUARIE_BFS": {
+      "firm_id": "MACQUARIE_BFS",
+      "market_pool": "AUSTRALIA",
+      "role": "Global Appendix Benchmark (Australia)",
+      "track_a_core_deposits": {
+        "pool_name": "Australia Household & SME Deposits (APRA Monthly ADI)",
+        "pool_2025_usd_b": 1660.0,
+        "scenarios": {
+          "base": {
+            "share_2025_pct": 8.434,
+            "share_2026_pct": 9.477,
+            "share_2031_pct": 13.598,
+            "gain_2025_2031_bps": 516.4,
+            "gain_2026_2031_bps": 412.1,
+            "balance_2025_usd_b": 140.0,
+            "balance_2026_usd_b": 165.5,
+            "balance_2031_usd_b": 305.97,
+            "users_2031_m": 3.44,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 2.3,
+                "balance_per_user_usd": 60870.0,
+                "balance_usd_b": 140.0,
+                "pool_usd_b": 1660.0,
+                "share_pct": 8.434
+              },
+              {
+                "year": 2026,
+                "users_m": 2.55,
+                "balance_per_user_usd": 64826.0,
+                "balance_usd_b": 165.5,
+                "pool_usd_b": 1746.3,
+                "share_pct": 9.477
+              },
+              {
+                "year": 2027,
+                "users_m": 2.79,
+                "balance_per_user_usd": 69040.0,
+                "balance_usd_b": 192.83,
+                "pool_usd_b": 1837.1,
+                "share_pct": 10.496
+              },
+              {
+                "year": 2028,
+                "users_m": 3.01,
+                "balance_per_user_usd": 73527.0,
+                "balance_usd_b": 221.38,
+                "pool_usd_b": 1932.7,
+                "share_pct": 11.455
+              },
+              {
+                "year": 2029,
+                "users_m": 3.2,
+                "balance_per_user_usd": 78307.0,
+                "balance_usd_b": 250.39,
+                "pool_usd_b": 2033.2,
+                "share_pct": 12.315
+              },
+              {
+                "year": 2030,
+                "users_m": 3.34,
+                "balance_per_user_usd": 83397.0,
+                "balance_usd_b": 278.93,
+                "pool_usd_b": 2138.9,
+                "share_pct": 13.041
+              },
+              {
+                "year": 2031,
+                "users_m": 3.44,
+                "balance_per_user_usd": 88817.0,
+                "balance_usd_b": 305.97,
+                "pool_usd_b": 2250.1,
+                "share_pct": 13.598
+              }
+            ]
+          },
+          "upside": {
+            "share_2025_pct": 8.434,
+            "share_2026_pct": 9.735,
+            "share_2031_pct": 15.608,
+            "gain_2025_2031_bps": 717.4,
+            "gain_2026_2031_bps": 587.3,
+            "balance_2025_usd_b": 140.0,
+            "balance_2026_usd_b": 171.61,
+            "balance_2031_usd_b": 371.7,
+            "users_2031_m": 3.85,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 2.3,
+                "balance_per_user_usd": 60870.0,
+                "balance_usd_b": 140.0,
+                "pool_usd_b": 1660.0,
+                "share_pct": 8.434
+              },
+              {
+                "year": 2026,
+                "users_m": 2.61,
+                "balance_per_user_usd": 65739.0,
+                "balance_usd_b": 171.61,
+                "pool_usd_b": 1762.9,
+                "share_pct": 9.735
+              },
+              {
+                "year": 2027,
+                "users_m": 2.92,
+                "balance_per_user_usd": 70998.0,
+                "balance_usd_b": 207.03,
+                "pool_usd_b": 1872.2,
+                "share_pct": 11.058
+              },
+              {
+                "year": 2028,
+                "users_m": 3.2,
+                "balance_per_user_usd": 76678.0,
+                "balance_usd_b": 245.72,
+                "pool_usd_b": 1988.3,
+                "share_pct": 12.358
+              },
+              {
+                "year": 2029,
+                "users_m": 3.46,
+                "balance_per_user_usd": 82812.0,
+                "balance_usd_b": 286.88,
+                "pool_usd_b": 2111.6,
+                "share_pct": 13.586
+              },
+              {
+                "year": 2030,
+                "users_m": 3.68,
+                "balance_per_user_usd": 89437.0,
+                "balance_usd_b": 329.35,
+                "pool_usd_b": 2242.5,
+                "share_pct": 14.687
+              },
+              {
+                "year": 2031,
+                "users_m": 3.85,
+                "balance_per_user_usd": 96592.0,
+                "balance_usd_b": 371.7,
+                "pool_usd_b": 2381.5,
+                "share_pct": 15.608
+              }
+            ]
+          },
+          "downside_coupled_shock": {
+            "share_2025_pct": 8.434,
+            "share_2026_pct": 8.516,
+            "share_2031_pct": 7.072,
+            "gain_2025_2031_bps": -136.2,
+            "gain_2026_2031_bps": -144.4,
+            "balance_2025_usd_b": 140.0,
+            "balance_2026_usd_b": 145.61,
+            "balance_2031_usd_b": 140.18,
+            "users_2031_m": 2.19,
+            "coupled_rev_shock_pct": -22.9,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 2.3,
+                "balance_per_user_usd": 60870.0,
+                "balance_usd_b": 140.0,
+                "pool_usd_b": 1660.0,
+                "share_pct": 8.434
+              },
+              {
+                "year": 2026,
+                "users_m": 2.37,
+                "balance_per_user_usd": 61364.0,
+                "balance_usd_b": 145.61,
+                "pool_usd_b": 1709.8,
+                "share_pct": 8.516
+              },
+              {
+                "year": 2027,
+                "users_m": 2.41,
+                "balance_per_user_usd": 61863.0,
+                "balance_usd_b": 149.09,
+                "pool_usd_b": 1761.1,
+                "share_pct": 8.466
+              },
+              {
+                "year": 2028,
+                "users_m": 2.41,
+                "balance_per_user_usd": 62365.0,
+                "balance_usd_b": 150.25,
+                "pool_usd_b": 1813.9,
+                "share_pct": 8.283
+              },
+              {
+                "year": 2029,
+                "users_m": 2.37,
+                "balance_per_user_usd": 62872.0,
+                "balance_usd_b": 149.0,
+                "pool_usd_b": 1868.3,
+                "share_pct": 7.975
+              },
+              {
+                "year": 2030,
+                "users_m": 2.29,
+                "balance_per_user_usd": 63383.0,
+                "balance_usd_b": 145.35,
+                "pool_usd_b": 1924.4,
+                "share_pct": 7.553
+              },
+              {
+                "year": 2031,
+                "users_m": 2.19,
+                "balance_per_user_usd": 63898.0,
+                "balance_usd_b": 140.18,
+                "pool_usd_b": 1982.1,
+                "share_pct": 7.072
+              }
+            ]
+          }
+        }
+      },
+      "track_b_total_client_liquid_wealth": {
+        "pool_name": "Australia Household/SME Deposits + Retail Super/Wrap Proxy",
+        "pool_2025_usd_b": 2600.0,
+        "non_cash_market_auc_share": 0.429,
+        "scenarios": {
+          "base": {
+            "share_2025_pct": 9.423,
+            "share_2026_pct": 10.589,
+            "share_2031_pct": 15.193,
+            "gain_2025_2031_bps": 577.0,
+            "gain_2026_2031_bps": 460.4,
+            "balance_2025_usd_b": 245.0,
+            "balance_2026_usd_b": 289.63,
+            "balance_2031_usd_b": 535.45,
+            "users_2031_m": 3.44,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 2.3,
+                "balance_per_user_usd": 106522.0,
+                "balance_usd_b": 245.0,
+                "pool_usd_b": 2600.0,
+                "share_pct": 9.423
+              },
+              {
+                "year": 2026,
+                "users_m": 2.55,
+                "balance_per_user_usd": 113446.0,
+                "balance_usd_b": 289.63,
+                "pool_usd_b": 2735.2,
+                "share_pct": 10.589
+              },
+              {
+                "year": 2027,
+                "users_m": 2.79,
+                "balance_per_user_usd": 120820.0,
+                "balance_usd_b": 337.45,
+                "pool_usd_b": 2877.4,
+                "share_pct": 11.727
+              },
+              {
+                "year": 2028,
+                "users_m": 3.01,
+                "balance_per_user_usd": 128673.0,
+                "balance_usd_b": 387.41,
+                "pool_usd_b": 3027.1,
+                "share_pct": 12.798
+              },
+              {
+                "year": 2029,
+                "users_m": 3.2,
+                "balance_per_user_usd": 137037.0,
+                "balance_usd_b": 438.18,
+                "pool_usd_b": 3184.5,
+                "share_pct": 13.76
+              },
+              {
+                "year": 2030,
+                "users_m": 3.34,
+                "balance_per_user_usd": 145944.0,
+                "balance_usd_b": 488.12,
+                "pool_usd_b": 3350.1,
+                "share_pct": 14.571
+              },
+              {
+                "year": 2031,
+                "users_m": 3.44,
+                "balance_per_user_usd": 155430.0,
+                "balance_usd_b": 535.45,
+                "pool_usd_b": 3524.3,
+                "share_pct": 15.193
+              }
+            ]
+          },
+          "upside": {
+            "share_2025_pct": 9.423,
+            "share_2026_pct": 10.876,
+            "share_2031_pct": 17.439,
+            "gain_2025_2031_bps": 801.6,
+            "gain_2026_2031_bps": 656.3,
+            "balance_2025_usd_b": 245.0,
+            "balance_2026_usd_b": 300.32,
+            "balance_2031_usd_b": 650.47,
+            "users_2031_m": 3.85,
+            "coupled_rev_shock_pct": -0.0,
+            "y1_mtm_auc_haircut_pct": 0.0,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 2.3,
+                "balance_per_user_usd": 106522.0,
+                "balance_usd_b": 245.0,
+                "pool_usd_b": 2600.0,
+                "share_pct": 9.423
+              },
+              {
+                "year": 2026,
+                "users_m": 2.61,
+                "balance_per_user_usd": 115043.0,
+                "balance_usd_b": 300.32,
+                "pool_usd_b": 2761.2,
+                "share_pct": 10.876
+              },
+              {
+                "year": 2027,
+                "users_m": 2.92,
+                "balance_per_user_usd": 124247.0,
+                "balance_usd_b": 362.3,
+                "pool_usd_b": 2932.4,
+                "share_pct": 12.355
+              },
+              {
+                "year": 2028,
+                "users_m": 3.2,
+                "balance_per_user_usd": 134187.0,
+                "balance_usd_b": 430.02,
+                "pool_usd_b": 3114.2,
+                "share_pct": 13.808
+              },
+              {
+                "year": 2029,
+                "users_m": 3.46,
+                "balance_per_user_usd": 144922.0,
+                "balance_usd_b": 502.03,
+                "pool_usd_b": 3307.3,
+                "share_pct": 15.18
+              },
+              {
+                "year": 2030,
+                "users_m": 3.68,
+                "balance_per_user_usd": 156515.0,
+                "balance_usd_b": 576.36,
+                "pool_usd_b": 3512.3,
+                "share_pct": 16.409
+              },
+              {
+                "year": 2031,
+                "users_m": 3.85,
+                "balance_per_user_usd": 169037.0,
+                "balance_usd_b": 650.47,
+                "pool_usd_b": 3730.1,
+                "share_pct": 17.439
+              }
+            ]
+          },
+          "downside_coupled_shock": {
+            "share_2025_pct": 9.423,
+            "share_2026_pct": 8.494,
+            "share_2031_pct": 7.054,
+            "gain_2025_2031_bps": -236.9,
+            "gain_2026_2031_bps": -144.0,
+            "balance_2025_usd_b": 245.0,
+            "balance_2026_usd_b": 227.48,
+            "balance_2031_usd_b": 219.0,
+            "users_2031_m": 2.19,
+            "coupled_rev_shock_pct": -22.9,
+            "y1_mtm_auc_haircut_pct": 10.7,
+            "trajectory": [
+              {
+                "year": 2025,
+                "users_m": 2.3,
+                "balance_per_user_usd": 106522.0,
+                "balance_usd_b": 245.0,
+                "pool_usd_b": 2600.0,
+                "share_pct": 9.423
+              },
+              {
+                "year": 2026,
+                "users_m": 2.37,
+                "balance_per_user_usd": 95870.0,
+                "balance_usd_b": 227.48,
+                "pool_usd_b": 2678.0,
+                "share_pct": 8.494
+              },
+              {
+                "year": 2027,
+                "users_m": 2.41,
+                "balance_per_user_usd": 96649.0,
+                "balance_usd_b": 232.92,
+                "pool_usd_b": 2758.3,
+                "share_pct": 8.444
+              },
+              {
+                "year": 2028,
+                "users_m": 2.41,
+                "balance_per_user_usd": 97434.0,
+                "balance_usd_b": 234.74,
+                "pool_usd_b": 2841.1,
+                "share_pct": 8.262
+              },
+              {
+                "year": 2029,
+                "users_m": 2.37,
+                "balance_per_user_usd": 98225.0,
+                "balance_usd_b": 232.78,
+                "pool_usd_b": 2926.3,
+                "share_pct": 7.955
+              },
+              {
+                "year": 2030,
+                "users_m": 2.29,
+                "balance_per_user_usd": 99023.0,
+                "balance_usd_b": 227.08,
+                "pool_usd_b": 3014.1,
+                "share_pct": 7.534
+              },
+              {
+                "year": 2031,
+                "users_m": 2.19,
+                "balance_per_user_usd": 99828.0,
+                "balance_usd_b": 219.0,
+                "pool_usd_b": 3104.5,
+                "share_pct": 7.054
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

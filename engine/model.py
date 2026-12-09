@@ -2064,7 +2064,7 @@ CANDIDATES: List[Dict[str, Any]] = [{'id': 'HOOD',
                                     'note': 'FY2025 Form 20-F KZT 2,237,870M operating income / KZT '
                                             '4,043,328M consolidated revenue = 55.35% statutory operating '
                                             'margin (fixes v2-m1 perimeter identity)'},
-              'roe_pct': {'val': 41.0,
+              'roe_pct': {'val': 41.04,
                           'tier': 'verified_filing',
                           'note': '41.04% audited FY2025 ROE (world-leading)'},
               'risk_adj_cost_ratio_pct': {'val': 44.65,
@@ -3038,15 +3038,20 @@ def score_candidate(firm: Dict[str, Any]) -> Dict[str, Any]:
         + 0.30 * clamp(d["macro_resilience_score"]["val"])
     )
 
+    p1_r = round(pillar_1, 2)
+    p2_r = round(pillar_2, 2)
+    p3_r = round(pillar_3, 2)
+    p4_r = round(pillar_4, 2)
+
     regime_scores: Dict[str, float] = {}
     for regime_name, w in WEIGHT_REGIMES.items():
         comp = (
-            pillar_1 * w["pillar_1_adoption"]
-            + pillar_2 * w["pillar_2_product"]
-            + pillar_3 * w["pillar_3_efficiency"]
-            + pillar_4 * w["pillar_4_durability"]
+            p1_r * w["pillar_1_adoption"]
+            + p2_r * w["pillar_2_product"]
+            + p3_r * w["pillar_3_efficiency"]
+            + p4_r * w["pillar_4_durability"]
         )
-        regime_scores[regime_name] = round(comp, 2)
+        regime_scores[regime_name] = int(comp * 100.0 + 0.5 + 1e-9) / 100.0
 
     dq = check_disqualifications(firm)
 
@@ -3575,8 +3580,7 @@ def main() -> None:
         )
         eligible_d1_d2 = [
             s for s in all_challengers
-            if (not s["disqualification_check"]["fails_d1_profitability"])
-            and (not s["disqualification_check"]["fails_d2_superapp_breadth"])
+            if s["disqualification_check"]["eligible_for_crown"]
         ]
         benchmarks = sorted(
             [s for s in cont_firms if s["is_incumbent_benchmark"]],

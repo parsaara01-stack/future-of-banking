@@ -861,8 +861,8 @@
           "winner_id": "HOOD",
           "winner_score": 70.92,
           "runner_up_id": "SOFI",
-          "runner_up_score": 63.85,
-          "margin": 7.07
+          "runner_up_score": 63.84,
+          "margin": 7.08
         },
         "charter_durability_heavy": {
           "winner_id": "SOFI",
@@ -1156,7 +1156,7 @@
           "id": "KAKAOBANK",
           "name": "KakaoBank",
           "sub_region": "East Asia (South Korea)",
-          "composite_baseline": 69.36,
+          "composite_baseline": 69.37,
           "pillars": {
             "pillar_1_adoption": 55.66,
             "pillar_2_product": 79.0,
@@ -1469,7 +1469,7 @@
         "baseline": 66.89,
         "adoption_heavy": 66.73,
         "superapp_product_heavy": 70.24,
-        "unit_econ_heavy": 63.85,
+        "unit_econ_heavy": 63.84,
         "charter_durability_heavy": 71.38
       },
       "disqualification_check": {
@@ -1530,7 +1530,7 @@
       "composite_baseline": 60.98,
       "composite_by_regime": {
         "baseline": 60.98,
-        "adoption_heavy": 61.34,
+        "adoption_heavy": 61.33,
         "superapp_product_heavy": 61.73,
         "unit_econ_heavy": 59.51,
         "charter_durability_heavy": 63.62
@@ -2109,7 +2109,7 @@
         "baseline": 68.37,
         "adoption_heavy": 66.48,
         "superapp_product_heavy": 68.24,
-        "unit_econ_heavy": 72.26,
+        "unit_econ_heavy": 72.27,
         "charter_durability_heavy": 72.05
       },
       "disqualification_check": {
@@ -2239,7 +2239,7 @@
       "composite_baseline": 57.13,
       "composite_by_regime": {
         "baseline": 57.13,
-        "adoption_heavy": 57.02,
+        "adoption_heavy": 57.01,
         "superapp_product_heavy": 55.76,
         "unit_econ_heavy": 58.74,
         "charter_durability_heavy": 61.1
@@ -2390,7 +2390,7 @@
         "revenue_usd_b": 8.0,
         "net_income_usd_b": 2.11,
         "pretax_margin_pct": 55.35,
-        "roe_pct": 41.0,
+        "roe_pct": 41.04,
         "risk_adj_cost_ratio_pct": 44.65,
         "opex_ex_provisions_pct": 32.0,
         "core_deposits_usd_b": 13.2,
@@ -2498,9 +2498,9 @@
         "p3_rev_growth": 28.0,
         "p3_profitability_score": 57.67
       },
-      "composite_baseline": 69.36,
+      "composite_baseline": 69.37,
       "composite_by_regime": {
-        "baseline": 69.36,
+        "baseline": 69.37,
         "adoption_heavy": 67.98,
         "superapp_product_heavy": 72.65,
         "unit_econ_heavy": 68.85,
@@ -2760,7 +2760,7 @@
       "composite_baseline": 67.41,
       "composite_by_regime": {
         "baseline": 67.41,
-        "adoption_heavy": 63.83,
+        "adoption_heavy": 63.84,
         "superapp_product_heavy": 73.01,
         "unit_econ_heavy": 68.96,
         "charter_durability_heavy": 74.79
@@ -2825,7 +2825,7 @@
         "baseline": 69.91,
         "adoption_heavy": 67.45,
         "superapp_product_heavy": 73.56,
-        "unit_econ_heavy": 71.18,
+        "unit_econ_heavy": 71.17,
         "charter_durability_heavy": 71.97
       },
       "disqualification_check": {
@@ -8904,7 +8904,7 @@
           "note": "FY2025 Form 20-F KZT 2,237,870M operating income / KZT 4,043,328M consolidated revenue = 55.35% statutory operating margin (fixes v2-m1 perimeter identity)"
         },
         "roe_pct": {
-          "val": 41.0,
+          "val": 41.04,
           "tier": "verified_filing",
           "note": "41.04% audited FY2025 ROE (world-leading)"
         },
@@ -10114,12 +10114,13 @@
     function computeScore(card) {
       const p = getEffectivePillars(card);
       const sumW = weights[0] + weights[1] + weights[2] + weights[3];
-      return (
+      const raw = (
         p.pillar_1_adoption * (weights[0] / sumW) +
         p.pillar_2_product * (weights[1] / sumW) +
         p.pillar_3_efficiency * (weights[2] / sumW) +
         p.pillar_4_durability * (weights[3] / sumW)
       );
+      return Math.floor(raw * 100 + 0.5 + 1e-9) / 100;
     }
 
     function renderTournament() {
@@ -10195,18 +10196,31 @@
         const dq = r.disqualification_check;
         const isWin = liveWinnerIds.has(r.id);
         let badge = '<span class="badge b-ok">Eligible</span>';
-        if (r.is_incumbent_benchmark) badge = '<span class="badge b-bm">Incumbent Control</span>';
-        else if (isWin) badge = '<span class="badge b-win">Winner (#1)</span>';
-        else if (r.id === "SE_MONEE") badge = '<span class="badge b-sub">ASEAN-6 #1</span>';
-        else if (dq.fails_d1_profitability && dq.fails_d2_superapp_breadth) badge = '<span class="badge b-dq">Disq. (D1, D2)</span>';
-        else if (dq.fails_d1_profitability) badge = '<span class="badge b-dq">Disq. (D1 Loss)</span>';
-        else if (dq.fails_d2_superapp_breadth) badge = '<span class="badge b-dq">Disq. (D2 Breadth)</span>';
+        const dTags = [];
+        if (dq.fails_d1_profitability) dTags.push("D1");
+        if (dq.fails_d2_superapp_breadth) dTags.push("D2");
+        if (dq.fails_d3_statutory_70pct) dTags.push("D3");
+
+        if (r.is_incumbent_benchmark) {
+          badge = '<span class="badge b-bm">Incumbent Control</span>';
+        } else if (r.continent === "Global Appendix") {
+          badge = dq.fails_d3_statutory_70pct
+            ? '<span class="badge b-bm">Appendix (D3 Private)</span>'
+            : '<span class="badge b-bm">Appendix Benchmark</span>';
+        } else if (isWin) {
+          badge = '<span class="badge b-win">Winner (#1)</span>';
+        } else if (r.id === "SE_MONEE" && dTags.length === 0) {
+          badge = '<span class="badge b-sub">ASEAN-6 #1</span>';
+        } else if (dTags.length > 0) {
+          badge = `<span class="badge b-dq">Disq. (${dTags.join(", ")})</span>`;
+        }
 
         const ki = r.key_inputs;
         let cts = ki.annual_cost_to_serve_usd;
         if (usHeadlineMode && r.id === "HOOD") cts = 88.15;
         const depStr = ki.core_deposits_usd_b >= 1000 ? "$" + (ki.core_deposits_usd_b / 1000).toFixed(2) + "T" : "$" + ki.core_deposits_usd_b.toFixed(1) + "B";
         const assStr = ki.total_client_assets_usd_b >= 1000 ? "$" + (ki.total_client_assets_usd_b / 1000).toFixed(2) + "T" : "$" + ki.total_client_assets_usd_b.toFixed(1) + "B";
+        const ctsFmt = (usHeadlineMode && r.id === "HOOD") ? "$88.15/yr" : ("$" + cts.toFixed(1) + "/yr");
         const rowCls = isWin ? "clickable-row row-winner" : (r.is_incumbent_benchmark ? "clickable-row row-bm" : "clickable-row");
         const shortReg = r.continent.replace("North America (US Core)", "US Core").replace("Asia (Pan-Asia)", "Pan-Asia");
 
@@ -10219,7 +10233,7 @@
             <td>${r.effPillars.pillar_2_product.toFixed(1)}</td>
             <td>${r.effPillars.pillar_3_efficiency.toFixed(1)}</td>
             <td>${r.effPillars.pillar_4_durability.toFixed(1)}</td>
-            <td>$${cts.toFixed(1)}/yr</td>
+            <td>${ctsFmt}</td>
             <td>${ki.risk_adj_cost_ratio_pct.toFixed(1)}%</td>
             <td>${depStr}</td>
             <td>${assStr}</td>
@@ -10271,7 +10285,16 @@
       ];
       const finList = finKeys.map(([k, lbl]) => {
         const mv = m[k];
-        return `<li><strong>${lbl}: ${mv.val}</strong> <span class="badge b-ok">${mv.tier}</span><span class="kv-note">${mv.note}</span></li>`;
+        let valDisp = mv.val;
+        let noteDisp = mv.note;
+        if (usHeadlineMode && fid === "HOOD" && k === "active_users_m") {
+          valDisp = "27.0 (Form 10-K 45-Day Funded Mode)";
+        } else if (usHeadlineMode && fid === "HOOD" && k === "annual_cost_to_serve_usd") {
+          valDisp = "88.15 ($2.38B OpEx / 27.0M Funded Mode)";
+        } else if (usHeadlineMode && fid === "SOFI" && k === "active_users_m") {
+          valDisp = "13.6 (Form 10-K Cumulative Members Mode)";
+        }
+        return `<li><strong>${lbl}: ${valDisp}</strong> <span class="badge b-ok">${mv.tier}</span><span class="kv-note">${noteDisp}</span></li>`;
       }).join("") + `<li><strong>Charter &amp; Deposit Protection (P4: ${sc.pillar_scores.pillar_4_durability.toFixed(1)})</strong><span class="kv-note">${d.charter_score.note} | ${d.deposit_insurance_funding_score.note}</span></li>`;
 
       document.getElementById("provenance-drawer").innerHTML = `

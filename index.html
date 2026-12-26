@@ -136,37 +136,47 @@
       tr.clickable-row:hover { background: #F0F5FB; }
     }
 
-    /* Editorial Masthead (no kicker above h1, no 4-card hero metric template) */
+    /* Editorial Masthead showcasing uncropped 4K Nano Banana 3 Super-App Scoreboard */
     .masthead {
-      background-color: var(--navy-950);
-      background-image:
-        linear-gradient(110deg, rgba(8, 20, 38, 0.93) 0%, rgba(13, 34, 64, 0.80) 58%, rgba(15, 35, 66, 0.44) 100%),
-        url('assets/hero_banner.png');
-      background-size: cover;
-      background-position: center right;
+      background: linear-gradient(125deg, #081426 0%, #0D2240 62%, #112A4E 100%);
       color: #FFFFFF;
-      padding: 58px 24px 52px;
+      padding: 44px 24px 42px;
       border-bottom: 1px solid var(--line-200);
     }
     .masthead-inner {
-      max-width: 980px;
+      max-width: 1120px;
       margin: 0 auto;
+      display: grid;
+      grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+      align-items: center;
+      gap: 32px;
     }
     .masthead h1 {
       font-family: Georgia, 'Times New Roman', serif;
-      font-size: 46px;
+      font-size: 44px;
       line-height: 1.12;
       letter-spacing: -0.015em;
       margin: 0 0 14px 0;
-      max-width: 18ch;
       font-weight: 700;
     }
     .masthead-sub {
-      font-size: 20px;
-      line-height: 1.45;
-      max-width: 62ch;
-      color: rgba(232, 240, 250, 0.95);
-      margin: 0 0 24px 0;
+      font-size: 18.5px;
+      line-height: 1.48;
+      color: rgba(232, 240, 250, 0.96);
+      margin: 0 0 22px 0;
+    }
+    .masthead-visual {
+      margin: 0;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid rgba(220, 227, 238, 0.24);
+      background: #081426;
+      box-shadow: 0 14px 36px rgba(4, 10, 20, 0.42);
+    }
+    .masthead-visual img {
+      width: 100%;
+      height: auto;
+      display: block;
     }
     .byline-bar {
       display: flex;
@@ -453,6 +463,9 @@
       color: var(--ink-600);
     }
 
+    @media (max-width: 860px) {
+      .masthead-inner { grid-template-columns: 1fr; gap: 22px; }
+    }
     @media (max-width: 680px) {
       .masthead { padding: 38px 18px 34px; }
       .masthead h1 { font-size: 32px; }
@@ -489,19 +502,24 @@
 
   <header class="masthead">
     <div class="masthead-inner">
-      <h1>One App to Hold Your Wealth</h1>
-      <p class="masthead-sub">
-        Who wins the next decade of consumer banking across the United States, Latin America, Europe, and Pan-Asia once marketing claims meet audited FY2025 and FY2026 SEC and IFRS balance sheets.
-      </p>
-      <div class="byline-bar tabular">
-        <span class="byline-author">By Parsa Ara</span>
-        <span class="byline-sep">|</span>
-        <span>December 2026</span>
-        <span class="byline-sep">|</span>
-        <span>20 Core Statutory Filers + 3 Global Benchmarks (0.0% Placeholders)</span>
-        <span class="byline-sep">|</span>
-        <a href="data/evidence_ledger.json" style="color:#F0D493;">Statutory Ledger (JSON)</a>
+      <div>
+        <h1>One App to Hold Your Wealth</h1>
+        <p class="masthead-sub">
+          Rise of the financial super-apps: who wins the next decade of consumer banking across the United States, Latin America, Europe, and Pan-Asia once marketing claims meet audited FY2025 and FY2026 SEC and IFRS balance sheets.
+        </p>
+        <div class="byline-bar tabular">
+          <span class="byline-author">By Parsa Ara</span>
+          <span class="byline-sep">|</span>
+          <span>December 2026</span>
+          <span class="byline-sep">|</span>
+          <span>20 Core Filers + 3 Benchmarks (0.0% Placeholders)</span>
+          <span class="byline-sep">|</span>
+          <a href="data/evidence_ledger.json" style="color:#F0D493;">Statutory Ledger (JSON)</a>
+        </div>
       </div>
+      <figure class="masthead-visual">
+        <img src="assets/scoreboard_podium_hero.png" width="1200" height="840" alt="Global financial super-app scoreboard pyramid led by Nubank (83.5), Kaspi.kz (81.7), Revolut (80.2), Sea Monee (73.9), and dueling US challengers Robinhood (69.5) and SoFi (66.9)">
+      </figure>
     </div>
   </header>
 
@@ -855,9 +873,9 @@
           In <strong>Europe</strong>, <strong>Revolut Group (80.24 / 100)</strong> leads Monzo (62.95) by 17.29 points and HSBC (62.45) by 17.79 points. European specialists Trade Republic (68.37, EUR 150B AUM, EUR 754M FY2025 Bundesanzeiger revenue) and Wise (57.13) both trigger Rule D2 disqualification for lacking consumer credit cards, personal loans, and mortgages (with private GmbH filer Trade Republic also below the 70% Rule D3 public-filing floor at 66.7%). Revolut's FY2025 Annual Report shows GBP 4.516B ($5.96B) in revenue, GBP 1.713B ($2.26B) in profit before tax (35.0% ROE; 62.1% full cost ratio), and GBP 36.1B ($48.55B) in customer deposits inside GBP 50.2B ($67.52B) of total customer balances. Pairing 30-currency FX accounts with its March 2026 UK PRA banking license (GBP 120,000 FSCS protection) and a 72% non-interest fee mix makes Revolut the sturdier European model in a downturn.
         </p>
 
-        <h2>Why the United States split in two</h2>
+        <h2>Robinhood vs. SoFi: two generational wedges, two opposite books, and a decisive US verdict</h2>
         <p>
-          The United States is the one market where separating deposits from brokerage custody flips the leaderboard, and the only region where an incumbent benchmark still outscores every digital challenger.
+          The United States is the one market where two digital contenders are attacking the same younger generation from opposite sides of the household balance sheet, and the only region where an incumbent benchmark still outscores every digital challenger.
         </p>
       </div>
 
@@ -1015,10 +1033,10 @@
 
       <div class="prose-col">
         <p>
-          On 30-day active monthly user parity, <strong>SoFi Technologies (66.89)</strong> edges <strong>Robinhood Markets (66.28)</strong> by 0.61 points and wins four of the five weighting regimes. Owning SoFi Bank, N.A. gives SoFi an OCC national bank charter, $37.51B in direct FDIC deposits, roughly 3.8% to 4.0% APY checking with no annual subscription fee, and full balance-sheet personal, student, and mortgage lending. Its drag is consolidated GAAP overhead: an 83.7% risk-adjusted cost ratio and 7.6% ROE weighed down by loan origination costs and enterprise technology spending.
+          On 30-day active monthly user parity, <strong>SoFi Technologies (66.89)</strong> edges <strong>Robinhood Markets (66.28)</strong> by 0.61 points and wins four of the five weighting regimes. SoFi acquires high-earning twenties and thirties cohorts on the <em>liability and payroll side</em>: student loan refinancing and fee-free ~3.8% to 4.0% APY direct-deposit checking, followed by personal debt consolidation, aggressive Home Equity Lines of Credit (HELOCs), and residential mortgages that track members all the way into homeownership. Owning SoFi Bank, N.A. gives SoFi an OCC national bank charter and $37.51B in direct FDIC deposits, while consolidated GAAP overhead (an 83.7% risk-adjusted cost ratio and 7.6% ROE) drags down unit efficiency.
         </p>
         <p>
-          Robinhood is the inverse image. It posts the strongest unit economics of any US digital platform (85.06 in Pillar 3, 46.8% GAAP pre-tax margin, $1.88B net income after $305M of stock-based compensation, and 20.5% ROE), winning the Unit-Economics-Heavy regime by 7.08 points (70.92 vs. 63.84). When scored on Form 10-K headline customer counts (27.0M 45-day Funded Customers at $88.15 annual cost-to-serve versus SoFi's 13.6M cumulative Members at $222.10), Robinhood retakes first place among US challengers at 69.45 to 67.68.
+          Robinhood acquires the same generation on the <em>liquid asset and wealth side</em>: zero-commission equities, options, and crypto, 4.20% to 5.25% margin, a 3% IRA retirement match, and a 3% cashback Gold Visa. It posts the strongest unit economics of any US digital platform (85.06 in Pillar 3, 46.8% GAAP pre-tax margin, $1.88B net income or $2.05 diluted EPS, up 31% YoY, and 20.5% ROE), winning Unit-Economics-Heavy by 7.08 points (70.92 vs. 63.84) and retaking #1 (69.45 vs. 67.68) on Form 10-K headline counts (27.0M 45-day Funded Customers at $88.15/yr vs. SoFi's 13.6M Members at $222.10/yr).
         </p>
       </div>
 
@@ -1080,7 +1098,10 @@
 
       <div class="prose-col">
         <p>
-          Two friction points keep Robinhood from an uncontested US banking victory today. Its headline banking rates (3% Gold Card cashback, 3.60% sweep APY, and 3% IRA match) sit behind a $50/year Gold subscription held by 15.5% (4.18M) of its funded customers, alongside card rollout waitlists and reward exclusions on taxes, rent, and mortgages. It also relies on partner-bank cash sweeps instead of an owned bank charter. Until one US challenger merges SoFi's charter with Robinhood's wealth engine, <strong>Charles Schwab (70.19</strong>, holding $10.3T in client assets and $260.0B in owned FDIC deposits) and <strong>JPMorgan Chase (68.12)</strong> remain ahead on the composite rubric. Paycheck-only neobank <strong>Chime (49.19)</strong> fails both Rule D1 (-$1.01B FY2025 GAAP net loss after $1.07B in IPO stock-based compensation) and Rule D2 for offering zero brokerage, margin, or home lending.
+          Today Robinhood cedes banking rubric points because its 3% Gold Card, 3.60% sweep APY, and 3% IRA match sit behind a $50/year Gold subscription held by 15.5% (4.18M) of funded customers and its $32.8B cash sweeps rely on partner banks, leaving <strong>Charles Schwab (70.19</strong>, $10.3T client assets + $260.0B owned FDIC deposits) and <strong>JPMorgan Chase (68.12)</strong> ahead on the static composite table while paycheck-only <strong>Chime (49.19)</strong> fails Rules D1 (-$1.01B GAAP loss after $1.07B IPO SBC) and D2.
+        </p>
+        <p>
+          <strong>Per-share capital allocation and shares outstanding break the US tie decisively for 2031</strong>, explaining why equity markets value Robinhood near $69.0B against roughly $17.3B for SoFi in late December 2026. Asset-light Robinhood kept stock-based compensation at $305M (6.8% of revenue) and repurchased $910M of Class A stock through year-end 2025 under its $1.5B buyback authorization (refreshed to $1.5B in 2026), holding weighted-average diluted share growth to +1.4% YoY (~917M shares). Capitalizing SoFi's chartered loan book ($262M expensed SBC plus capitalized software SBC) required ~$1.5B in mid-2025 common stock offerings, expanding diluted shares +13.7% YoY in FY2025 to ~1.25B (~1.27B issued entering 2026, up more than 55% since 2021). It is structurally far less dilutive for a cash-generative, $322.1B-asset wealth engine shrinking share drift via buybacks to bolt on a bank charter and automated HELOC/mortgage rail than for a balance-sheet lender diluting at double-digit rates to build a $300B+ brokerage platform. <strong>SoFi wins today's chartered deposit audit; Robinhood owns the superior per-share compounding engine for the 2031 US super-app crown.</strong>
         </p>
 
         <h2>Conditional 2031 share paths and the mortgage test</h2>

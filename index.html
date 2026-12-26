@@ -3,162 +3,296 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>One App to Hold Your Wealth | Four-Continent Consumer Banking Audit (2026 to 2031) | Parsa Ara</title>
-  <meta name="description" content="Pre-registered 4-pillar tournament and Dual-Track 2026 to 2031 market-share simulation across 20 statutory-audited banks and fintech super-apps in the US, Latin America, Europe, and Pan-Asia.">
+  <title>One App to Hold Your Wealth | Four-Continent Consumer Banking Study | Parsa Ara</title>
+  <meta name="description" content="Short article, illustrated working paper, and interactive statutory model scoring 20 banks and financial super-apps across the US, Latin America, Europe, and Pan-Asia (2026 to 2031).">
   <style>
     :root {
       --navy-950: #081426;
       --navy-900: #0D2240;
       --navy-800: #183661;
       --gold-500: #D4A853;
-      --gold-700: #9A7020;
+      --gold-700: #8C6318;
       --teal-600: #165B73;
       --green-700: #157347;
       --red-700: #A62C2C;
       --ink-900: #102033;
+      --ink-700: #24384E;
       --ink-600: #4A5B70;
       --line-200: #DCE3EE;
       --surface-50: #F7F9FC;
+      --surface-100: #EFF3F9;
       --surface-gold: #FDF9F0;
+      --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
     }
     * { box-sizing: border-box; }
+    html {
+      scroll-behavior: smooth;
+      scrollbar-color: #9FB0C7 var(--surface-50);
+    }
+    ::selection {
+      background: var(--gold-500);
+      color: var(--navy-950);
+    }
+    :focus-visible {
+      outline: 2px solid var(--navy-800);
+      outline-offset: 2px;
+    }
     body {
       margin: 0;
       font-family: Avenir, 'Avenir Next', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       color: var(--ink-900);
+      caret-color: var(--navy-800);
       background: #FFFFFF;
-      line-height: 1.62;
+      font-size: 17px;
+      line-height: 1.66;
       -webkit-font-smoothing: antialiased;
     }
-    a { color: var(--navy-800); }
-    .hero {
-      position: relative;
+    h1, h2, h3 {
+      text-wrap: balance;
+    }
+    a {
+      color: var(--navy-800);
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1px;
+    }
+    .tabular { font-variant-numeric: tabular-nums; }
+
+    /* Top editorial bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line-200);
+    }
+    .topbar-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 10px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand-link {
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--navy-900);
+      text-decoration: none;
+    }
+    .mode-switch {
+      display: inline-flex;
+      background: var(--surface-100);
+      border: 1px solid var(--line-200);
+      border-radius: 6px;
+      padding: 3px;
+      gap: 3px;
+    }
+    .mode-btn {
+      border: 0;
+      background: transparent;
+      color: var(--ink-600);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 6px 13px;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: transform 150ms var(--ease-out), background-color 150ms ease, color 150ms ease;
+    }
+    .mode-btn.active {
+      background: var(--navy-900);
+      color: #FFFFFF;
+      box-shadow: 0 1px 4px rgba(8, 20, 38, 0.14);
+    }
+    .mode-btn:active, .chip:active, .dl-btn:active {
+      transform: scale(0.97);
+    }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13.5px;
+    }
+    .dl-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 13px;
+      border-radius: 5px;
+      border: 1px solid var(--navy-900);
+      background: var(--navy-900);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 150ms var(--ease-out), opacity 150ms ease;
+    }
+    @media (hover: hover) and (pointer: fine) {
+      .dl-btn:hover { opacity: 0.9; }
+      .chip:hover:not(.active) { background: var(--surface-100); }
+      tr.clickable-row:hover { background: #F0F5FB; }
+    }
+
+    /* Editorial Masthead (no kicker above h1, no 4-card hero metric template) */
+    .masthead {
       background-color: var(--navy-950);
       background-image:
-        linear-gradient(112deg, rgba(8, 20, 38, 0.93) 0%, rgba(13, 34, 64, 0.80) 56%, rgba(15, 35, 66, 0.48) 100%),
+        linear-gradient(110deg, rgba(8, 20, 38, 0.93) 0%, rgba(13, 34, 64, 0.80) 58%, rgba(15, 35, 66, 0.44) 100%),
         url('assets/hero_banner.png');
       background-size: cover;
       background-position: center right;
       color: #FFFFFF;
-      padding: 68px 24px 58px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 58px 24px 52px;
+      border-bottom: 1px solid var(--line-200);
     }
-    .wrap {
-      max-width: 1120px;
+    .masthead-inner {
+      max-width: 980px;
       margin: 0 auto;
     }
-    .gold-rule {
-      width: 64px;
-      height: 4px;
-      background: var(--gold-500);
-      margin-bottom: 16px;
-    }
-    .meta-line {
-      font-size: 14.5px;
-      font-weight: 600;
-      color: var(--gold-500);
-      margin-bottom: 12px;
-    }
-    h1 {
-      font-family: Georgia, serif;
-      font-size: clamp(32px, 4.4vw, 50px);
-      line-height: 1.13;
-      margin: 0 0 18px 0;
-      max-width: 19ch;
+    .masthead h1 {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 46px;
+      line-height: 1.12;
+      letter-spacing: -0.015em;
+      margin: 0 0 14px 0;
+      max-width: 18ch;
       font-weight: 700;
     }
-    .hero-lead {
-      font-size: 18px;
-      max-width: 68ch;
-      color: rgba(235, 242, 250, 0.94);
-      margin: 0 0 26px 0;
-    }
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 34px;
-    }
-    .btn {
-      display: inline-block;
-      padding: 10px 18px;
-      font-size: 14px;
-      font-weight: 600;
-      text-decoration: none;
-      border-radius: 4px;
-      transition: opacity 0.15s ease;
-    }
-    .btn:hover { opacity: 0.9; }
-    .btn-gold {
-      background: var(--gold-500);
-      color: var(--navy-950);
-    }
-    .btn-ghost {
-      border: 1px solid rgba(255, 255, 255, 0.34);
-      color: #FFFFFF;
-      background: rgba(8, 20, 38, 0.45);
-    }
-    .hero-stats {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 20px;
-      padding-top: 26px;
-      border-top: 1px solid rgba(255, 255, 255, 0.18);
-    }
-    .stat-val {
-      font-size: 26px;
-      font-weight: 700;
-      line-height: 1.18;
-      color: #FFFFFF;
-    }
-    .stat-lbl {
-      font-size: 13.5px;
-      color: rgba(214, 226, 240, 0.86);
-      margin-top: 4px;
-    }
-    main {
-      padding: 48px 24px 88px;
-    }
-    section {
-      margin-bottom: 60px;
-    }
-    h2 {
-      font-family: Georgia, serif;
-      font-size: clamp(24px, 2.8vw, 31px);
-      color: var(--navy-900);
-      margin: 0 0 10px 0;
-      line-height: 1.24;
-    }
-    .sec-sub {
-      color: var(--ink-600);
-      font-size: 15.5px;
-      max-width: 74ch;
+    .masthead-sub {
+      font-size: 20px;
+      line-height: 1.45;
+      max-width: 62ch;
+      color: rgba(232, 240, 250, 0.95);
       margin: 0 0 24px 0;
     }
-    .control-panel {
+    .byline-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 18px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+      font-size: 14px;
+      color: rgba(214, 226, 242, 0.92);
+    }
+    .byline-author {
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+    .byline-sep {
+      color: rgba(255, 255, 255, 0.35);
+    }
+
+    /* Editorial layout: 68ch prose column with 980px figure breakouts */
+    main {
+      padding: 44px 24px 88px;
+    }
+    .prose-col {
+      max-width: 68ch;
+      margin: 0 auto;
+    }
+    .wide-col {
+      max-width: 980px;
+      margin: 30px auto 34px;
+    }
+    .workbench-col {
+      max-width: 1060px;
+      margin: 56px auto 0;
+      padding-top: 44px;
+      border-top: 1px solid var(--line-200);
+    }
+    h2 {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 28px;
+      line-height: 1.24;
+      color: var(--navy-900);
+      margin: 46px 0 14px 0;
+    }
+    h3 {
+      font-size: 20px;
+      line-height: 1.32;
+      color: var(--navy-900);
+      margin: 32px 0 10px 0;
+    }
+    p {
+      margin: 0 0 18px 0;
+      color: var(--ink-700);
+    }
+    .lead-graf {
+      font-size: 18.5px;
+      line-height: 1.62;
+      color: var(--ink-900);
+    }
+    .abstract-panel {
       background: var(--surface-50);
       border: 1px solid var(--line-200);
-      border-left: 4px solid var(--navy-900);
-      padding: 22px 24px;
-      margin-bottom: 24px;
+      border-radius: 6px;
+      padding: 20px 24px;
+      margin: 0 0 28px 0;
+      font-size: 15.5px;
+      line-height: 1.6;
+    }
+    .eq-panel {
+      background: var(--surface-50);
+      border: 1px solid var(--line-200);
+      border-radius: 6px;
+      padding: 16px 20px;
+      margin: 20px 0 22px;
+      font-family: Georgia, serif;
+      font-size: 17px;
+      text-align: center;
+      color: var(--navy-900);
+    }
+    figure.chart-figure {
+      margin: 0;
+      background: #FFFFFF;
+      box-shadow: 0 4px 18px rgba(8, 20, 38, 0.04);
+    }
+    figure.chart-figure figcaption {
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: var(--ink-600);
+      margin-top: 10px;
+    }
+    .paper-only {
+      display: none;
+    }
+    body.mode-paper .paper-only {
+      display: block;
+    }
+    body.mode-paper .article-only {
+      display: none;
+    }
+
+    /* Interactive Workbench (full borders, zero one-sided accent bars) */
+    .control-box {
+      background: var(--surface-50);
+      border: 1px solid var(--line-200);
+      border-radius: 6px;
+      padding: 20px 22px;
+      margin-bottom: 22px;
     }
     .preset-row {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
       align-items: center;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
     .chip {
       border: 1px solid var(--line-200);
       background: #FFFFFF;
       color: var(--ink-900);
       font-family: inherit;
-      font-size: 13.5px;
+      font-size: 13px;
       font-weight: 600;
-      padding: 7px 13px;
-      border-radius: 4px;
+      padding: 7px 12px;
+      border-radius: 5px;
       cursor: pointer;
+      transition: transform 140ms var(--ease-out), background-color 140ms ease, color 140ms ease;
     }
     .chip.active {
       background: var(--navy-900);
@@ -167,7 +301,7 @@
     }
     .sliders-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
       gap: 18px;
     }
     .slider-box label {
@@ -177,52 +311,58 @@
       font-weight: 600;
       color: var(--navy-900);
       margin-bottom: 6px;
+      font-variant-numeric: tabular-nums;
     }
     .slider-box input[type="range"] {
       width: 100%;
       accent-color: var(--navy-900);
+      cursor: pointer;
     }
-    .winners-strip {
+    .winners-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
-      gap: 16px;
-      margin-bottom: 24px;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+      margin-bottom: 20px;
     }
-    .winner-tile {
+    .winner-box {
       border: 1px solid var(--line-200);
-      border-top: 3px solid var(--navy-900);
-      padding: 16px 18px;
+      border-radius: 6px;
+      padding: 15px 17px;
       background: #FFFFFF;
+      box-shadow: 0 2px 8px rgba(8, 20, 38, 0.03);
     }
-    .winner-tile.contested {
-      border-top-color: var(--teal-600);
+    .winner-box.us-box {
+      background: var(--surface-50);
     }
-    .wt-reg {
-      font-size: 13px;
+    .wb-region {
+      font-size: 12.5px;
       font-weight: 600;
       color: var(--ink-600);
     }
-    .wt-name {
-      font-size: 20px;
+    .wb-firm {
+      font-size: 18.5px;
       font-weight: 700;
       color: var(--navy-900);
-      margin: 4px 0;
+      margin: 3px 0;
+      font-variant-numeric: tabular-nums;
     }
-    .wt-score {
-      font-size: 14px;
-      color: var(--ink-900);
+    .wb-margin {
+      font-size: 13.5px;
+      color: var(--ink-700);
+      font-variant-numeric: tabular-nums;
     }
     .table-wrap {
       overflow-x: auto;
-      border: 1px solid var(--line-200);
     }
     table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 14px;
+      border: 1px solid var(--line-200);
+      font-size: 13.5px;
+      font-variant-numeric: tabular-nums;
     }
     th, td {
-      padding: 11px 13px;
+      padding: 10px 12px;
       border-bottom: 1px solid var(--line-200);
       text-align: left;
       vertical-align: middle;
@@ -231,15 +371,12 @@
       background: var(--navy-900);
       color: #FFFFFF;
       font-weight: 600;
-      font-size: 13px;
+      font-size: 12.5px;
       white-space: nowrap;
     }
     tr.clickable-row {
       cursor: pointer;
-      transition: background 0.12s ease;
-    }
-    tr.clickable-row:hover {
-      background: #F1F5FA;
+      transition: background-color 120ms ease;
     }
     tr.row-winner {
       background: var(--surface-gold);
@@ -251,20 +388,24 @@
     .badge {
       display: inline-block;
       padding: 2px 8px;
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 600;
-      border-radius: 3px;
+      border-radius: 4px;
+      white-space: nowrap;
     }
     .b-win { background: #E7F4ED; color: var(--green-700); }
     .b-sub { background: #E6F1F5; color: var(--teal-600); }
     .b-dq { background: #FBEAEA; color: var(--red-700); }
     .b-bm { background: #E9EEF5; color: var(--ink-600); }
     .b-ok { background: #F2F4F8; color: var(--ink-900); }
+
     .drawer {
-      margin-top: 20px;
-      border: 1px solid var(--navy-800);
+      margin-top: 18px;
+      border: 1px solid var(--line-200);
+      border-radius: 6px;
       background: #FFFFFF;
-      padding: 22px 24px;
+      padding: 20px 22px;
+      box-shadow: 0 2px 10px rgba(8, 20, 38, 0.04);
     }
     .drawer-head {
       display: flex;
@@ -273,11 +414,12 @@
       align-items: baseline;
       border-bottom: 1px solid var(--line-200);
       padding-bottom: 12px;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
+      gap: 8px;
     }
     .drawer-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
       gap: 20px;
     }
     .kv-list {
@@ -296,128 +438,868 @@
       font-size: 12.5px;
       margin-top: 2px;
     }
-    .chart-box {
+    .sim-canvas {
       border: 1px solid var(--line-200);
-      padding: 20px;
+      border-radius: 6px;
+      padding: 16px;
       background: #FFFFFF;
-      margin-bottom: 20px;
-    }
-    .prose {
-      max-width: 74ch;
-    }
-    .prose h3 {
-      font-size: 20px;
-      color: var(--navy-900);
-      margin: 28px 0 10px 0;
-    }
-    .prose p {
-      margin: 0 0 16px 0;
-      color: #1D2F44;
-    }
-    .callout {
-      background: var(--surface-50);
-      border-left: 4px solid var(--gold-500);
-      padding: 16px 20px;
-      margin: 22px 0;
-      font-size: 14.5px;
+      margin-bottom: 18px;
     }
     footer {
       border-top: 1px solid var(--line-200);
-      padding: 32px 24px;
+      padding: 30px 24px;
       background: var(--surface-50);
       font-size: 13.5px;
       color: var(--ink-600);
     }
+
+    @media (max-width: 680px) {
+      .masthead { padding: 38px 18px 34px; }
+      .masthead h1 { font-size: 32px; }
+      .masthead-sub { font-size: 17px; }
+      .byline-bar { gap: 6px 14px; }
+      .byline-sep { display: none; }
+      body { font-size: 16px; }
+      h2 { font-size: 23px; margin-top: 34px; }
+      .topbar-inner { padding: 8px 14px; gap: 8px; }
+      .mode-switch { order: 3; width: 100%; display: flex; }
+      .mode-btn { flex: 1; padding: 6px 8px; font-size: 12.5px; text-align: center; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .mode-btn, .chip, .dl-btn, tr.clickable-row { transition: none; }
+      .mode-btn:active, .chip:active, .dl-btn:active { transform: none; }
+    }
   </style>
 </head>
 <body>
-  <header class="hero">
-    <div class="wrap">
-      <div class="gold-rule"></div>
-      <div class="meta-line">Parsa Ara  |  Quantitative Banking Monograph &amp; Audited Dataset (December 2026)</div>
-      <h1>One App to Hold Your Wealth</h1>
-      <p class="hero-lead">
-        A pre-registered four-continent tournament and Dual-Track 2026 to 2031 market-share model scoring 20 statutory-audited banks and financial super-apps across the United States, Latin America, Europe, and Pan-Asia on primary FY2025 and FY2026 SEC, IFRS, and central-bank disclosures.
-      </p>
-      <div class="hero-actions">
-        <a class="btn btn-gold" href="#tournament">Interactive Weight Sliders</a>
-        <a class="btn btn-ghost" href="#simulations">2026 to 2031 Share Simulator</a>
-        <a class="btn btn-ghost" href="data/evidence_ledger.json">Download Statutory Ledger (JSON)</a>
-        <a class="btn btn-ghost" href="engine/model.py">View Python Model</a>
+  <nav class="topbar" aria-label="Reading mode and downloads">
+    <div class="topbar-inner">
+      <a class="brand-link" href="https://parsaara.com">Parsa Ara</a>
+      <div class="mode-switch" role="tablist" aria-label="Document edition">
+        <button class="mode-btn active" id="mode-article" role="tab" aria-selected="true">Short Article (5 min)</button>
+        <button class="mode-btn" id="mode-paper" role="tab" aria-selected="false">Full Working Paper</button>
+        <button class="mode-btn" id="mode-jump-model" role="tab" aria-selected="false">Interactive Model</button>
       </div>
-      <div class="hero-stats">
-        <div>
-          <div class="stat-val">20 Core + 3 Appendix</div>
-          <div class="stat-lbl">Audited SEC 10-K/20-F &amp; IFRS Institutions (0.0% Placeholders)</div>
-        </div>
-        <div>
-          <div class="stat-val">Nu (83.5) | Kaspi (81.7) | Revolut (80.2)</div>
-          <div class="stat-lbl">Uncontested Winners Across All 5 Weighting Regimes</div>
-        </div>
-        <div>
-          <div class="stat-val">SoFi (66.9) vs. Robinhood (66.3 / 69.5)</div>
-          <div class="stat-lbl">US Split Crown (Both Trailing Charles Schwab at 70.2)</div>
-        </div>
-        <div>
-          <div class="stat-val">Track A vs. Track B</div>
-          <div class="stat-lbl">Core Insured Retail Deposits Separated From Liquid Wealth AUC</div>
-        </div>
+      <div class="nav-actions">
+        <a class="dl-btn" href="assets/Future_of_Banking_Paper_Parsa_Ara.pdf">Download Paper (PDF)</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1>One App to Hold Your Wealth</h1>
+      <p class="masthead-sub">
+        Who wins the next decade of consumer banking across the United States, Latin America, Europe, and Pan-Asia once marketing claims meet audited FY2025 and FY2026 SEC and IFRS balance sheets.
+      </p>
+      <div class="byline-bar tabular">
+        <span class="byline-author">By Parsa Ara</span>
+        <span class="byline-sep">|</span>
+        <span>December 2026</span>
+        <span class="byline-sep">|</span>
+        <span>20 Core Statutory Filers + 3 Global Benchmarks (0.0% Placeholders)</span>
+        <span class="byline-sep">|</span>
+        <a href="data/evidence_ledger.json" style="color:#F0D493;">Statutory Ledger (JSON)</a>
       </div>
     </div>
   </header>
 
-  <main class="wrap">
-    <section id="tournament">
-      <h2>1. Interactive Four-Continent Tournament Scorecard</h2>
-      <p class="sec-sub">
-        Adjust the four pillar weights or toggle the United States customer definition between 30-day active MAU parity and Form 10-K Item 7 headline customer counts (27.0M 45-day Funded Customers for Robinhood vs. 13.6M cumulative Members for SoFi). Click any institution row to inspect its 7-vertical product scores, paid-tier gating haircuts, and verbatim statutory filing provenance.
+  <main>
+    <article>
+      <div class="prose-col">
+        <div class="abstract-panel paper-only">
+          <strong style="display:block;color:var(--navy-900);margin-bottom:6px;">Working Paper Abstract</strong>
+          Incumbent retail banks still hold more than 90% of global household deposits, yet physical branch networks and legacy core systems cost $95 to $350 per active customer annually to operate. Digital financial super-apps operate at $9.60 to $160.80 per active user outside US bank-and-enterprise-tech stacks ($222.10 at SoFi) and return most of that unit-cost spread to customers through high-yield checking, 2% to 3% cashback cards, zero-fee multi-currency transfers, low-cost brokerage margin, and automated retirement matches. Across 20 statutory-audited institutions in four core regions (plus three global benchmarks), pairing a harmonized GAAP and IFRS Risk-Adjusted Pre-Tax Cost Ratio with a Dual-Track 2026 to 2031 market-share model produces three clear winners outside the US: Nu Holdings (83.50) in Latin America, Kaspi.kz (81.65) in Pan-Asia (with Sea Limited's Monee at 73.85 leading ASEAN-6), and Revolut Group (80.24) in Europe. Inside the United States, separating core FDIC deposits from volatile equities splits the challenger field between SoFi Technologies (66.89 MAU; $37.51B FDIC deposits) and Robinhood Markets (66.28 MAU; 69.45 on 27.0M 45-day Funded Customers; 85.06 unit economics; $322.1B platform assets), with both still trailing Charles Schwab (70.19).
+        </div>
+
+        <p class="lead-graf">
+          Traditional retail banks still hold more than 90% of global household deposits, largely through inertia. Maintaining thousands of physical branches and legacy core ledgers costs incumbent banks between $95 and $350 per active customer each year. Digital financial platforms run at $9.60 to $160.80 per active user outside US chartered bank-and-tech stacks ($222.10 at SoFi) and return most of that operating spread directly to depositors through fee-free foreign exchange, high-yield checking, 2% to 3% cashback cards, low-cost brokerage margin, and retirement account matches.
+        </p>
+        <p>
+          Acquiring customers in their twenties and keeping their paycheck, credit card, brokerage portfolio, retirement account, and eventual mortgage inside one mobile interface compounds assets for decades without re-paying acquisition costs. Yet consumer enthusiasm and product launches rarely match statutory financial statements. To test which digital platforms hold an audited structural lead from 2026 to 2031, I scored 20 public and statutory-reporting institutions across the United States, Latin America, Europe, and Pan-Asia (alongside three appendix benchmarks in Africa, Canada, and Australia) using FY2025 and FY2026 SEC Form 10-K, Form 20-F, IFRS annual report, and central-bank disclosures.
+        </p>
+      </div>
+
+      <div class="wide-col">
+        <figure class="chart-figure">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 565" role="img" aria-label="Figure 1. Structural efficiency frontier across 20 statutory-audited institutions" style="width:100%;height:auto;display:block;font-family:Avenir, 'Avenir Next', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;background:#FFFFFF;">
+  <title>Figure 1. Structural efficiency frontier across 20 statutory-audited institutions</title>
+  <desc>Scatter plot of annual cost-to-serve per active user in USD versus statutory pre-tax operating margin percent across 20 core banking and fintech filers.</desc>
+  <defs>
+    <pattern id="diagHatch" width="7" height="7" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#EEF3F9"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#7E95B0" stroke-width="2.2"/>
+    </pattern>
+    <pattern id="goldHatch" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#FCF6E8"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#D4A853" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="979" height="564" fill="#FFFFFF" stroke="#DCE3EE" stroke-width="1"/>
+  <text x="36" y="33" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="700" fill="#0D2240">Figure 1. Branchless cost-to-serve vs. statutory pre-tax operating margin</text>
+  <text x="36" y="53" font-size="12.5" fill="#4A5B70">FY2025/2026 audited filings across 20 core institutions. Upper-left quadrant pairs low annual unit cost with high pre-tax profitability.</text>
+  <line x1="36" y1="66" x2="944" y2="66" stroke="#DCE3EE" stroke-width="1"/>
+  <g transform="translate(76, 88)" font-size="12" fill="#102033">
+    <polygon points="0,-6 6,0 0,6 -6,0" fill="#0D2240"/> <text x="11" y="4" font-weight="600">Regional Standout Winner</text>
+    <circle cx="205" cy="0" r="5" fill="#165B73"/> <text x="216" y="4">Eligible Challenger</text>
+    <rect x="360" y="-5" width="10" height="10" fill="#D4A853" stroke="#9A6E1C" stroke-width="1"/> <text x="376" y="4">Incumbent Control Benchmark</text>
+    <circle cx="595" cy="0" r="5" fill="#FFFFFF" stroke="#A62C2C" stroke-width="2"/> <text x="606" y="4" fill="#A62C2C">Disqualified (Rule D1 or D2)</text>
+  </g>
+  <rect x="76.0" y="108.0" width="397.0" height="142.5" fill="#F2F7FC"/>
+  <text x="86.0" y="126.0" font-size="11.5" font-weight="700" fill="#165B73">High-Margin Digital Compounding Zone (&lt;$175/yr, &gt;25% Margin)</text>
+  <rect x="76" y="326.3" width="862" height="166.7" fill="#FDF6F6"/>
+  <line x1="76.0" y1="108" x2="76.0" y2="493" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="76.0" y="513" text-anchor="middle" font-size="12" fill="#4A5B70">$0</text>
+  <line x1="189.4" y1="108" x2="189.4" y2="493" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="189.4" y="513" text-anchor="middle" font-size="12" fill="#4A5B70">$50</text>
+  <line x1="302.8" y1="108" x2="302.8" y2="493" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="302.8" y="513" text-anchor="middle" font-size="12" fill="#4A5B70">$100</text>
+  <line x1="416.3" y1="108" x2="416.3" y2="493" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="416.3" y="513" text-anchor="middle" font-size="12" fill="#4A5B70">$150</text>
+  <line x1="529.7" y1="108" x2="529.7" y2="493" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="529.7" y="513" text-anchor="middle" font-size="12" fill="#4A5B70">$200</text>
+  <line x1="643.1" y1="108" x2="643.1" y2="493" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="643.1" y="513" text-anchor="middle" font-size="12" fill="#4A5B70">$250</text>
+  <line x1="756.5" y1="108" x2="756.5" y2="493" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="756.5" y="513" text-anchor="middle" font-size="12" fill="#4A5B70">$300</text>
+  <line x1="869.9" y1="108" x2="869.9" y2="493" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="869.9" y="513" text-anchor="middle" font-size="12" fill="#4A5B70">$350</text>
+  <line x1="76" y1="447.5" x2="938" y2="447.5" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="66" y="451.5" text-anchor="end" font-size="12" fill="#4A5B70">-40%</text>
+  <line x1="76" y1="386.9" x2="938" y2="386.9" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="66" y="390.9" text-anchor="end" font-size="12" fill="#4A5B70">-20%</text>
+  <line x1="76" y1="326.3" x2="938" y2="326.3" stroke="#A62C2C" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <text x="66" y="330.3" text-anchor="end" font-size="12" fill="#4A5B70">0%</text>
+  <line x1="76" y1="265.6" x2="938" y2="265.6" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="66" y="269.6" text-anchor="end" font-size="12" fill="#4A5B70">+20%</text>
+  <line x1="76" y1="205.0" x2="938" y2="205.0" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="66" y="209.0" text-anchor="end" font-size="12" fill="#4A5B70">+40%</text>
+  <line x1="76" y1="144.4" x2="938" y2="144.4" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="66" y="148.4" text-anchor="end" font-size="12" fill="#4A5B70">+60%</text>
+  <text x="928" y="342.3" text-anchor="end" font-size="12" font-weight="600" fill="#A62C2C">Rule D1 Profitability Floor (0% Pre-Tax Margin)</text>
+  <text x="507.0" y="539" text-anchor="middle" font-size="12.5" font-weight="600" fill="#0D2240">Annual Cost-to-Serve per Active User (USD, Lower = Leaner Branchless Cost)</text>
+  <text transform="translate(22,300.5) rotate(-90)" text-anchor="middle" font-size="12.5" font-weight="600" fill="#0D2240">Statutory Pre-Tax Operating Margin (%)</text>
+  <line x1="131.6" y1="252.0" x2="115.6" y2="280.0" stroke="#8FA1B8" stroke-width="1"/>
+  <line x1="214.4" y1="205.0" x2="218.4" y2="178.0" stroke="#8FA1B8" stroke-width="1"/>
+  <line x1="157.2" y1="248.5" x2="171.2" y2="261.5" stroke="#8FA1B8" stroke-width="1"/>
+  <polygon points="440.8,176.9 448.3,184.4 440.8,191.9 433.3,184.4" fill="#0D2240"/>
+  <polygon points="579.8,269.4 587.3,276.9 579.8,284.4 572.3,276.9" fill="#0D2240"/>
+  <circle cx="325.5" cy="265.6" r="5.2" fill="#165B73"/>
+  <circle cx="528.1" cy="466.0" r="5.5" fill="#FFFFFF" stroke="#A62C2C" stroke-width="2.2"/>
+  <rect x="512.8" y="190.4" width="11" height="11" fill="#D4A853" stroke="#9A6E1C" stroke-width="1.2"/>
+  <rect x="864.4" y="195.9" width="11" height="11" fill="#D4A853" stroke="#9A6E1C" stroke-width="1.2"/>
+  <polygon points="97.8,202.1 105.3,209.6 97.8,217.1 90.3,209.6" fill="#0D2240"/>
+  <circle cx="131.6" cy="252.0" r="5.2" fill="#165B73"/>
+  <circle cx="144.1" cy="247.4" r="5.2" fill="#165B73"/>
+  <rect x="342.7" y="205.6" width="11" height="11" fill="#D4A853" stroke="#9A6E1C" stroke-width="1.2"/>
+  <polygon points="243.9,203.9 251.4,211.4 243.9,218.9 236.4,211.4" fill="#0D2240"/>
+  <circle cx="214.4" cy="205.0" r="5.5" fill="#FFFFFF" stroke="#A62C2C" stroke-width="2.2"/>
+  <circle cx="513.8" cy="295.3" r="5.2" fill="#165B73"/>
+  <circle cx="296.0" cy="246.2" r="5.5" fill="#FFFFFF" stroke="#A62C2C" stroke-width="2.2"/>
+  <rect x="705.7" y="175.6" width="11" height="11" fill="#D4A853" stroke="#9A6E1C" stroke-width="1.2"/>
+  <polygon points="130.9,151.0 138.4,158.5 130.9,166.0 123.4,158.5" fill="#0D2240"/>
+  <polygon points="157.2,241.0 164.7,248.5 157.2,256.0 149.7,248.5" fill="#0D2240"/>
+  <circle cx="162.2" cy="217.1" r="5.2" fill="#165B73"/>
+  <circle cx="132.9" cy="418.1" r="5.5" fill="#FFFFFF" stroke="#A62C2C" stroke-width="2.2"/>
+  <rect x="286.0" y="151.0" width="11" height="11" fill="#D4A853" stroke="#9A6E1C" stroke-width="1.2"/>
+  <text x="451.8" y="178.4" text-anchor="start" font-size="11.5" font-weight="700" fill="#0D2240" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">Robinhood ($161 / $88, 46.8%)</text>
+  <text x="589.8" y="272.9" text-anchor="start" font-size="11.5" font-weight="700" fill="#0D2240" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">SoFi ($222, 16.3%)</text>
+  <text x="335.5" y="271.6" text-anchor="start" font-size="11.5" font-weight="500" fill="#102033" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">Cash App ($110, 20.0%)</text>
+  <text x="538.1" y="462.0" text-anchor="start" font-size="11.5" font-weight="500" fill="#A62C2C" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">Chime [D1, D2] ($199, -46.1% GAAP)</text>
+  <text x="528.3" y="201.9" text-anchor="start" font-size="11.5" font-weight="500" fill="#4A5B70" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">Charles Schwab ($195, 43.0%)</text>
+  <text x="859.9" y="193.4" text-anchor="end" font-size="11.5" font-weight="500" fill="#4A5B70" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">JPMorgan ($350, 41.2%)</text>
+  <text x="106.8" y="201.6" text-anchor="start" font-size="11.5" font-weight="700" fill="#0D2240" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">Nubank ($9.6, 38.5%)</text>
+  <text x="117.6" y="284.0" text-anchor="start" font-size="11.5" font-weight="500" fill="#102033" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">Mercado Pago ($25, 24.5%)</text>
+  <text x="140.1" y="235.4" text-anchor="start" font-size="11.5" font-weight="500" fill="#102033" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">Inter ($30, 26.0%)</text>
+  <text x="358.2" y="216.1" text-anchor="start" font-size="11.5" font-weight="500" fill="#4A5B70" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">Itau ($120, 38.0%)</text>
+  <text x="253.9" y="205.4" text-anchor="start" font-size="11.5" font-weight="700" fill="#0D2240" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">Revolut ($74, 37.9%)</text>
+  <text x="220.4" y="182.0" text-anchor="start" font-size="11.5" font-weight="500" fill="#A62C2C" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">Trade Republic [D2] ($61, 40.0%)</text>
+  <text x="503.8" y="300.3" text-anchor="end" font-size="11.5" font-weight="500" fill="#102033" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">Monzo ($193, 10.2%)</text>
+  <text x="306.0" y="244.2" text-anchor="start" font-size="11.5" font-weight="500" fill="#A62C2C" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">Wise [D2] ($97, 26.4%)</text>
+  <text x="721.2" y="177.1" text-anchor="start" font-size="11.5" font-weight="500" fill="#4A5B70" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">HSBC ($280, 47.9%)</text>
+  <text x="124.9" y="147.5" text-anchor="start" font-size="11.5" font-weight="700" fill="#0D2240" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">Kaspi.kz ($24, 55.4%)</text>
+  <text x="173.2" y="265.5" text-anchor="start" font-size="11.5" font-weight="700" fill="#0D2240" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">Sea Monee ($36, 25.7%)</text>
+  <text x="171.2" y="225.1" text-anchor="start" font-size="11.5" font-weight="500" fill="#102033" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">KakaoBank ($38, 36.0%)</text>
+  <text x="142.9" y="423.1" text-anchor="start" font-size="11.5" font-weight="500" fill="#A62C2C" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">Grab Fin [D1] ($25, -30.3%)</text>
+  <text x="301.5" y="160.5" text-anchor="start" font-size="11.5" font-weight="500" fill="#4A5B70" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">DBS ($95, 56.0%)</text>
+  <text x="36" y="556" font-size="11.5" fill="#4A5B70">Source: Audited FY2025/2026 SEC Form 10-K/20-F and IFRS filings. Chime cost-to-serve shown ex-$1.07B IPO SBC; GAAP pre-tax margin includes IPO SBC.</text>
+</svg>
+
+          <figcaption>Figure 1 plots audited annual serving cost per active user against statutory pre-tax operating margin. Institutions below the red 0% threshold fail Rule D1 profitability (Grab Financial at -30.3% and Chime on strict FY2025 GAAP at -46.1%).</figcaption>
+        </figure>
+      </div>
+
+      <div class="prose-col">
+        <h2>Two accounting traps that distort fintech rankings</h2>
+        <p>
+          Cross-border fintech comparisons routinely break down on two balance-sheet and income-statement mistakes.
+        </p>
+        <p>
+          First, dividing a brokerage app's custodied stock and crypto balances by a central bank's retail deposit series inflates banking market share nearly tenfold. Robinhood ended FY2025 with $322.1B in Total Platform Assets, according to its Form 10-K filed February 18, 2026. Equities, options, crypto, and TradePMR registered investment advisor custody made up 89.8% of that balance. Actual Cash Sweep deposits totaled $32.8B, or 0.160% of the $20.5T Federal Reserve Z.1 household deposit pool, placing Robinhood behind SoFi Bank's $37.51B (0.183%) in direct FDIC-insured deposits. In emerging markets, analysts frequently make the opposite error by adding customer deposits (a liability) to consumer loan books (an asset), double-counting deposit-funded lending.
+        </p>
+        <p>
+          Second, managerial efficiency ratios regularly leave out a lender's largest variable cost. Nu Holdings reports a 22.0% full-year operating efficiency ratio that excludes roughly $3.8B in IFRS credit-loss allowances on a $32.7B unsecured credit portfolio carrying 6.6% 90-day-plus non-performing loans. Revolut's 40.0% administrative cost ratio omits nearly GBP 1.00B (22.1% of gross revenue) in card, acquiring, and partner cost of sales above profit before tax.
+        </p>
+        <p>
+          This study enforces both corrections across all 23 institutions. Market share runs on two separate tracks: Track A isolates insured or cash retail deposits against central-bank household deposit totals, while Track B combines deposits with retail brokerage and retirement custody against total household liquid wealth ($74.5T in the US). Operating efficiency uses one harmonized GAAP and IFRS yardstick: non-interest operating expenses plus cost of sales plus credit-loss provisions, divided by net revenue.
+        </p>
+
+        <div class="paper-only">
+          <h2>Tournament specification and disqualification gates</h2>
+          <div class="eq-panel">
+            <em>S<sub>i</sub></em> = 0.30 <em>P</em><sub>1,<em>i</em></sub> (Adoption) + 0.25 <em>P</em><sub>2,<em>i</em></sub> (QPS Product) + 0.25 <em>P</em><sub>3,<em>i</em></sub> (Risk-Adj. Efficiency) + 0.20 <em>P</em><sub>4,<em>i</em></sub> (Charter Durability)
+          </div>
+          <p>
+            Each region pairs three to four digital challengers against one to two legacy bank benchmarks (Charles Schwab and JPMorgan Chase in the US, Itau Unibanco in Latin America, HSBC in Europe, and DBS Group in Pan-Asia). Pillar 1 blends log regional Monthly Active Users, a 50/50 split of home adult penetration (capped at 50%) and continental reach (capped at 25%), YoY active user growth, and youth/primary-paycheck depth. Pillar 2 scores seven consumer verticals net of explicit paid-subscription gating haircuts whenever flagship perks require a paid tier held by fewer than 25% of funded users. Pillar 3 scores harmonized risk-adjusted cost ratios, cost-to-serve savings versus legacy banks, revenue growth, and pre-tax margin plus ROE (using statutory disclosed Segment Pre-Tax Operating Margin for conglomerate divisions Sea Monee, Mercado Pago, Cash App, and Grab Financial). Pillar 4 weights owned bank charter seasoning (45%), deposit insurance stability (25%), and macro/credit resilience (30%). Automated gates disqualify firms with negative pre-tax income (Rule D1), three or more verticals below 4.0/10 (Rule D2), or below 70% statutory filing traceability (Rule D3).
+          </p>
+        </div>
+      </div>
+
+      <div class="wide-col">
+        <figure class="chart-figure">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 770" role="img" aria-label="Figure 2. Four-continent tournament composite scores and weighted pillar decomposition" style="width:100%;height:auto;display:block;font-family:Avenir, 'Avenir Next', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;background:#FFFFFF;">
+  <title>Figure 2. Four-continent tournament composite scores and weighted pillar decomposition</title>
+  <desc>Horizontal stacked bar chart decomposing the 0 to 100 composite scores of all 20 core institutions across Adoption, Product, Efficiency, and Charter Durability.</desc>
+  <defs>
+    <pattern id="diagHatch" width="7" height="7" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#EEF3F9"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#7E95B0" stroke-width="2.2"/>
+    </pattern>
+    <pattern id="goldHatch" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#FCF6E8"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#D4A853" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="979" height="769" fill="#FFFFFF" stroke="#DCE3EE" stroke-width="1"/>
+  <text x="36" y="33" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="700" fill="#0D2240">Figure 2. Four-continent tournament standings and four-pillar score decomposition</text>
+  <text x="36" y="53" font-size="12.5" fill="#4A5B70">Weighted scores: Adoption (30%), QPS Product (25%), Efficiency (25%), Charter (20%). Dashed gold line marks top regional incumbent.</text>
+  <line x1="36" y1="66" x2="944" y2="66" stroke="#DCE3EE" stroke-width="1"/>
+  <g transform="translate(36, 90)" font-size="12">
+    <rect x="0" y="-9" width="12" height="12" fill="#0D2240"/>
+    <text x="17" y="1" fill="#102033" font-weight="600">P1: Cohort Adoption (max 30)</text>
+    <rect x="232" y="-9" width="12" height="12" fill="#165B73"/>
+    <text x="249" y="1" fill="#102033" font-weight="600">P2: QPS Product (max 25)</text>
+    <rect x="464" y="-9" width="12" height="12" fill="#D4A853"/>
+    <text x="481" y="1" fill="#102033" font-weight="600">P3: Risk-Adj. Efficiency (max 25)</text>
+    <rect x="696" y="-9" width="12" height="12" fill="#6C85A3"/>
+    <text x="713" y="1" fill="#102033" font-weight="600">P4: Charter Durability (max 20)</text>
+  </g>
+  <text x="36" y="132" font-size="13.5" font-weight="700" fill="#0D2240">United States (US Core)</text>
+  <text x="256" y="156" text-anchor="end" font-size="12.5" font-weight="700" fill="#102033">SoFi Technologies</text>
+  <rect x="268" y="143" width="530" height="17" fill="#F7F9FC"/>
+  <rect x="268.0" y="143" width="97.7" height="17" fill="#0D2240" opacity="1.0"/>
+  <rect x="365.7" y="143" width="104.7" height="17" fill="#165B73" opacity="1.0"/>
+  <rect x="470.4" y="143" width="62.3" height="17" fill="#D4A853" opacity="1.0"/>
+  <rect x="532.7" y="143" width="89.8" height="17" fill="#6C85A3" opacity="1.0"/>
+  <text x="256" y="181" text-anchor="end" font-size="12.5" font-weight="700" fill="#102033">Robinhood Markets</text>
+  <rect x="268" y="168" width="530" height="17" fill="#F7F9FC"/>
+  <rect x="268.0" y="168" width="70.2" height="17" fill="#0D2240" opacity="1.0"/>
+  <rect x="338.2" y="168" width="98.4" height="17" fill="#165B73" opacity="1.0"/>
+  <rect x="436.5" y="168" width="112.7" height="17" fill="#D4A853" opacity="1.0"/>
+  <rect x="549.2" y="168" width="70.1" height="17" fill="#6C85A3" opacity="1.0"/>
+  <text x="256" y="206" text-anchor="end" font-size="12.5" font-weight="500" fill="#102033">Block (Cash App)</text>
+  <rect x="268" y="193" width="530" height="17" fill="#F7F9FC"/>
+  <rect x="268.0" y="193" width="96.2" height="17" fill="#0D2240" opacity="1.0"/>
+  <rect x="364.2" y="193" width="82.7" height="17" fill="#165B73" opacity="1.0"/>
+  <rect x="446.9" y="193" width="68.1" height="17" fill="#D4A853" opacity="1.0"/>
+  <rect x="515.0" y="193" width="76.2" height="17" fill="#6C85A3" opacity="1.0"/>
+  <text x="256" y="231" text-anchor="end" font-size="12.5" font-weight="500" fill="#A62C2C">Chime Financial</text>
+  <rect x="268" y="218" width="530" height="17" fill="#F7F9FC"/>
+  <rect x="268.0" y="218" width="80.4" height="17" fill="#0D2240" opacity="0.52"/>
+  <rect x="348.4" y="218" width="70.0" height="17" fill="#165B73" opacity="0.52"/>
+  <rect x="418.4" y="218" width="40.6" height="17" fill="#D4A853" opacity="0.52"/>
+  <rect x="459.0" y="218" width="69.7" height="17" fill="#6C85A3" opacity="0.52"/>
+  <text x="256" y="256" text-anchor="end" font-size="12.5" font-weight="500" fill="#4A5B70">Charles Schwab [BM]</text>
+  <rect x="268" y="243" width="530" height="17" fill="#F7F9FC"/>
+  <rect x="268.0" y="243" width="84.4" height="17" fill="#0D2240" opacity="0.52"/>
+  <rect x="352.4" y="243" width="108.2" height="17" fill="#165B73" opacity="0.52"/>
+  <rect x="460.6" y="243" width="82.8" height="17" fill="#D4A853" opacity="0.52"/>
+  <rect x="543.5" y="243" width="96.6" height="17" fill="#6C85A3" opacity="0.52"/>
+  <text x="256" y="281" text-anchor="end" font-size="12.5" font-weight="500" fill="#4A5B70">JPMorgan Chase [BM]</text>
+  <rect x="268" y="268" width="530" height="17" fill="#F7F9FC"/>
+  <rect x="268.0" y="268" width="96.8" height="17" fill="#0D2240" opacity="0.52"/>
+  <rect x="364.8" y="268" width="101.0" height="17" fill="#165B73" opacity="0.52"/>
+  <rect x="465.8" y="268" width="61.8" height="17" fill="#D4A853" opacity="0.52"/>
+  <rect x="527.6" y="268" width="101.4" height="17" fill="#6C85A3" opacity="0.52"/>
+  <line x1="640.0" y1="140" x2="640.0" y2="288" stroke="#9A6E1C" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <text x="631.5" y="156" font-size="12" font-weight="700" fill="#157347" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">66.89  Winner (#1)</text>
+  <text x="628.3" y="181" font-size="12" font-weight="700" fill="#165B73" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">66.28  (69.45 Funded)</text>
+  <text x="600.2" y="206" font-size="12" font-weight="500" fill="#0D2240" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">60.98</text>
+  <text x="537.7" y="231" font-size="12" font-weight="500" fill="#A62C2C" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">49.19  Disq. (D1, D2)</text>
+  <text x="649.0" y="256" font-size="12" font-weight="500" fill="#4A5B70" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">70.19  Control</text>
+  <text x="638.0" y="281" font-size="12" font-weight="500" fill="#4A5B70" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">68.12  Control</text>
+  <text x="36" y="318" font-size="13.5" font-weight="700" fill="#0D2240">Latin America</text>
+  <text x="256" y="342" text-anchor="end" font-size="12.5" font-weight="700" fill="#102033">Nu Holdings (Nubank)</text>
+  <rect x="268" y="329" width="530" height="17" fill="#F7F9FC"/>
+  <rect x="268.0" y="329" width="133.1" height="17" fill="#0D2240" opacity="1.0"/>
+  <rect x="401.1" y="329" width="108.4" height="17" fill="#165B73" opacity="1.0"/>
+  <rect x="509.5" y="329" width="113.4" height="17" fill="#D4A853" opacity="1.0"/>
+  <rect x="622.9" y="329" width="87.7" height="17" fill="#6C85A3" opacity="1.0"/>
+  <text x="256" y="367" text-anchor="end" font-size="12.5" font-weight="500" fill="#102033">Mercado Libre (Mercado Pago)</text>
+  <rect x="268" y="354" width="530" height="17" fill="#F7F9FC"/>
+  <rect x="268.0" y="354" width="129.9" height="17" fill="#0D2240" opacity="1.0"/>
+  <rect x="397.9" y="354" width="87.8" height="17" fill="#165B73" opacity="1.0"/>
+  <rect x="485.7" y="354" width="92.5" height="17" fill="#D4A853" opacity="1.0"/>
+  <rect x="578.2" y="354" width="79.1" height="17" fill="#6C85A3" opacity="1.0"/>
+  <text x="256" y="392" text-anchor="end" font-size="12.5" font-weight="500" fill="#102033">Inter &amp; Co</text>
+  <rect x="268" y="379" width="530" height="17" fill="#F7F9FC"/>
+  <rect x="268.0" y="379" width="94.1" height="17" fill="#0D2240" opacity="1.0"/>
+  <rect x="362.1" y="379" width="106.5" height="17" fill="#165B73" opacity="1.0"/>
+  <rect x="468.6" y="379" width="86.1" height="17" fill="#D4A853" opacity="1.0"/>
+  <rect x="554.7" y="379" width="90.3" height="17" fill="#6C85A3" opacity="1.0"/>
+  <text x="256" y="417" text-anchor="end" font-size="12.5" font-weight="500" fill="#4A5B70">Itau Unibanco [BM]</text>
+  <rect x="268" y="404" width="530" height="17" fill="#F7F9FC"/>
+  <rect x="268.0" y="404" width="93.1" height="17" fill="#0D2240" opacity="0.52"/>
+  <rect x="361.1" y="404" width="106.5" height="17" fill="#165B73" opacity="0.52"/>
+  <rect x="467.6" y="404" width="65.1" height="17" fill="#D4A853" opacity="0.52"/>
+  <rect x="532.7" y="404" width="99.3" height="17" fill="#6C85A3" opacity="0.52"/>
+  <line x1="632.1" y1="326" x2="632.1" y2="424" stroke="#9A6E1C" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <text x="719.6" y="342" font-size="12" font-weight="700" fill="#157347" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">83.50  Winner (#1)</text>
+  <text x="666.2" y="367" font-size="12" font-weight="500" fill="#0D2240" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">73.44</text>
+  <text x="654.0" y="392" font-size="12" font-weight="500" fill="#0D2240" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">71.14</text>
+  <text x="641.0" y="417" font-size="12" font-weight="500" fill="#4A5B70" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">68.69  Control</text>
+  <text x="36" y="454" font-size="13.5" font-weight="700" fill="#0D2240">Europe</text>
+  <text x="256" y="478" text-anchor="end" font-size="12.5" font-weight="700" fill="#102033">Revolut Group</text>
+  <rect x="268" y="465" width="530" height="17" fill="#F7F9FC"/>
+  <rect x="268.0" y="465" width="115.8" height="17" fill="#0D2240" opacity="1.0"/>
+  <rect x="383.8" y="465" width="103.9" height="17" fill="#165B73" opacity="1.0"/>
+  <rect x="487.7" y="465" width="115.2" height="17" fill="#D4A853" opacity="1.0"/>
+  <rect x="602.9" y="465" width="90.4" height="17" fill="#6C85A3" opacity="1.0"/>
+  <text x="256" y="503" text-anchor="end" font-size="12.5" font-weight="500" fill="#A62C2C">Trade Republic Bank</text>
+  <rect x="268" y="490" width="530" height="17" fill="#F7F9FC"/>
+  <rect x="268.0" y="490" width="84.9" height="17" fill="#0D2240" opacity="0.52"/>
+  <rect x="352.9" y="490" width="82.3" height="17" fill="#165B73" opacity="0.52"/>
+  <rect x="435.2" y="490" width="109.0" height="17" fill="#D4A853" opacity="0.52"/>
+  <rect x="544.3" y="490" width="86.1" height="17" fill="#6C85A3" opacity="0.52"/>
+  <text x="256" y="528" text-anchor="end" font-size="12.5" font-weight="500" fill="#102033">Monzo Bank</text>
+  <rect x="268" y="515" width="530" height="17" fill="#F7F9FC"/>
+  <rect x="268.0" y="515" width="92.4" height="17" fill="#0D2240" opacity="1.0"/>
+  <rect x="360.4" y="515" width="93.0" height="17" fill="#165B73" opacity="1.0"/>
+  <rect x="453.4" y="515" width="58.8" height="17" fill="#D4A853" opacity="1.0"/>
+  <rect x="512.3" y="515" width="89.4" height="17" fill="#6C85A3" opacity="1.0"/>
+  <text x="256" y="553" text-anchor="end" font-size="12.5" font-weight="500" fill="#A62C2C">Wise plc</text>
+  <rect x="268" y="540" width="530" height="17" fill="#F7F9FC"/>
+  <rect x="268.0" y="540" width="83.4" height="17" fill="#0D2240" opacity="0.52"/>
+  <rect x="351.4" y="540" width="61.2" height="17" fill="#165B73" opacity="0.52"/>
+  <rect x="412.6" y="540" width="80.9" height="17" fill="#D4A853" opacity="0.52"/>
+  <rect x="493.5" y="540" width="77.3" height="17" fill="#6C85A3" opacity="0.52"/>
+  <text x="256" y="578" text-anchor="end" font-size="12.5" font-weight="500" fill="#4A5B70">HSBC Holdings [BM]</text>
+  <rect x="268" y="565" width="530" height="17" fill="#F7F9FC"/>
+  <rect x="268.0" y="565" width="71.4" height="17" fill="#0D2240" opacity="0.52"/>
+  <rect x="339.4" y="565" width="98.5" height="17" fill="#165B73" opacity="0.52"/>
+  <rect x="438.0" y="565" width="61.5" height="17" fill="#D4A853" opacity="0.52"/>
+  <rect x="499.5" y="565" width="99.5" height="17" fill="#6C85A3" opacity="0.52"/>
+  <line x1="599.0" y1="462" x2="599.0" y2="585" stroke="#9A6E1C" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <text x="702.3" y="478" font-size="12" font-weight="700" fill="#157347" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">80.24  Winner (#1)</text>
+  <text x="639.3" y="503" font-size="12" font-weight="500" fill="#A62C2C" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">68.37  Disq. (D2, D3)</text>
+  <text x="610.6" y="528" font-size="12" font-weight="500" fill="#0D2240" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">62.95</text>
+  <text x="579.8" y="553" font-size="12" font-weight="500" fill="#A62C2C" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">57.13  Disq. (D2)</text>
+  <text x="608.0" y="578" font-size="12" font-weight="500" fill="#4A5B70" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">62.45  Control</text>
+  <text x="36" y="615" font-size="13.5" font-weight="700" fill="#0D2240">Pan-Asia &amp; ASEAN-6</text>
+  <text x="256" y="639" text-anchor="end" font-size="12.5" font-weight="700" fill="#102033">Kaspi.kz</text>
+  <rect x="268" y="626" width="530" height="17" fill="#F7F9FC"/>
+  <rect x="268.0" y="626" width="110.1" height="17" fill="#0D2240" opacity="1.0"/>
+  <rect x="378.1" y="626" width="107.2" height="17" fill="#165B73" opacity="1.0"/>
+  <rect x="485.3" y="626" width="128.3" height="17" fill="#D4A853" opacity="1.0"/>
+  <rect x="613.6" y="626" width="87.1" height="17" fill="#6C85A3" opacity="1.0"/>
+  <text x="256" y="664" text-anchor="end" font-size="12.5" font-weight="700" fill="#102033">Sea Limited (Monee)</text>
+  <rect x="268" y="651" width="530" height="17" fill="#F7F9FC"/>
+  <rect x="268.0" y="651" width="113.9" height="17" fill="#0D2240" opacity="1.0"/>
+  <rect x="381.9" y="651" width="95.8" height="17" fill="#165B73" opacity="1.0"/>
+  <rect x="477.7" y="651" width="96.0" height="17" fill="#D4A853" opacity="1.0"/>
+  <rect x="573.7" y="651" width="85.7" height="17" fill="#6C85A3" opacity="1.0"/>
+  <text x="256" y="689" text-anchor="end" font-size="12.5" font-weight="500" fill="#102033">KakaoBank</text>
+  <rect x="268" y="676" width="530" height="17" fill="#F7F9FC"/>
+  <rect x="268.0" y="676" width="88.5" height="17" fill="#0D2240" opacity="1.0"/>
+  <rect x="356.5" y="676" width="104.7" height="17" fill="#165B73" opacity="1.0"/>
+  <rect x="461.2" y="676" width="79.5" height="17" fill="#D4A853" opacity="1.0"/>
+  <rect x="540.7" y="676" width="95.0" height="17" fill="#6C85A3" opacity="1.0"/>
+  <text x="256" y="714" text-anchor="end" font-size="12.5" font-weight="500" fill="#A62C2C">Grab Financial</text>
+  <rect x="268" y="701" width="530" height="17" fill="#F7F9FC"/>
+  <rect x="268.0" y="701" width="91.4" height="17" fill="#0D2240" opacity="0.52"/>
+  <rect x="359.4" y="701" width="80.6" height="17" fill="#165B73" opacity="0.52"/>
+  <rect x="439.9" y="701" width="54.0" height="17" fill="#D4A853" opacity="0.52"/>
+  <rect x="494.0" y="701" width="82.6" height="17" fill="#6C85A3" opacity="0.52"/>
+  <text x="256" y="739" text-anchor="end" font-size="12.5" font-weight="500" fill="#4A5B70">DBS Group [BM]</text>
+  <rect x="268" y="726" width="530" height="17" fill="#F7F9FC"/>
+  <rect x="268.0" y="726" width="79.6" height="17" fill="#0D2240" opacity="0.52"/>
+  <rect x="347.6" y="726" width="111.7" height="17" fill="#165B73" opacity="0.52"/>
+  <rect x="459.3" y="726" width="68.9" height="17" fill="#D4A853" opacity="0.52"/>
+  <rect x="528.2" y="726" width="101.7" height="17" fill="#6C85A3" opacity="0.52"/>
+  <line x1="629.9" y1="623" x2="629.9" y2="746" stroke="#9A6E1C" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <text x="709.7" y="639" font-size="12" font-weight="700" fill="#157347" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">81.65  Winner (#1)</text>
+  <text x="668.4" y="664" font-size="12" font-weight="700" fill="#165B73" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">73.85  ASEAN-6 #1</text>
+  <text x="644.6" y="689" font-size="12" font-weight="500" fill="#0D2240" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">69.37</text>
+  <text x="585.6" y="714" font-size="12" font-weight="500" fill="#A62C2C" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">58.23  Disq. (D1)</text>
+  <text x="638.9" y="739" font-size="12" font-weight="500" fill="#4A5B70" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">68.28  Control</text>
+  <text x="36" y="758" font-size="11.5" fill="#4A5B70">Note: Outside the US, Nubank (+14.81), Revolut (+17.79), and Kaspi.kz (+13.37) clear regional incumbent controls; in the US, Schwab (70.19) still leads.</text>
+</svg>
+
+          <figcaption>Figure 2 decomposes each institution's 0-to-100 composite score across the four weighted pillars. Outside the United States, Nubank (+14.81), Revolut (+17.79), and Kaspi.kz (+13.37) clear their regional incumbent benchmarks by wide margins.</figcaption>
+        </figure>
+      </div>
+
+      <div class="prose-col">
+        <h2>Three clear regional winners outside the United States</h2>
+        <p>
+          Outside the United States, three digital super-apps beat every regional fintech challenger and every legacy bank benchmark across all five symmetric weighting regimes.
+        </p>
+        <p>
+          In <strong>Latin America</strong>, <strong>Nu Holdings (83.50 / 100)</strong> records the highest score in the global sample, leading Mercado Pago (73.44), Inter &amp; Co (71.14), and Itau Unibanco (68.69) by 8.31 to 11.45 points across weighting schemes (+10.06 over Mercado Pago and +14.81 over Itau at baseline). Nubank serves 108.7M monthly active customers (56.8% of Brazil's adult population, plus growing bases in Mexico and Colombia) at an audited $9.60 per active customer per year, compared with $120.00 at Itau. Even after charging full IFRS credit provisions inside a 61.5% risk-adjusted cost ratio, Nu earned $2.87B in FY2025 net income (30.0% ROE) on $15.78B of IFRS revenue, backed by $41.9B in core deposits and April 2025 regulatory approval for its Mexican banking charter.
+        </p>
+        <p>
+          In <strong>Pan-Asia and Southeast Asia</strong>, <strong>Kaspi.kz (81.65 / 100)</strong> wins the overall Pan-Asian bracket while <strong>Sea Limited's Monee (73.85 / 100)</strong> leads Southeast Asia's 440M-adult ASEAN-6 market. Per Kaspi's FY2025 Form 20-F, its closed-loop payments, marketplace, and banking super-app generated $8.00B in consolidated revenue, a 55.35% operating margin (44.65% risk-adjusted cost ratio), and $2.11B in net income (41.04% ROE) across 27.5M active users in Kazakhstan and Turkiye, averaging 77 monthly transactions per active consumer. Within ASEAN-6, Sea's rebranded financial arm Monee (MariBank in Singapore and the Philippines, SeaBank in Indonesia, and SPayLater) reported $3.793B in FY2025 GAAP segment revenue (+60.1% YoY), $972.7M in GAAP operating income, and $3.80B in audited balance-sheet customer deposits, outscoring DBS Group (68.28) in four of five regimes (75.62 vs. 75.65 under Charter-Heavy) while Grab Financial (58.23) failed Rule D1 at a -$105M segment loss. South Korea's KakaoBank (69.37, $51.5B deposits) ranks third.
+        </p>
+        <p>
+          In <strong>Europe</strong>, <strong>Revolut Group (80.24 / 100)</strong> leads Monzo (62.95) by 17.29 points and HSBC (62.45) by 17.79 points. European specialists Trade Republic (68.37, EUR 150B AUM, EUR 754M FY2025 Bundesanzeiger revenue) and Wise (57.13) both trigger Rule D2 disqualification for lacking consumer credit cards, personal loans, and mortgages (with private GmbH filer Trade Republic also below the 70% Rule D3 public-filing floor at 66.7%). Revolut's FY2025 Annual Report shows GBP 4.516B ($5.96B) in revenue, GBP 1.713B ($2.26B) in profit before tax (35.0% ROE; 62.1% full cost ratio), and GBP 36.1B ($48.55B) in customer deposits inside GBP 50.2B ($67.52B) of total customer balances. Pairing 30-currency FX accounts with its March 2026 UK PRA banking license (GBP 120,000 FSCS protection) and a 72% non-interest fee mix makes Revolut the sturdier European model in a downturn.
+        </p>
+
+        <h2>Why the United States split in two</h2>
+        <p>
+          The United States is the one market where separating deposits from brokerage custody flips the leaderboard, and the only region where an incumbent benchmark still outscores every digital challenger.
+        </p>
+      </div>
+
+      <div class="wide-col">
+        <figure class="chart-figure">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 515" role="img" aria-label="Figure 3. Inside the US split crown: seven-vertical gating profile and five-regime sensitivity crossover" style="width:100%;height:auto;display:block;font-family:Avenir, 'Avenir Next', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;background:#FFFFFF;">
+  <title>Figure 3. Inside the US split crown: seven-vertical gating profile and five-regime sensitivity crossover</title>
+  <desc>Two-panel figure comparing SoFi, Robinhood, and Charles Schwab across 7 product verticals (showing Robinhood Gold gating haircuts) and across 5 weighting regimes.</desc>
+  <defs>
+    <pattern id="diagHatch" width="7" height="7" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#EEF3F9"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#7E95B0" stroke-width="2.2"/>
+    </pattern>
+    <pattern id="goldHatch" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#FCF6E8"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#D4A853" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="979" height="514" fill="#FFFFFF" stroke="#DCE3EE" stroke-width="1"/>
+  <text x="36" y="33" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="700" fill="#0D2240">Figure 3. Inside the US split: product paywall haircuts (left) and regime crossover (right)</text>
+  <text x="36" y="53" font-size="12.5" fill="#4A5B70">SoFi leads 4 of 5 MAU regimes via its OCC charter; Robinhood surges to #1 on unit economics (70.92) and 10-K Funded count (69.45).</text>
+  <line x1="36" y1="66" x2="944" y2="66" stroke="#DCE3EE" stroke-width="1"/>
+  <text x="36" y="96" font-size="13.5" font-weight="700" fill="#0D2240">A. Seven-vertical QPS product score (0 to 10, net of gating)</text>
+  <g transform="translate(36, 114)" font-size="12">
+    <rect x="0" y="-9" width="11" height="11" fill="#0D2240"/> <text x="15" y="1" fill="#102033" font-weight="600">SoFi</text>
+    <rect x="65" y="-9" width="11" height="11" fill="#165B73"/> <text x="80" y="1" fill="#102033" font-weight="600">Robinhood (Net)</text>
+    <rect x="200" y="-9" width="14" height="11" fill="url(#goldHatch)" stroke="#A62C2C" stroke-width="1"/> <text x="219" y="1" fill="#A62C2C">$50/yr Gold Haircut</text>
+    <circle cx="364" cy="-3.5" r="4.5" fill="#D4A853" stroke="#9A6E1C" stroke-width="1"/> <text x="373" y="1" fill="#4A5B70">Schwab</text>
+  </g>
+  <text x="176" y="159" text-anchor="end" font-size="12" font-weight="600" fill="#102033">Checking &amp; Yield (20%)</text>
+  <rect x="186" y="140" width="256" height="32" fill="#F7F9FC"/>
+  <rect x="186" y="144" width="230.4" height="10" fill="#0D2240"/>
+  <rect x="186" y="157" width="199.7" height="10" fill="#165B73"/>
+  <rect x="385.7" y="157" width="25.6" height="10" fill="url(#goldHatch)" stroke="#A62C2C" stroke-width="0.9"/>
+  <circle cx="401.0" cy="155.5" r="4.5" fill="#D4A853" stroke="#9A6E1C" stroke-width="1.2"/>
+  <text x="450" y="153" font-size="11.5" fill="#0D2240" font-weight="600">9.0</text>
+  <text x="450" y="167" font-size="11.5" fill="#165B73" font-weight="600">7.8</text>
+  <text x="176" y="206" text-anchor="end" font-size="12" font-weight="600" fill="#102033">Card &amp; Cashback (15%)</text>
+  <rect x="186" y="187" width="256" height="32" fill="#F7F9FC"/>
+  <rect x="186" y="191" width="194.6" height="10" fill="#0D2240"/>
+  <rect x="186" y="204" width="217.6" height="10" fill="#165B73"/>
+  <rect x="403.6" y="204" width="33.3" height="10" fill="url(#goldHatch)" stroke="#A62C2C" stroke-width="0.9"/>
+  <circle cx="375.4" cy="202.5" r="4.5" fill="#D4A853" stroke="#9A6E1C" stroke-width="1.2"/>
+  <text x="450" y="200" font-size="11.5" fill="#0D2240" font-weight="600">7.6</text>
+  <text x="450" y="214" font-size="11.5" fill="#165B73" font-weight="600">8.5</text>
+  <text x="176" y="253" text-anchor="end" font-size="12" font-weight="600" fill="#102033">Wealth &amp; IRA (15%)</text>
+  <rect x="186" y="234" width="256" height="32" fill="#F7F9FC"/>
+  <rect x="186" y="238" width="189.4" height="10" fill="#0D2240"/>
+  <rect x="186" y="251" width="240.6" height="10" fill="#165B73"/>
+  <rect x="426.6" y="251" width="10.2" height="10" fill="url(#goldHatch)" stroke="#A62C2C" stroke-width="0.9"/>
+  <circle cx="436.9" cy="249.5" r="4.5" fill="#D4A853" stroke="#9A6E1C" stroke-width="1.2"/>
+  <text x="450" y="247" font-size="11.5" fill="#0D2240" font-weight="600">7.4</text>
+  <text x="450" y="261" font-size="11.5" fill="#165B73" font-weight="600">9.4</text>
+  <text x="176" y="300" text-anchor="end" font-size="12" font-weight="600" fill="#102033">Everyday Credit (15%)</text>
+  <rect x="186" y="281" width="256" height="32" fill="#F7F9FC"/>
+  <rect x="186" y="285" width="230.4" height="10" fill="#0D2240"/>
+  <rect x="186" y="298" width="153.6" height="10" fill="#165B73"/>
+  <circle cx="352.4" cy="296.5" r="4.5" fill="#D4A853" stroke="#9A6E1C" stroke-width="1.2"/>
+  <text x="450" y="294" font-size="11.5" fill="#0D2240" font-weight="600">9.0</text>
+  <text x="450" y="308" font-size="11.5" fill="#165B73" font-weight="600">6.0</text>
+  <text x="176" y="347" text-anchor="end" font-size="12" font-weight="600" fill="#102033">Brokerage Margin (5%)</text>
+  <rect x="186" y="328" width="256" height="32" fill="#F7F9FC"/>
+  <rect x="186" y="332" width="166.4" height="10" fill="#0D2240"/>
+  <rect x="186" y="345" width="245.8" height="10" fill="#165B73"/>
+  <circle cx="380.6" cy="343.5" r="4.5" fill="#D4A853" stroke="#9A6E1C" stroke-width="1.2"/>
+  <text x="450" y="341" font-size="11.5" fill="#0D2240" font-weight="600">6.5</text>
+  <text x="450" y="355" font-size="11.5" fill="#165B73" font-weight="600">9.6</text>
+  <text x="176" y="394" text-anchor="end" font-size="12" font-weight="600" fill="#102033">FX &amp; Transfers (15%)</text>
+  <rect x="186" y="375" width="256" height="32" fill="#F7F9FC"/>
+  <rect x="186" y="379" width="153.6" height="10" fill="#0D2240"/>
+  <rect x="186" y="392" width="166.4" height="10" fill="#165B73"/>
+  <circle cx="411.3" cy="390.5" r="4.5" fill="#D4A853" stroke="#9A6E1C" stroke-width="1.2"/>
+  <text x="450" y="388" font-size="11.5" fill="#0D2240" font-weight="600">6.0</text>
+  <text x="450" y="402" font-size="11.5" fill="#165B73" font-weight="600">6.5</text>
+  <text x="176" y="441" text-anchor="end" font-size="12" font-weight="600" fill="#102033">Mortgages (15%)</text>
+  <rect x="186" y="422" width="256" height="32" fill="#F7F9FC"/>
+  <rect x="186" y="426" width="217.6" height="10" fill="#0D2240"/>
+  <rect x="186" y="439" width="140.8" height="10" fill="#165B73"/>
+  <rect x="326.8" y="439" width="7.7" height="10" fill="url(#goldHatch)" stroke="#A62C2C" stroke-width="0.9"/>
+  <circle cx="395.9" cy="437.5" r="4.5" fill="#D4A853" stroke="#9A6E1C" stroke-width="1.2"/>
+  <text x="450" y="435" font-size="11.5" fill="#0D2240" font-weight="600">8.5</text>
+  <text x="450" y="449" font-size="11.5" fill="#165B73" font-weight="600">5.5</text>
+  <line x1="490" y1="84" x2="490" y2="474" stroke="#DCE3EE" stroke-width="1"/>
+  <text x="512" y="96" font-size="13.5" font-weight="700" fill="#0D2240">B. Composite score crossover across weighting regimes</text>
+  <text x="512" y="114" font-size="12" fill="#4A5B70">Robinhood overtakes SoFi under Unit-Econ Heavy (40% P3) and 10-K Funded basis.</text>
+  <line x1="530" y1="428.0" x2="942" y2="428.0" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="526" y="432.0" text-anchor="end" font-size="11.5" fill="#4A5B70">60</text>
+  <line x1="530" y1="348.6" x2="942" y2="348.6" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="526" y="352.6" text-anchor="end" font-size="11.5" fill="#4A5B70">65</text>
+  <line x1="530" y1="269.1" x2="942" y2="269.1" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="526" y="273.1" text-anchor="end" font-size="11.5" fill="#4A5B70">70</text>
+  <line x1="530" y1="189.7" x2="942" y2="189.7" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="526" y="193.7" text-anchor="end" font-size="11.5" fill="#4A5B70">75</text>
+  <line x1="546.0" y1="142" x2="546.0" y2="428" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="546.0" y="446" text-anchor="middle" font-size="11.5" font-weight="600" fill="#102033">Charter</text>
+  <text x="546.0" y="461" text-anchor="middle" font-size="11.5" fill="#4A5B70">40%</text>
+  <line x1="617.5" y1="142" x2="617.5" y2="428" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="617.5" y="446" text-anchor="middle" font-size="11.5" font-weight="600" fill="#102033">Product</text>
+  <text x="617.5" y="461" text-anchor="middle" font-size="11.5" fill="#4A5B70">40%</text>
+  <line x1="689.0" y1="142" x2="689.0" y2="428" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="689.0" y="446" text-anchor="middle" font-size="11.5" font-weight="600" fill="#102033">Baseline</text>
+  <text x="689.0" y="461" text-anchor="middle" font-size="11.5" fill="#4A5B70">MAU</text>
+  <line x1="760.5" y1="142" x2="760.5" y2="428" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="760.5" y="446" text-anchor="middle" font-size="11.5" font-weight="600" fill="#102033">Adopt</text>
+  <text x="760.5" y="461" text-anchor="middle" font-size="11.5" fill="#4A5B70">40%</text>
+  <line x1="832.0" y1="142" x2="832.0" y2="428" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="832.0" y="446" text-anchor="middle" font-size="11.5" font-weight="600" fill="#102033">Unit Econ</text>
+  <text x="832.0" y="461" text-anchor="middle" font-size="11.5" fill="#4A5B70">40%</text>
+  <path d="M546.0,175.5 L617.5,205.6 L689.0,266.1 L760.5,296.1 L832.0,266.3" fill="none" stroke="#9A6E1C" stroke-width="2.0" stroke-dasharray="4,3"/>
+  <circle cx="546.0" cy="175.5" r="4.5" fill="#9A6E1C"/>
+  <text x="546.0" y="165.5" text-anchor="middle" font-size="11.5" font-weight="700" fill="#9A6E1C" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">75.89</text>
+  <circle cx="617.5" cy="205.6" r="4.5" fill="#9A6E1C"/>
+  <text x="617.5" y="195.6" text-anchor="middle" font-size="11.5" font-weight="700" fill="#9A6E1C" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">74.00</text>
+  <circle cx="689.0" cy="266.1" r="4.5" fill="#9A6E1C"/>
+  <text x="689.0" y="256.1" text-anchor="middle" font-size="11.5" font-weight="700" fill="#9A6E1C" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">70.19</text>
+  <circle cx="760.5" cy="296.1" r="4.5" fill="#9A6E1C"/>
+  <text x="760.5" y="286.1" text-anchor="middle" font-size="11.5" font-weight="700" fill="#9A6E1C" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">68.30</text>
+  <circle cx="832.0" cy="266.3" r="4.5" fill="#9A6E1C"/>
+  <text x="806.0" y="281.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#9A6E1C" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">70.18</text>
+  <path d="M546.0,247.2 L617.5,265.3 L689.0,318.5 L760.5,321.1 L832.0,367.0" fill="none" stroke="#0D2240" stroke-width="2.8"/>
+  <circle cx="546.0" cy="247.2" r="4.5" fill="#0D2240"/>
+  <text x="546.0" y="237.2" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0D2240" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">71.38</text>
+  <circle cx="617.5" cy="265.3" r="4.5" fill="#0D2240"/>
+  <text x="617.5" y="255.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0D2240" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">70.24</text>
+  <circle cx="689.0" cy="318.5" r="4.5" fill="#0D2240"/>
+  <text x="689.0" y="308.5" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0D2240" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">66.89</text>
+  <circle cx="760.5" cy="321.1" r="4.5" fill="#0D2240"/>
+  <text x="760.5" y="311.1" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0D2240" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">66.73</text>
+  <circle cx="832.0" cy="367.0" r="4.5" fill="#0D2240"/>
+  <text x="832.0" y="383.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0D2240" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">63.84</text>
+  <path d="M546.0,314.7 L617.5,288.8 L689.0,328.2 L760.5,384.6 L832.0,254.5" fill="none" stroke="#165B73" stroke-width="2.8"/>
+  <circle cx="546.0" cy="314.7" r="4.5" fill="#165B73"/>
+  <text x="546.0" y="330.7" text-anchor="middle" font-size="11.5" font-weight="700" fill="#165B73" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">67.13</text>
+  <circle cx="617.5" cy="288.8" r="4.5" fill="#165B73"/>
+  <text x="617.5" y="304.8" text-anchor="middle" font-size="11.5" font-weight="700" fill="#165B73" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">68.76</text>
+  <circle cx="689.0" cy="328.2" r="4.5" fill="#165B73"/>
+  <text x="673.0" y="345.2" text-anchor="middle" font-size="11.5" font-weight="700" fill="#165B73" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">66.28</text>
+  <circle cx="760.5" cy="384.6" r="4.5" fill="#165B73"/>
+  <text x="760.5" y="400.6" text-anchor="middle" font-size="11.5" font-weight="700" fill="#165B73" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">62.73</text>
+  <circle cx="832.0" cy="254.5" r="4.5" fill="#165B73"/>
+  <text x="832.0" y="243.5" text-anchor="middle" font-size="11.5" font-weight="700" fill="#165B73" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">70.92</text>
+  <line x1="912.0" y1="142" x2="912.0" y2="428" stroke="#DCE3EE" stroke-width="1.5" stroke-dasharray="2,2"/>
+  <polygon points="912.0,271.8 918.0,277.8 912.0,283.8 906.0,277.8" fill="#165B73"/>
+  <text x="912.0" y="266.8" text-anchor="middle" font-size="11.5" font-weight="700" fill="#165B73" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">HOOD 69.45</text>
+  <circle cx="912.0" cy="306.0" r="5" fill="#0D2240"/>
+  <text x="912.0" y="323.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0D2240" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">SOFI 67.68</text>
+  <text x="912.0" y="446" text-anchor="middle" font-size="11.5" font-weight="600" fill="#165B73">10-K Item 7</text>
+  <text x="912.0" y="461" text-anchor="middle" font-size="11.5" fill="#4A5B70">Funded/Mbr</text>
+  <text x="36" y="503" font-size="11.5" fill="#4A5B70">Source: Audited FY2025 Form 10-K filings and live Dec 2026 fee schedules. Robinhood Gold ($50/yr) attach = 15.5% (4.18M of 27.0M funded customers).</text>
+</svg>
+
+          <figcaption>Figure 3 contrasts SoFi and Robinhood across seven product verticals (left, showing Robinhood's $50/yr Gold subscription gating haircuts) and plots the five-regime score crossover (right) alongside the Form 10-K Funded/Member sensitivity.</figcaption>
+        </figure>
+      </div>
+
+      <div class="prose-col">
+        <p>
+          On 30-day active monthly user parity, <strong>SoFi Technologies (66.89)</strong> edges <strong>Robinhood Markets (66.28)</strong> by 0.61 points and wins four of the five weighting regimes. Owning SoFi Bank, N.A. gives SoFi an OCC national bank charter, $37.51B in direct FDIC deposits, roughly 3.8% to 4.0% APY checking with no annual subscription fee, and full balance-sheet personal, student, and mortgage lending. Its drag is consolidated GAAP overhead: an 83.7% risk-adjusted cost ratio and 7.6% ROE weighed down by loan origination costs and enterprise technology spending.
+        </p>
+        <p>
+          Robinhood is the inverse image. It posts the strongest unit economics of any US digital platform (85.06 in Pillar 3, 46.8% GAAP pre-tax margin, $1.88B net income after $305M of stock-based compensation, and 20.5% ROE), winning the Unit-Economics-Heavy regime by 7.08 points (70.92 vs. 63.84). When scored on Form 10-K headline customer counts (27.0M 45-day Funded Customers at $88.15 annual cost-to-serve versus SoFi's 13.6M cumulative Members at $222.10), Robinhood retakes first place among US challengers at 69.45 to 67.68.
+        </p>
+      </div>
+
+      <div class="wide-col">
+        <figure class="chart-figure">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 465" role="img" aria-label="Figure 4. Dual-Track balance-sheet composition: core insured retail deposits versus market-exposed custody" style="width:100%;height:auto;display:block;font-family:Avenir, 'Avenir Next', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;background:#FFFFFF;">
+  <title>Figure 4. Dual-Track balance-sheet composition: core insured retail deposits versus market-exposed custody</title>
+  <desc>Stacked horizontal bar chart comparing Track A core insured deposits against non-deposit brokerage equities, crypto, and money market funds across 6 regional standouts.</desc>
+  <defs>
+    <pattern id="diagHatch" width="7" height="7" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#EEF3F9"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#7E95B0" stroke-width="2.2"/>
+    </pattern>
+    <pattern id="goldHatch" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#FCF6E8"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#D4A853" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="979" height="464" fill="#FFFFFF" stroke="#DCE3EE" stroke-width="1"/>
+  <text x="36" y="33" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="700" fill="#0D2240">Figure 4. Core insured deposits (Track A) vs. market-exposed custody (Track B)</text>
+  <text x="36" y="53" font-size="12.5" fill="#4A5B70">89.8% of Robinhood&#x27;s $322.1B platform assets sit in volatile equities/crypto/RIA; on pure retail deposits ($32.8B), SoFi ($37.5B) and Nubank ($41.9B) are larger.</text>
+  <line x1="36" y1="66" x2="944" y2="66" stroke="#DCE3EE" stroke-width="1"/>
+  <g transform="translate(36, 92)" font-size="12">
+    <rect x="0" y="-9" width="14" height="12" fill="#0D2240"/> <text x="20" y="1" font-weight="600" fill="#102033">Track A: Core Insured / Cash Sweep Retail Deposits</text>
+    <rect x="360" y="-9" width="14" height="12" fill="url(#diagHatch)" stroke="#7E95B0" stroke-width="1"/> <text x="380" y="1" font-weight="600" fill="#4A5B70">Non-Deposit Equities, Options, Crypto, MMF &amp; RIA Custody (Track B Increment)</text>
+  </g>
+  <text x="168" y="144" text-anchor="end" font-size="12.5" font-weight="700" fill="#0D2240">Robinhood (US)</text>
+  <rect x="180" y="126" width="370.0" height="28" fill="#F7F9FC"/>
+  <rect x="180" y="126" width="36.2" height="28" fill="#0D2240"/>
+  <rect x="216.2" y="126" width="319.5" height="28" fill="url(#diagHatch)" stroke="#7E95B0" stroke-width="1"/>
+  <text x="545.8" y="144" font-size="12" font-weight="600" fill="#102033" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">$32.8B Cash Sweep (10.2%) + $289.3B Market/RIA = $322.1B</text>
+  <text x="168" y="196" text-anchor="end" font-size="12.5" font-weight="700" fill="#0D2240">Revolut (Europe)</text>
+  <rect x="180" y="178" width="370.0" height="28" fill="#F7F9FC"/>
+  <rect x="180" y="178" width="53.6" height="28" fill="#0D2240"/>
+  <rect x="233.6" y="178" width="21.0" height="28" fill="url(#diagHatch)" stroke="#7E95B0" stroke-width="1"/>
+  <text x="264.6" y="196" font-size="12" font-weight="600" fill="#102033" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">GBP 36.1B ($48.55B) Deposits (71.9%) + $18.97B MMF/Partner = $67.52B</text>
+  <text x="168" y="248" text-anchor="end" font-size="12.5" font-weight="700" fill="#0D2240">Nubank (LatAm)</text>
+  <rect x="180" y="230" width="370.0" height="28" fill="#F7F9FC"/>
+  <rect x="180" y="230" width="46.3" height="28" fill="#0D2240"/>
+  <text x="236.3" y="248" font-size="12" font-weight="600" fill="#102033" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">$41.9B Audited Core Retail Deposits (Ex-$32.7B Loan Book)</text>
+  <text x="168" y="300" text-anchor="end" font-size="12.5" font-weight="700" fill="#0D2240">SoFi Bank (US)</text>
+  <rect x="180" y="282" width="370.0" height="28" fill="#F7F9FC"/>
+  <rect x="180" y="282" width="41.4" height="28" fill="#0D2240"/>
+  <text x="231.4" y="300" font-size="12" font-weight="600" fill="#102033" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">$37.51B Direct FDIC Deposits (Exceeds Robinhood Sweep by +$4.71B)</text>
+  <text x="168" y="352" text-anchor="end" font-size="12.5" font-weight="700" fill="#0D2240">Kaspi.kz (Pan-Asia)</text>
+  <rect x="180" y="334" width="370.0" height="28" fill="#F7F9FC"/>
+  <rect x="180" y="334" width="14.6" height="28" fill="#0D2240"/>
+  <text x="204.6" y="352" font-size="12" font-weight="600" fill="#102033" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">$13.2B Audited Kaspi Bank JSC Retail Customer Deposits</text>
+  <text x="168" y="404" text-anchor="end" font-size="12.5" font-weight="700" fill="#0D2240">Sea Monee (ASEAN-6)</text>
+  <rect x="180" y="386" width="370.0" height="28" fill="#F7F9FC"/>
+  <rect x="180" y="386" width="4.2" height="28" fill="#0D2240"/>
+  <text x="194.2" y="404" font-size="12" font-weight="600" fill="#102033" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">$3.80B Form 20-F &#x27;Deposits payable&#x27; (Separated From $8.0B Loans)</text>
+  <text x="36" y="453" font-size="11.5" fill="#4A5B70">Accounting Rule B1: Customer loan receivables are assets funded by deposits and are never added to Track A or Track B balances.</text>
+</svg>
+
+          <figcaption>Figure 4 separates Track A insured/cash retail deposits (solid navy) from market-exposed equities, crypto, money-market funds, and RIA custody (hatched). SoFi ($37.51B) and Nubank ($41.9B) hold larger core retail deposit bases than Robinhood ($32.8B Cash Sweep).</figcaption>
+        </figure>
+      </div>
+
+      <div class="prose-col">
+        <p>
+          Two friction points keep Robinhood from an uncontested US banking victory today. Its headline banking rates (3% Gold Card cashback, 3.60% sweep APY, and 3% IRA match) sit behind a $50/year Gold subscription held by 15.5% (4.18M) of its funded customers, alongside card rollout waitlists and reward exclusions on taxes, rent, and mortgages. It also relies on partner-bank cash sweeps instead of an owned bank charter. Until one US challenger merges SoFi's charter with Robinhood's wealth engine, <strong>Charles Schwab (70.19</strong>, holding $10.3T in client assets and $260.0B in owned FDIC deposits) and <strong>JPMorgan Chase (68.12)</strong> remain ahead on the composite rubric. Paycheck-only neobank <strong>Chime (49.19)</strong> fails both Rule D1 (-$1.01B FY2025 GAAP net loss after $1.07B in IPO stock-based compensation) and Rule D2 for offering zero brokerage, margin, or home lending.
+        </p>
+
+        <h2>Conditional 2031 share paths and the mortgage test</h2>
+        <p>
+          Our 2026 to 2031 simulations model cohort wealth growth as a conditional scenario path subject to saturation decay, annual attrition, and incumbent fee retaliation. In the Base case, Nubank lifts core Latin American deposit share by +375.0 bps (to $151.1B, or 8.06% of regional deposits), Kaspi gains +277.5 bps across Kazakhstan and Turkiye ($41.2B), Revolut gains +83.3 bps in Europe ($215.1B), Sea's Monee gains +43.7 bps in ASEAN-6 ($23.0B), SoFi gains +39.7 bps in US FDIC deposits ($169.9B), and Robinhood gains +40.1 bps in total US household liquid wealth ($874.4B).
+        </p>
+      </div>
+
+      <div class="wide-col">
+        <figure class="chart-figure">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 575" role="img" aria-label="Figure 5. Conditional 2025 to 2031 market-share trajectories across six regional standouts" style="width:100%;height:auto;display:block;font-family:Avenir, 'Avenir Next', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;background:#FFFFFF;">
+  <title>Figure 5. Conditional 2025 to 2031 market-share trajectories across six regional standouts</title>
+  <desc>Six-panel small multiples chart showing Upside, Base, and Coupled Recession (-200 bps rate cut and -30% equity drawdown) trajectories from 2025 to 2031.</desc>
+  <defs>
+    <pattern id="diagHatch" width="7" height="7" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#EEF3F9"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#7E95B0" stroke-width="2.2"/>
+    </pattern>
+    <pattern id="goldHatch" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#FCF6E8"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#D4A853" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="979" height="574" fill="#FFFFFF" stroke="#DCE3EE" stroke-width="1"/>
+  <text x="36" y="33" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="700" fill="#0D2240">Figure 5. Conditional 2025 to 2031 market-share paths: base compounding vs. coupled recession</text>
+  <text x="36" y="53" font-size="12.5" fill="#4A5B70">Small multiples preserve each region&#x27;s native share scale. Only Revolut (+11.3 bps) and SoFi (+4.7 bps) expand share during a coupled rate and equity shock.</text>
+  <line x1="36" y1="66" x2="944" y2="66" stroke="#DCE3EE" stroke-width="1"/>
+  <g transform="translate(36, 90)" font-size="12">
+    <line x1="0" y1="-4" x2="22" y2="-4" stroke="#165B73" stroke-width="2" stroke-dasharray="4,3"/> <text x="28" y="0" fill="#102033">Upside Acceleration</text>
+    <line x1="175" y1="-4" x2="197" y2="-4" stroke="#0D2240" stroke-width="2.8"/> <text x="203" y="0" font-weight="700" fill="#0D2240">Base Compounding</text>
+    <line x1="355" y1="-4" x2="377" y2="-4" stroke="#A62C2C" stroke-width="2.4"/> <text x="383" y="0" font-weight="600" fill="#A62C2C">Coupled Recession (-200 bps Rate Cut + -30% Equity MTM)</text>
+  </g>
+  <rect x="36" y="110" width="290" height="205" fill="#FAFBFD" stroke="#DCE3EE" stroke-width="1"/>
+  <text x="48" y="129" font-size="12.5" font-weight="700" fill="#0D2240">Nubank (LatAm Core Deposits)</text>
+  <text x="48" y="146" font-size="11.5" fill="#157347" font-weight="600">Base: +375.0 bps</text>
+  <text x="172" y="146" font-size="11.5" fill="#A62C2C" font-weight="600">Stress 26-31: -63.6 bps</text>
+  <line x1="80" y1="289.0" x2="310" y2="289.0" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="74" y="293.0" text-anchor="end" font-size="11" fill="#4A5B70">0%</text>
+  <line x1="80" y1="226.5" x2="310" y2="226.5" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="74" y="230.5" text-anchor="end" font-size="11" fill="#4A5B70">8%</text>
+  <line x1="80" y1="164.0" x2="310" y2="164.0" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="74" y="168.0" text-anchor="end" font-size="11" fill="#4A5B70">16%</text>
+  <text x="80.0" y="305" text-anchor="middle" font-size="11" fill="#4A5B70">2025</text>
+  <text x="195.0" y="305" text-anchor="middle" font-size="11" fill="#4A5B70">2028</text>
+  <text x="310.0" y="305" text-anchor="middle" font-size="11" fill="#4A5B70">2031</text>
+  <polygon points="80.0,260.5 118.3,252.6 156.7,242.9 195.0,231.3 233.3,217.5 271.7,201.3 310.0,182.6 310.0,265.3 271.7,263.6 233.3,262.2 195.0,261.2 156.7,260.6 118.3,260.3 80.0,260.5" fill="#DCE7F5" opacity="0.55"/>
+  <path d="M80.0,260.5 L118.3,252.6 L156.7,242.9 L195.0,231.3 L233.3,217.5 L271.7,201.3 L310.0,182.6" fill="none" stroke="#165B73" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <path d="M80.0,260.5 L118.3,260.3 L156.7,260.6 L195.0,261.2 L233.3,262.2 L271.7,263.6 L310.0,265.3" fill="none" stroke="#A62C2C" stroke-width="2.2"/>
+  <path d="M80.0,260.5 L118.3,255.4 L156.7,249.8 L195.0,243.9 L233.3,237.9 L271.7,231.9 L310.0,226.1" fill="none" stroke="#0D2240" stroke-width="2.6"/>
+  <circle cx="310.0" cy="226.1" r="3.5" fill="#0D2240"/>
+  <circle cx="310.0" cy="265.3" r="3.2" fill="#A62C2C"/>
+  <rect x="345" y="110" width="290" height="205" fill="#FAFBFD" stroke="#DCE3EE" stroke-width="1"/>
+  <text x="357" y="129" font-size="12.5" font-weight="700" fill="#0D2240">Kaspi.kz (KZ + Turkiye Deposits)</text>
+  <text x="357" y="146" font-size="11.5" fill="#157347" font-weight="600">Base: +277.5 bps</text>
+  <text x="481" y="146" font-size="11.5" fill="#A62C2C" font-weight="600">Stress 26-31: -82.2 bps</text>
+  <line x1="389" y1="289.0" x2="619" y2="289.0" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="383" y="293.0" text-anchor="end" font-size="11" fill="#4A5B70">0%</text>
+  <line x1="389" y1="226.5" x2="619" y2="226.5" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="383" y="230.5" text-anchor="end" font-size="11" fill="#4A5B70">6%</text>
+  <line x1="389" y1="164.0" x2="619" y2="164.0" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="383" y="168.0" text-anchor="end" font-size="11" fill="#4A5B70">13%</text>
+  <text x="389.0" y="305" text-anchor="middle" font-size="11" fill="#4A5B70">2025</text>
+  <text x="504.0" y="305" text-anchor="middle" font-size="11" fill="#4A5B70">2028</text>
+  <text x="619.0" y="305" text-anchor="middle" font-size="11" fill="#4A5B70">2031</text>
+  <polygon points="389.0,251.7 427.3,243.4 465.7,233.7 504.0,222.6 542.3,209.9 580.7,195.7 619.0,179.8 619.0,259.8 580.7,257.6 542.3,255.6 504.0,253.9 465.7,252.7 427.3,251.9 389.0,251.7" fill="#DCE7F5" opacity="0.55"/>
+  <path d="M389.0,251.7 L427.3,243.4 L465.7,233.7 L504.0,222.6 L542.3,209.9 L580.7,195.7 L619.0,179.8" fill="none" stroke="#165B73" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <path d="M389.0,251.7 L427.3,251.9 L465.7,252.7 L504.0,253.9 L542.3,255.6 L580.7,257.6 L619.0,259.8" fill="none" stroke="#A62C2C" stroke-width="2.2"/>
+  <path d="M389.0,251.7 L427.3,246.2 L465.7,240.6 L504.0,235.0 L542.3,229.5 L580.7,224.3 L619.0,219.6" fill="none" stroke="#0D2240" stroke-width="2.6"/>
+  <circle cx="619.0" cy="219.6" r="3.5" fill="#0D2240"/>
+  <circle cx="619.0" cy="259.8" r="3.2" fill="#A62C2C"/>
+  <rect x="654" y="110" width="290" height="205" fill="#FAFBFD" stroke="#DCE3EE" stroke-width="1"/>
+  <text x="666" y="129" font-size="12.5" font-weight="700" fill="#0D2240">Revolut (Euro + UK Core Deposits)</text>
+  <text x="666" y="146" font-size="11.5" fill="#157347" font-weight="600">Base: +83.3 bps</text>
+  <text x="790" y="146" font-size="11.5" fill="#157347" font-weight="600">Stress 26-31: +11.3 bps</text>
+  <line x1="698" y1="289.0" x2="928" y2="289.0" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="692" y="293.0" text-anchor="end" font-size="11" fill="#4A5B70">0.0%</text>
+  <line x1="698" y1="226.5" x2="928" y2="226.5" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="692" y="230.5" text-anchor="end" font-size="11" fill="#4A5B70">1.4%</text>
+  <line x1="698" y1="164.0" x2="928" y2="164.0" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="692" y="168.0" text-anchor="end" font-size="11" fill="#4A5B70">2.9%</text>
+  <text x="698.0" y="305" text-anchor="middle" font-size="11" fill="#4A5B70">2025</text>
+  <text x="813.0" y="305" text-anchor="middle" font-size="11" fill="#4A5B70">2028</text>
+  <text x="928.0" y="305" text-anchor="middle" font-size="11" fill="#4A5B70">2031</text>
+  <polygon points="698.0,273.3 736.3,266.4 774.7,256.9 813.0,244.3 851.3,227.7 889.7,206.3 928.0,179.3 928.0,266.6 889.7,266.7 851.3,267.3 813.0,268.4 774.7,269.8 736.3,271.5 698.0,273.3" fill="#DCE7F5" opacity="0.55"/>
+  <path d="M698.0,273.3 L736.3,266.4 L774.7,256.9 L813.0,244.3 L851.3,227.7 L889.7,206.3 L928.0,179.3" fill="none" stroke="#165B73" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <path d="M698.0,273.3 L736.3,271.5 L774.7,269.8 L813.0,268.4 L851.3,267.3 L889.7,266.7 L928.0,266.6" fill="none" stroke="#A62C2C" stroke-width="2.2"/>
+  <path d="M698.0,273.3 L736.3,268.5 L774.7,262.8 L813.0,256.3 L851.3,248.9 L889.7,240.9 L928.0,232.5" fill="none" stroke="#0D2240" stroke-width="2.6"/>
+  <circle cx="928.0" cy="232.5" r="3.5" fill="#0D2240"/>
+  <circle cx="928.0" cy="266.6" r="3.2" fill="#A62C2C"/>
+  <rect x="36" y="339" width="290" height="205" fill="#FAFBFD" stroke="#DCE3EE" stroke-width="1"/>
+  <text x="48" y="358" font-size="12.5" font-weight="700" fill="#0D2240">Sea Monee (ASEAN-6 Core Deposits)</text>
+  <text x="48" y="375" font-size="11.5" fill="#157347" font-weight="600">Base: +43.7 bps</text>
+  <text x="172" y="375" font-size="11.5" fill="#A62C2C" font-weight="600">Stress 26-31: -0.6 bps</text>
+  <line x1="80" y1="518.0" x2="310" y2="518.0" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="74" y="522.0" text-anchor="end" font-size="11" fill="#4A5B70">0.0%</text>
+  <line x1="80" y1="455.5" x2="310" y2="455.5" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="74" y="459.5" text-anchor="end" font-size="11" fill="#4A5B70">0.7%</text>
+  <line x1="80" y1="393.0" x2="310" y2="393.0" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="74" y="397.0" text-anchor="end" font-size="11" fill="#4A5B70">1.5%</text>
+  <text x="80.0" y="534" text-anchor="middle" font-size="11" fill="#4A5B70">2025</text>
+  <text x="195.0" y="534" text-anchor="middle" font-size="11" fill="#4A5B70">2028</text>
+  <text x="310.0" y="534" text-anchor="middle" font-size="11" fill="#4A5B70">2031</text>
+  <polygon points="80.0,503.7 118.3,497.1 156.7,487.8 195.0,475.2 233.3,458.4 271.7,436.5 310.0,408.6 310.0,503.1 271.7,502.2 233.3,501.6 195.0,501.5 156.7,501.9 118.3,502.6 80.0,503.7" fill="#DCE7F5" opacity="0.55"/>
+  <path d="M80.0,503.7 L118.3,497.1 L156.7,487.8 L195.0,475.2 L233.3,458.4 L271.7,436.5 L310.0,408.6" fill="none" stroke="#165B73" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <path d="M80.0,503.7 L118.3,502.6 L156.7,501.9 L195.0,501.5 L233.3,501.6 L271.7,502.2 L310.0,503.1" fill="none" stroke="#A62C2C" stroke-width="2.2"/>
+  <path d="M80.0,503.7 L118.3,499.0 L156.7,493.3 L195.0,486.5 L233.3,478.8 L271.7,470.6 L310.0,462.1" fill="none" stroke="#0D2240" stroke-width="2.6"/>
+  <circle cx="310.0" cy="462.1" r="3.5" fill="#0D2240"/>
+  <circle cx="310.0" cy="503.1" r="3.2" fill="#A62C2C"/>
+  <rect x="345" y="339" width="290" height="205" fill="#FAFBFD" stroke="#DCE3EE" stroke-width="1"/>
+  <text x="357" y="358" font-size="12.5" font-weight="700" fill="#0D2240">SoFi (US Fed Z.1 Core Deposits)</text>
+  <text x="357" y="375" font-size="11.5" fill="#157347" font-weight="600">Base: +39.7 bps</text>
+  <text x="481" y="375" font-size="11.5" fill="#157347" font-weight="600">Stress 26-31: +4.7 bps</text>
+  <line x1="389" y1="518.0" x2="619" y2="518.0" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="383" y="522.0" text-anchor="end" font-size="11" fill="#4A5B70">0.0%</text>
+  <line x1="389" y1="455.5" x2="619" y2="455.5" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="383" y="459.5" text-anchor="end" font-size="11" fill="#4A5B70">0.7%</text>
+  <line x1="389" y1="393.0" x2="619" y2="393.0" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="383" y="397.0" text-anchor="end" font-size="11" fill="#4A5B70">1.4%</text>
+  <text x="389.0" y="534" text-anchor="middle" font-size="11" fill="#4A5B70">2025</text>
+  <text x="504.0" y="534" text-anchor="middle" font-size="11" fill="#4A5B70">2028</text>
+  <text x="619.0" y="534" text-anchor="middle" font-size="11" fill="#4A5B70">2031</text>
+  <polygon points="389.0,501.5 427.3,494.3 465.7,484.5 504.0,471.5 542.3,454.9 580.7,434.0 619.0,408.6 619.0,495.2 580.7,494.9 542.3,495.2 504.0,496.1 465.7,497.6 427.3,499.5 389.0,501.5" fill="#DCE7F5" opacity="0.55"/>
+  <path d="M389.0,501.5 L427.3,494.3 L465.7,484.5 L504.0,471.5 L542.3,454.9 L580.7,434.0 L619.0,408.6" fill="none" stroke="#165B73" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <path d="M389.0,501.5 L427.3,499.5 L465.7,497.6 L504.0,496.1 L542.3,495.2 L580.7,494.9 L619.0,495.2" fill="none" stroke="#A62C2C" stroke-width="2.2"/>
+  <path d="M389.0,501.5 L427.3,496.4 L465.7,490.4 L504.0,483.6 L542.3,476.1 L580.7,468.4 L619.0,460.7" fill="none" stroke="#0D2240" stroke-width="2.6"/>
+  <circle cx="619.0" cy="460.7" r="3.5" fill="#0D2240"/>
+  <circle cx="619.0" cy="495.2" r="3.2" fill="#A62C2C"/>
+  <rect x="654" y="339" width="290" height="205" fill="#FAFBFD" stroke="#DCE3EE" stroke-width="1"/>
+  <text x="666" y="358" font-size="12.5" font-weight="700" fill="#0D2240">Robinhood (US $74.5T Liquid Wealth)</text>
+  <text x="666" y="375" font-size="11.5" fill="#157347" font-weight="600">Base: +40.1 bps</text>
+  <text x="790" y="375" font-size="11.5" fill="#A62C2C" font-weight="600">Stress 25-31: -10.6 bps</text>
+  <line x1="698" y1="518.0" x2="928" y2="518.0" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="692" y="522.0" text-anchor="end" font-size="11" fill="#4A5B70">0.0%</text>
+  <line x1="698" y1="455.5" x2="928" y2="455.5" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="692" y="459.5" text-anchor="end" font-size="11" fill="#4A5B70">0.9%</text>
+  <line x1="698" y1="393.0" x2="928" y2="393.0" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="692" y="397.0" text-anchor="end" font-size="11" fill="#4A5B70">1.8%</text>
+  <text x="698.0" y="534" text-anchor="middle" font-size="11" fill="#4A5B70">2025</text>
+  <text x="813.0" y="534" text-anchor="middle" font-size="11" fill="#4A5B70">2028</text>
+  <text x="928.0" y="534" text-anchor="middle" font-size="11" fill="#4A5B70">2031</text>
+  <polygon points="698.0,488.0 736.3,480.1 774.7,470.4 813.0,458.7 851.3,444.7 889.7,428.0 928.0,408.3 928.0,495.4 889.7,494.9 851.3,494.7 813.0,494.7 774.7,494.9 736.3,495.4 698.0,488.0" fill="#DCE7F5" opacity="0.55"/>
+  <path d="M698.0,488.0 L736.3,480.1 L774.7,470.4 L813.0,458.7 L851.3,444.7 L889.7,428.0 L928.0,408.3" fill="none" stroke="#165B73" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <path d="M698.0,488.0 L736.3,495.4 L774.7,494.9 L813.0,494.7 L851.3,494.7 L889.7,494.9 L928.0,495.4" fill="none" stroke="#A62C2C" stroke-width="2.2"/>
+  <path d="M698.0,488.0 L736.3,483.3 L774.7,478.1 L813.0,472.7 L851.3,467.1 L889.7,461.3 L928.0,455.4" fill="none" stroke="#0D2240" stroke-width="2.6"/>
+  <circle cx="928.0" cy="455.4" r="3.5" fill="#0D2240"/>
+  <circle cx="928.0" cy="495.4" r="3.2" fill="#A62C2C"/>
+  <text x="36" y="565" font-size="11.5" fill="#4A5B70">Conditional trajectories model saturation decay, attrition, and incumbent response. Robinhood plotted on Track B to capture Year-1 -26.9% equity MTM shock.</text>
+</svg>
+
+          <figcaption>Figure 5 plots conditional 2025 to 2031 market-share fans across all six regional standouts. Under a coupled -200 bps rate cut and -30% equity bear market, only Revolut (+11.3 bps) and SoFi (+4.7 bps) continue gaining share.</figcaption>
+        </figure>
+      </div>
+
+      <div class="prose-col">
+        <p>
+          The hardest life-cycle test arrives between ages 30 and 38. Outside SoFi (8.5/10), KakaoBank (9.2), Inter (8.6), and Australian benchmark Macquarie (9.8), none of the regional winners originate residential mortgages on balance sheet at scale (Robinhood 5.5, Nubank 5.5, Revolut 5.6, Sea Monee 3.5). Legacy banks still use the first home purchase to pull primary paycheck direct deposits back into branch ecosystems. Whichever digital super-apps close that mortgage and charter gap before their twenties cohorts buy homes will keep those households for the next thirty years.
+        </p>
+
+        <div class="paper-only">
+          <h3>Appendix: Global benchmarks in Africa, Canada, and Australia</h3>
+          <p>
+            Three major digital challengers outside the four core brackets are scored on identical formulas in the interactive workbench below: <strong>Capitec Bank (JSE: CPI, 71.87)</strong> in South Africa (15.3M banking app users, $9.10B retail deposits, 31.0% ROE), <strong>Wealthsimple (69.91)</strong> in Canada (3.8M active clients, CAD $169.2B / USD $122.0B AUA, excluded from core crown eligibility under Rule D3 as a private Power Corporation subsidiary without standalone public financial statements), and <strong>Macquarie Bank BFS (ASX: MQG, 67.41)</strong> in Australia (2.3M clients, A$215.3B / USD $140.0B digital deposits, 8.434% national share rising +412.1 bps to 13.598% in 2031 Base).
+          </p>
+        </div>
+      </div>
+    </article>
+
+    <!-- Interactive Workbench & Statutory Provenance Explorer -->
+    <section class="workbench-col" id="interactive-model">
+      <h2 style="margin-top:0;">Interactive tournament workbench and statutory ledger</h2>
+      <p style="max-width:72ch;color:var(--ink-600);font-size:15.5px;">
+        Drag any pillar weight slider or toggle the US customer basis between 30-day active MAU parity and Form 10-K Item 7 headline counts (27.0M Funded for Robinhood vs. 13.6M Members for SoFi). Select any institution row to inspect its 7-vertical product scores and verbatim statutory filing citations.
       </p>
 
-      <div class="control-panel">
+      <div class="control-box">
         <div class="preset-row">
-          <strong style="font-size:13.5px; margin-right:6px;">Weight Presets:</strong>
+          <strong style="font-size:13px;margin-right:4px;">Weight Regimes:</strong>
           <button class="chip active" data-preset="30,25,25,20">Baseline (30 / 25 / 25 / 20)</button>
           <button class="chip" data-preset="40,20,20,20">Adoption Heavy (40%)</button>
-          <button class="chip" data-preset="20,40,20,20">Super-App Product Heavy (40%)</button>
+          <button class="chip" data-preset="20,40,20,20">Product Heavy (40%)</button>
           <button class="chip" data-preset="20,20,40,20">Unit Economics Heavy (40%)</button>
           <button class="chip" data-preset="20,20,20,40">Charter Durability Heavy (40%)</button>
         </div>
         <div class="preset-row">
-          <strong style="font-size:13.5px; margin-right:6px;">US Customer Accounting Basis:</strong>
-          <button class="chip active" id="btn-mau">30-Day Active MAU Parity (Default Audit Rule)</button>
-          <button class="chip" id="btn-headline">Form 10-K Headline Funded / Members (27.0M HOOD vs 13.6M SOFI)</button>
-          <strong style="font-size:13.5px; margin-left:14px; margin-right:6px;">Region Filter:</strong>
-          <select id="region-filter" style="padding:6px 10px; font-family:inherit; font-size:13.5px; border:1px solid var(--line-200); border-radius:4px;">
+          <strong style="font-size:13px;margin-right:4px;">US Accounting Basis:</strong>
+          <button class="chip active" id="btn-mau">30-Day Active MAU Parity</button>
+          <button class="chip" id="btn-headline">10-K Headline Funded / Members</button>
+          <label for="region-filter" style="font-size:13px;font-weight:700;margin-left:10px;">Scope:</label>
+          <select id="region-filter" style="padding:6px 10px;font-family:inherit;font-size:13px;border:1px solid var(--line-200);border-radius:5px;background:#fff;">
             <option value="ALL_CORE">All Four Core Continents (20 Filers)</option>
             <option value="ALL_WITH_APP">All 23 Institutions (Incl. Global Appendix)</option>
-            <option value="North America (US Core)">North America (US Core)</option>
+            <option value="North America (US Core)">United States (US Core)</option>
             <option value="Latin America">Latin America</option>
             <option value="Europe">Europe</option>
-            <option value="Asia (Pan-Asia)">Asia (Pan-Asia &amp; ASEAN-6)</option>
-            <option value="Global Appendix">Global Benchmarks Appendix (Africa, Canada, Australia)</option>
+            <option value="Asia (Pan-Asia)">Pan-Asia &amp; ASEAN-6</option>
+            <option value="Global Appendix">Global Appendix (Africa, Canada, Australia)</option>
           </select>
         </div>
         <div class="sliders-grid">
           <div class="slider-box">
-            <label><span>P1: Cohort Adoption</span><span id="lbl-w1">30%</span></label>
+            <label for="sl-w1"><span>P1: Cohort Adoption</span><span id="lbl-w1">30%</span></label>
             <input type="range" id="sl-w1" min="5" max="70" value="30">
           </div>
           <div class="slider-box">
-            <label><span>P2: QPS Product Breadth</span><span id="lbl-w2">25%</span></label>
+            <label for="sl-w2"><span>P2: QPS Product Breadth</span><span id="lbl-w2">25%</span></label>
             <input type="range" id="sl-w2" min="5" max="70" value="25">
           </div>
           <div class="slider-box">
-            <label><span>P3: Risk-Adjusted Efficiency</span><span id="lbl-w3">25%</span></label>
+            <label for="sl-w3"><span>P3: Risk-Adj. Efficiency</span><span id="lbl-w3">25%</span></label>
             <input type="range" id="sl-w3" min="5" max="70" value="25">
           </div>
           <div class="slider-box">
-            <label><span>P4: Charter Durability</span><span id="lbl-w4">20%</span></label>
+            <label for="sl-w4"><span>P4: Charter Durability</span><span id="lbl-w4">20%</span></label>
             <input type="range" id="sl-w4" min="5" max="70" value="20">
           </div>
         </div>
       </div>
 
-      <div class="winners-strip" id="winners-strip"></div>
+      <div class="winners-grid" id="winners-strip"></div>
 
       <div class="table-wrap">
         <table>
@@ -442,90 +1324,58 @@
       </div>
 
       <div class="drawer" id="provenance-drawer"></div>
-    </section>
 
-    <section id="simulations">
-      <h2>2. Dual-Track 2026 to 2031 Market Share &amp; Coupled Recession Simulator</h2>
-      <p class="sec-sub">
-        Track A isolates insured/cash retail bank deposits (stripping non-cash equities, crypto, and loan books) against central-bank household deposit pools. Track B captures total consumer liquid wealth (deposits plus retail brokerage and retirement AUC). The Coupled Recession scenario shocks policy rates (-200 bps), non-cash equities/crypto (-30% Year-1 MTM), interchange/PFOF fees, and emerging-market credit losses simultaneously.
-      </p>
-
-      <div class="control-panel">
+      <h3>Interactive Dual-Track 2025 to 2031 share simulator</h3>
+      <div class="control-box" style="margin-top:12px;">
         <div class="preset-row" style="margin-bottom:10px;">
-          <strong style="font-size:13.5px; margin-right:6px;">Balance-Sheet Track:</strong>
+          <strong style="font-size:13px;margin-right:4px;">Balance-Sheet Track:</strong>
           <button class="chip active" id="trk-a">Track A: Core Insured Retail Deposits Only</button>
-          <button class="chip" id="trk-b">Track B: Total Consumer Client Liquid Wealth (Deposits + Wealth AUC)</button>
+          <button class="chip" id="trk-b">Track B: Total Consumer Liquid Wealth (Deposits + Wealth AUC)</button>
         </div>
         <div class="preset-row" style="margin-bottom:0;">
-          <strong style="font-size:13.5px; margin-right:6px;">Macro Scenario:</strong>
-          <button class="chip active" data-scen="base">Base Compounding (2025 to 2031)</button>
-          <button class="chip" data-scen="upside">Upside Super-App Acceleration</button>
+          <strong style="font-size:13px;margin-right:4px;">Macro Scenario:</strong>
+          <button class="chip active" data-scen="base">Base Compounding</button>
+          <button class="chip" data-scen="upside">Upside Acceleration</button>
           <button class="chip" data-scen="downside_coupled_shock">Coupled Recession (-200 bps Cut + -30% Equity MTM)</button>
         </div>
       </div>
 
-      <div class="chart-box">
-        <svg id="sim-svg" viewBox="0 0 1040 370" style="width:100%; height:auto; display:block;"></svg>
+      <div class="sim-canvas">
+        <svg id="sim-svg" viewBox="0 0 1020 350" style="width:100%;height:auto;display:block;" role="img" aria-label="Interactive cumulative market-share change in basis points from 2025 to 2031"></svg>
       </div>
 
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Standout Candidate (Pool)</th>
-              <th>2025 Balance ($B)</th>
-              <th>2025 Share (%)</th>
-              <th>2026 Share (%)</th>
-              <th>2031 Share (%)</th>
-              <th>2031 Balance ($B)</th>
-              <th>2025 to 2031 Delta</th>
-              <th>2026 to 2031 (5-Yr) Delta</th>
-              <th>Coupled Stress Note</th>
+              <th>Standout Candidate</th>
+              <th>2025 Balance</th>
+              <th>2025 Share</th>
+              <th>2026 Share</th>
+              <th>2031 Share</th>
+              <th>2031 Balance</th>
+              <th>2025 to 2031</th>
+              <th>2026 to 2031 (5-Yr)</th>
+              <th>Stress Diagnostics</th>
             </tr>
           </thead>
           <tbody id="sim-tbody"></tbody>
         </table>
       </div>
     </section>
-
-    <section id="monograph" class="prose">
-      <h2>3. Research Synthesis &amp; Key Empirical Findings</h2>
-
-      <div class="callout">
-        <strong>Scientific &amp; Referee Standard:</strong> Every financial input in this release traces directly to FY2025 and FY2026 statutory filings or date-stamped fee schedules (0.0% unverified placeholders across all 20 core tournament institutions). Cohort aging and wallet expansion trajectories represent conditional scenario simulations rather than causal predictions.
-      </div>
-
-      <h3>Why Dual-Track Accounting Changes the United States</h3>
-      <p>
-        Dividing Robinhood's $322.1B in Total Platform Assets by the $20.5T Federal Reserve Z.1 household deposit pool overstates its retail banking share nearly tenfold: per Robinhood's FY2025 Form 10-K (filed February 18, 2026), 89.8% of platform assets sit in volatile equities, options, crypto, and RIA custody, while actual Cash Sweep deposits total $32.8B (0.160% of US deposits, trailing SoFi Bank's $37.51B / 0.183%). Furthermore, Robinhood's flagship 3% Gold Card, 3.60% sweep APY, and 3% IRA match sit behind a $50/year Gold subscription held by 15.5% (4.18M) of its 27.0M funded accounts.
-      </p>
-      <p>
-        Once those structural boundaries are priced transparently, SoFi (66.89) edges Robinhood (66.28) on 30-day active MAU across four of five symmetric weightings thanks to its owned OCC national bank charter (SoFi Bank, N.A.) and paywall-free high-yield checking, whereas Robinhood dominates unit economics (85.06 vs. 47.03 Pillar 3; 46.8% GAAP pre-tax margin; 20.5% ROE), reclaims #1 (69.45 vs. 67.68) when scored on Form 10-K headline Funded/Member counts, and compounds total client wealth to $874.4B in our 2031 Base case. Crucially, the US is the only continent where legacy benchmarks Charles Schwab (70.19, $10.3T client assets + $260.0B owned FDIC deposits) and JPMorgan Chase (68.12) still outscore digital challengers.
-      </p>
-
-      <h3>Three Uncontested Super-App Winners Outside the United States</h3>
-      <p>
-        <strong>Latin America (Nu Holdings, 83.50):</strong> Serving 108.7M monthly active users (56.8% of Brazilian adults, scaling rapidly across Mexico and Colombia) at $9.60 per active customer annually, Nubank generated $2.87B in FY2025 IFRS net income (30.0% ROE) even after absorbing ~$3.8B in credit-loss allowances on a $32.7B credit portfolio (6.6% 90+ day NPL; 61.5% harmonized risk-adjusted cost ratio).
-      </p>
-      <p>
-        <strong>Europe (Revolut Group, 80.24):</strong> Revolut's FY2025 Annual Report confirms GBP 4.516B ($5.96B) in revenue (+46% YoY), GBP 1.713B ($2.26B) in profit before tax (35% ROE; 62.1% full pre-tax cost ratio inclusive of ~GBP 1.0B cost of sales), and GBP 36.1B ($48.55B) in audited customer deposits inside GBP 50.2B ($67.52B) of total customer balances. Combined with its March 2026 UK PRA banking license (GBP 120,000 FSCS limit) and 72% non-NII fee mix across 30+ currencies, Revolut is the most recession-resilient digital bank in our global stress suite (+11.3 bps deposit share gain during a coupled -200 bps rate cut and -30% equity drawdown). Single-vertical European leaders Trade Republic (68.37) and Wise (57.13) trigger Rule D2 disqualification for lacking consumer credit and mortgages.
-      </p>
-      <p>
-        <strong>Pan-Asia &amp; Southeast Asia (Kaspi.kz at 81.65; Sea Limited's Monee at 73.85):</strong> Across Pan-Asia, SEC Form 20-F filer Kaspi.kz leads every weighting regime with a 41.04% ROE, 55.35% operating margin (44.65% risk-adjusted cost ratio), and 77 monthly transactions per active consumer across Kazakhstan and Turkiye. Within Southeast Asia's 440M-adult ASEAN-6 market, Sea Limited's Monee (MariBank Singapore, SeaBank Indonesia, MariBank Philippines, and SPayLater) leads at 73.85 ($3.793B FY2025 GAAP segment revenue, +60.1% YoY; $972.7M GAAP segment operating income; $3.80B audited Consolidated Balance Sheet Deposits payable), beating DBS Group (68.28) and disqualifying loss-making Grab Financial (58.23, Rule D1).
-      </p>
-    </section>
   </main>
 
   <footer>
-    <div class="wrap" style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px;">
+    <div style="max-width:1060px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;">
       <div>
-        <strong>Parsa Ara</strong>  |  Quantitative Banking Study (v3 Final Statutory Release, December 9, 2026)
+        <strong>Parsa Ara</strong> | Four-Continent Consumer Banking Study (Audited FY2025/2026 Statutory Release)
       </div>
       <div>
-        <a href="https://parsaara.com">parsaara.com</a>  |
-        <a href="data/numbers.json">numbers.json</a>  |
-        <a href="data/evidence_ledger.json">evidence_ledger.json</a>  |
-        <a href="engine/model.py">model.py</a>  |
+        <a href="https://parsaara.com">parsaara.com</a> |
+        <a href="assets/Future_of_Banking_Paper_Parsa_Ara.pdf">Paper (PDF)</a> |
+        <a href="data/numbers.json">numbers.json</a> |
+        <a href="data/evidence_ledger.json">evidence_ledger.json</a> |
+        <a href="engine/model.py">model.py</a> |
         <a href="engine/audit_checks.py">audit_checks.py</a>
       </div>
     </div>
@@ -10101,6 +10951,35 @@
     const ledgerById = {};
     LEDGER.institution_ledgers.forEach(item => { ledgerById[item.id] = item; });
 
+    // Reading mode switcher
+    function setReadingMode(mode) {
+      document.querySelectorAll(".mode-btn").forEach(b => {
+        b.classList.remove("active");
+        b.setAttribute("aria-selected", "false");
+      });
+      if (mode === "paper") {
+        document.body.classList.add("mode-paper");
+        const b = document.getElementById("mode-paper");
+        b.classList.add("active");
+        b.setAttribute("aria-selected", "true");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      } else if (mode === "model") {
+        const b = document.getElementById("mode-jump-model");
+        b.classList.add("active");
+        b.setAttribute("aria-selected", "true");
+        document.getElementById("interactive-model").scrollIntoView({ behavior: "smooth" });
+      } else {
+        document.body.classList.remove("mode-paper");
+        const b = document.getElementById("mode-article");
+        b.classList.add("active");
+        b.setAttribute("aria-selected", "true");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    }
+    document.getElementById("mode-article").addEventListener("click", () => setReadingMode("article"));
+    document.getElementById("mode-paper").addEventListener("click", () => setReadingMode("paper"));
+    document.getElementById("mode-jump-model").addEventListener("click", () => setReadingMode("model"));
+
     function getEffectivePillars(card) {
       if (usHeadlineMode && card.id === "HOOD") {
         return NUMBERS.us_headline_customer_sensitivity.HOOD_27M_funded.pillar_scores;
@@ -10144,7 +11023,6 @@
         effPillars: getEffectivePillars(c)
       }));
 
-      // Render 4 continental winner tiles
       const winnersHtml = [];
       const liveWinnerIds = new Set();
       coreContinents.forEach(cont => {
@@ -10157,16 +11035,15 @@
         const margin = (top.liveScore - runner.liveScore).toFixed(2);
         const isUS = cont.includes("North America");
         winnersHtml.push(`
-          <div class="winner-tile ${isUS ? 'contested' : ''}">
-            <div class="wt-reg">${cont}</div>
-            <div class="wt-name">${top.name.split(" (")[0]} (${top.liveScore.toFixed(2)})</div>
-            <div class="wt-score">+${margin} pts over ${runner.name.split(" (")[0]} (${runner.liveScore.toFixed(2)})</div>
+          <div class="winner-box ${isUS ? 'us-box' : ''}">
+            <div class="wb-region">${cont.replace("North America (US Core)", "United States (US Core)")}</div>
+            <div class="wb-firm">${top.name.split(" (")[0]} (${top.liveScore.toFixed(2)})</div>
+            <div class="wb-margin">+${margin} pts over ${runner.name.split(" (")[0]} (${runner.liveScore.toFixed(2)})</div>
           </div>
         `);
       });
       document.getElementById("winners-strip").innerHTML = winnersHtml.join("");
 
-      // Filter & sort table rows
       let rows = scoredAll;
       if (regionFilter === "ALL_CORE") {
         rows = scoredAll.filter(c => c.continent !== "Global Appendix");
@@ -10195,12 +11072,12 @@
       tbody.innerHTML = rows.map(r => {
         const dq = r.disqualification_check;
         const isWin = liveWinnerIds.has(r.id);
-        let badge = '<span class="badge b-ok">Eligible</span>';
         const dTags = [];
         if (dq.fails_d1_profitability) dTags.push("D1");
         if (dq.fails_d2_superapp_breadth) dTags.push("D2");
         if (dq.fails_d3_statutory_70pct) dTags.push("D3");
 
+        let badge = '<span class="badge b-ok">Eligible</span>';
         if (r.is_incumbent_benchmark) {
           badge = '<span class="badge b-bm">Incumbent Control</span>';
         } else if (r.continent === "Global Appendix") {
@@ -10216,16 +11093,14 @@
         }
 
         const ki = r.key_inputs;
-        let cts = ki.annual_cost_to_serve_usd;
-        if (usHeadlineMode && r.id === "HOOD") cts = 88.15;
+        const ctsFmt = (usHeadlineMode && r.id === "HOOD") ? "$88.15/yr" : ("$" + ki.annual_cost_to_serve_usd.toFixed(1) + "/yr");
         const depStr = ki.core_deposits_usd_b >= 1000 ? "$" + (ki.core_deposits_usd_b / 1000).toFixed(2) + "T" : "$" + ki.core_deposits_usd_b.toFixed(1) + "B";
         const assStr = ki.total_client_assets_usd_b >= 1000 ? "$" + (ki.total_client_assets_usd_b / 1000).toFixed(2) + "T" : "$" + ki.total_client_assets_usd_b.toFixed(1) + "B";
-        const ctsFmt = (usHeadlineMode && r.id === "HOOD") ? "$88.15/yr" : ("$" + cts.toFixed(1) + "/yr");
         const rowCls = isWin ? "clickable-row row-winner" : (r.is_incumbent_benchmark ? "clickable-row row-bm" : "clickable-row");
         const shortReg = r.continent.replace("North America (US Core)", "US Core").replace("Asia (Pan-Asia)", "Pan-Asia");
 
         return `
-          <tr class="${rowCls}" onclick="selectFirm('${r.id}')">
+          <tr class="${rowCls}" tabindex="0" onclick="selectFirm('${r.id}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectFirm('${r.id}');}">
             <td>${shortReg}</td>
             <td><strong>${r.name}</strong></td>
             <td><strong>${r.liveScore.toFixed(2)}</strong></td>
@@ -10286,7 +11161,6 @@
       const finList = finKeys.map(([k, lbl]) => {
         const mv = m[k];
         let valDisp = mv.val;
-        let noteDisp = mv.note;
         if (usHeadlineMode && fid === "HOOD" && k === "active_users_m") {
           valDisp = "27.0 (Form 10-K 45-Day Funded Mode)";
         } else if (usHeadlineMode && fid === "HOOD" && k === "annual_cost_to_serve_usd") {
@@ -10294,26 +11168,26 @@
         } else if (usHeadlineMode && fid === "SOFI" && k === "active_users_m") {
           valDisp = "13.6 (Form 10-K Cumulative Members Mode)";
         }
-        return `<li><strong>${lbl}: ${valDisp}</strong> <span class="badge b-ok">${mv.tier}</span><span class="kv-note">${noteDisp}</span></li>`;
+        return `<li><strong>${lbl}: ${valDisp}</strong> <span class="badge b-ok">${mv.tier}</span><span class="kv-note">${mv.note}</span></li>`;
       }).join("") + `<li><strong>Charter &amp; Deposit Protection (P4: ${sc.pillar_scores.pillar_4_durability.toFixed(1)})</strong><span class="kv-note">${d.charter_score.note} | ${d.deposit_insurance_funding_score.note}</span></li>`;
 
       document.getElementById("provenance-drawer").innerHTML = `
         <div class="drawer-head">
           <div>
-            <strong style="font-size:19px; color:var(--navy-900);">${item.name} (${item.ticker})</strong>
-            <div style="font-size:13.5px; color:var(--ink-600);">Primary Statutory Anchor: ${item.primary_filing_anchor}</div>
+            <strong style="font-size:18px;color:var(--navy-900);">${item.name} (${item.ticker})</strong>
+            <div style="font-size:13px;color:var(--ink-600);">Primary Statutory Anchor: ${item.primary_filing_anchor}</div>
           </div>
-          <div style="font-size:13.5px; font-weight:600; color:var(--green-700);">
+          <div style="font-size:13px;font-weight:600;color:var(--green-700);">
             Statutory P1/P3/P4 Traceability: ${sc.disqualification_check.p1_p3_p4_verified_filing_pct}%
           </div>
         </div>
         <div class="drawer-grid">
           <div>
-            <strong style="font-size:14.5px; color:var(--navy-900); display:block; margin-bottom:8px;">Audited Financial &amp; Balance-Sheet Provenance</strong>
+            <strong style="font-size:14px;color:var(--navy-900);display:block;margin-bottom:8px;">Audited Financial &amp; Balance-Sheet Provenance</strong>
             <ul class="kv-list">${finList}</ul>
           </div>
           <div>
-            <strong style="font-size:14.5px; color:var(--navy-900); display:block; margin-bottom:8px;">7-Vertical QPS Product &amp; Gating Verification</strong>
+            <strong style="font-size:14px;color:var(--navy-900);display:block;margin-bottom:8px;">7-Vertical QPS Product &amp; Gating Verification</strong>
             <ul class="kv-list">${prodList}</ul>
           </div>
         </div>
@@ -10323,7 +11197,7 @@
     function renderSimulations() {
       const order = [
         ["NU", "Nubank (LatAm)", "#0D2240"],
-        ["KASPI", "Kaspi.kz (KZ+TR)", "#D4A853"],
+        ["KASPI", "Kaspi.kz (KZ+TR)", "#C28E2B"],
         ["REVOLUT", "Revolut (Euro+UK)", "#165B73"],
         ["SE_MONEE", "Sea Monee (ASEAN-6)", "#157347"],
         ["SOFI", "SoFi (US)", "#5B4B8A"],
@@ -10343,7 +11217,7 @@
         }
         return `
           <tr>
-            <td><span style="display:inline-block;width:10px;height:10px;background:${col};margin-right:8px;"></span><strong>${label}</strong></td>
+            <td><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:${col};margin-right:8px;"></span><strong>${label}</strong></td>
             <td>$${sc.balance_2025_usd_b.toFixed(1)}B</td>
             <td>${sc.share_2025_pct.toFixed(3)}%</td>
             <td>${sc.share_2026_pct.toFixed(3)}%</td>
@@ -10356,10 +11230,9 @@
         `;
       }).join("");
 
-      // SVG indexed share trajectory (cumulative bps change vs 2025 so all 6 regions compare cleanly on one scale)
       const svg = document.getElementById("sim-svg");
-      const padL = 74, padR = 175, padT = 28, padB = 42;
-      const W = 1040, H = 370;
+      const padL = 72, padR = 178, padT = 24, padB = 38;
+      const W = 1020, H = 350;
       const plotW = W - padL - padR, plotH = H - padT - padB;
 
       let minBps = -20, maxBps = 60;
@@ -10392,16 +11265,15 @@
       }
       for (let i = 0; i <= 6; i++) {
         const x = xOf(i);
-        out += `<text x="${x}" y="${H - 14}" text-anchor="middle" font-size="12.5" font-weight="600" fill="#102033">${2025 + i}</text>`;
+        out += `<text x="${x}" y="${H - 12}" text-anchor="middle" font-size="12.5" font-weight="600" fill="#102033">${2025 + i}</text>`;
       }
 
-      // Prevent right-edge label collisions
       const endLabels = [];
       series.forEach(s => {
         const d = s.pts.map((p, i) => `${i === 0 ? 'M' : 'L'}${xOf(i).toFixed(1)},${yOf(p.bps).toFixed(1)}`).join(" ");
-        out += `<path d="${d}" fill="none" stroke="${s.col}" stroke-width="2.8"/>`;
+        out += `<path d="${d}" fill="none" stroke="${s.col}" stroke-width="2.6"/>`;
         s.pts.forEach((p, i) => {
-          out += `<circle cx="${xOf(i).toFixed(1)}" cy="${yOf(p.bps).toFixed(1)}" r="3.5" fill="${s.col}"/>`;
+          out += `<circle cx="${xOf(i).toFixed(1)}" cy="${yOf(p.bps).toFixed(1)}" r="3.4" fill="${s.col}"/>`;
         });
         const last = s.pts[s.pts.length - 1];
         endLabels.push({ y: yOf(last.bps), text: `${s.label.split(' ')[0]} (${last.bps >= 0 ? '+' : ''}${last.bps.toFixed(0)} bps)`, col: s.col });
@@ -10419,7 +11291,6 @@
       svg.innerHTML = out;
     }
 
-    // Wire events
     ["sl-w1", "sl-w2", "sl-w3", "sl-w4"].forEach((id, idx) => {
       document.getElementById(id).addEventListener("input", e => {
         weights[idx] = Number(e.target.value);

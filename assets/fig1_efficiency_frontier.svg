@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 565" role="img" aria-label="Figure 1. Structural efficiency frontier across 20 statutory-audited institutions" style="width:100%;height:auto;display:block;font-family:Avenir, 'Avenir Next', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;background:#FFFFFF;">
+  <title>Figure 1. Structural efficiency frontier across 20 statutory-audited institutions</title>
+  <desc>Scatter plot of annual cost-to-serve per active user in USD versus statutory pre-tax operating margin percent across 20 core banking and fintech filers.</desc>
+  <defs>
+    <pattern id="diagHatch" width="7" height="7" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#EEF3F9"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#7E95B0" stroke-width="2.2"/>
+    </pattern>
+    <pattern id="goldHatch" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#FCF6E8"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#D4A853" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="979" height="564" fill="#FFFFFF" stroke="#DCE3EE" stroke-width="1"/>
+  <text x="36" y="33" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="700" fill="#0D2240">Figure 1. Branchless cost-to-serve vs. statutory pre-tax operating margin</text>
+  <text x="36" y="53" font-size="12.5" fill="#4A5B70">FY2025/2026 audited filings across 20 core institutions. Upper-left quadrant pairs low annual unit cost with high pre-tax profitability.</text>
+  <line x1="36" y1="66" x2="944" y2="66" stroke="#DCE3EE" stroke-width="1"/>
+  <g transform="translate(76, 88)" font-size="12" fill="#102033">
+    <polygon points="0,-6 6,0 0,6 -6,0" fill="#0D2240"/> <text x="11" y="4" font-weight="600">Regional Standout Winner</text>
+    <circle cx="205" cy="0" r="5" fill="#165B73"/> <text x="216" y="4">Eligible Challenger</text>
+    <rect x="360" y="-5" width="10" height="10" fill="#D4A853" stroke="#9A6E1C" stroke-width="1"/> <text x="376" y="4">Incumbent Control Benchmark</text>
+    <circle cx="595" cy="0" r="5" fill="#FFFFFF" stroke="#A62C2C" stroke-width="2"/> <text x="606" y="4" fill="#A62C2C">Disqualified (Rule D1 or D2)</text>
+  </g>
+  <rect x="76.0" y="108.0" width="397.0" height="142.5" fill="#F2F7FC"/>
+  <text x="86.0" y="126.0" font-size="11.5" font-weight="700" fill="#165B73">High-Margin Digital Compounding Zone (&lt;$175/yr, &gt;25% Margin)</text>
+  <rect x="76" y="326.3" width="862" height="166.7" fill="#FDF6F6"/>
+  <line x1="76.0" y1="108" x2="76.0" y2="493" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="76.0" y="513" text-anchor="middle" font-size="12" fill="#4A5B70">$0</text>
+  <line x1="189.4" y1="108" x2="189.4" y2="493" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="189.4" y="513" text-anchor="middle" font-size="12" fill="#4A5B70">$50</text>
+  <line x1="302.8" y1="108" x2="302.8" y2="493" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="302.8" y="513" text-anchor="middle" font-size="12" fill="#4A5B70">$100</text>
+  <line x1="416.3" y1="108" x2="416.3" y2="493" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="416.3" y="513" text-anchor="middle" font-size="12" fill="#4A5B70">$150</text>
+  <line x1="529.7" y1="108" x2="529.7" y2="493" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="529.7" y="513" text-anchor="middle" font-size="12" fill="#4A5B70">$200</text>
+  <line x1="643.1" y1="108" x2="643.1" y2="493" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="643.1" y="513" text-anchor="middle" font-size="12" fill="#4A5B70">$250</text>
+  <line x1="756.5" y1="108" x2="756.5" y2="493" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="756.5" y="513" text-anchor="middle" font-size="12" fill="#4A5B70">$300</text>
+  <line x1="869.9" y1="108" x2="869.9" y2="493" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="869.9" y="513" text-anchor="middle" font-size="12" fill="#4A5B70">$350</text>
+  <line x1="76" y1="447.5" x2="938" y2="447.5" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="66" y="451.5" text-anchor="end" font-size="12" fill="#4A5B70">-40%</text>
+  <line x1="76" y1="386.9" x2="938" y2="386.9" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="66" y="390.9" text-anchor="end" font-size="12" fill="#4A5B70">-20%</text>
+  <line x1="76" y1="326.3" x2="938" y2="326.3" stroke="#A62C2C" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <text x="66" y="330.3" text-anchor="end" font-size="12" fill="#4A5B70">0%</text>
+  <line x1="76" y1="265.6" x2="938" y2="265.6" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="66" y="269.6" text-anchor="end" font-size="12" fill="#4A5B70">+20%</text>
+  <line x1="76" y1="205.0" x2="938" y2="205.0" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="66" y="209.0" text-anchor="end" font-size="12" fill="#4A5B70">+40%</text>
+  <line x1="76" y1="144.4" x2="938" y2="144.4" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="66" y="148.4" text-anchor="end" font-size="12" fill="#4A5B70">+60%</text>
+  <text x="928" y="342.3" text-anchor="end" font-size="12" font-weight="600" fill="#A62C2C">Rule D1 Profitability Floor (0% Pre-Tax Margin)</text>
+  <text x="507.0" y="539" text-anchor="middle" font-size="12.5" font-weight="600" fill="#0D2240">Annual Cost-to-Serve per Active User (USD, Lower = Leaner Branchless Cost)</text>
+  <text transform="translate(22,300.5) rotate(-90)" text-anchor="middle" font-size="12.5" font-weight="600" fill="#0D2240">Statutory Pre-Tax Operating Margin (%)</text>
+  <line x1="131.6" y1="252.0" x2="115.6" y2="280.0" stroke="#8FA1B8" stroke-width="1"/>
+  <line x1="214.4" y1="205.0" x2="218.4" y2="178.0" stroke="#8FA1B8" stroke-width="1"/>
+  <line x1="157.2" y1="248.5" x2="171.2" y2="261.5" stroke="#8FA1B8" stroke-width="1"/>
+  <polygon points="440.8,176.9 448.3,184.4 440.8,191.9 433.3,184.4" fill="#0D2240"/>
+  <polygon points="579.8,269.4 587.3,276.9 579.8,284.4 572.3,276.9" fill="#0D2240"/>
+  <circle cx="325.5" cy="265.6" r="5.2" fill="#165B73"/>
+  <circle cx="528.1" cy="466.0" r="5.5" fill="#FFFFFF" stroke="#A62C2C" stroke-width="2.2"/>
+  <rect x="512.8" y="190.4" width="11" height="11" fill="#D4A853" stroke="#9A6E1C" stroke-width="1.2"/>
+  <rect x="864.4" y="195.9" width="11" height="11" fill="#D4A853" stroke="#9A6E1C" stroke-width="1.2"/>
+  <polygon points="97.8,202.1 105.3,209.6 97.8,217.1 90.3,209.6" fill="#0D2240"/>
+  <circle cx="131.6" cy="252.0" r="5.2" fill="#165B73"/>
+  <circle cx="144.1" cy="247.4" r="5.2" fill="#165B73"/>
+  <rect x="342.7" y="205.6" width="11" height="11" fill="#D4A853" stroke="#9A6E1C" stroke-width="1.2"/>
+  <polygon points="243.9,203.9 251.4,211.4 243.9,218.9 236.4,211.4" fill="#0D2240"/>
+  <circle cx="214.4" cy="205.0" r="5.5" fill="#FFFFFF" stroke="#A62C2C" stroke-width="2.2"/>
+  <circle cx="513.8" cy="295.3" r="5.2" fill="#165B73"/>
+  <circle cx="296.0" cy="246.2" r="5.5" fill="#FFFFFF" stroke="#A62C2C" stroke-width="2.2"/>
+  <rect x="705.7" y="175.6" width="11" height="11" fill="#D4A853" stroke="#9A6E1C" stroke-width="1.2"/>
+  <polygon points="130.9,151.0 138.4,158.5 130.9,166.0 123.4,158.5" fill="#0D2240"/>
+  <polygon points="157.2,241.0 164.7,248.5 157.2,256.0 149.7,248.5" fill="#0D2240"/>
+  <circle cx="162.2" cy="217.1" r="5.2" fill="#165B73"/>
+  <circle cx="132.9" cy="418.1" r="5.5" fill="#FFFFFF" stroke="#A62C2C" stroke-width="2.2"/>
+  <rect x="286.0" y="151.0" width="11" height="11" fill="#D4A853" stroke="#9A6E1C" stroke-width="1.2"/>
+  <text x="451.8" y="178.4" text-anchor="start" font-size="11.5" font-weight="700" fill="#0D2240" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">Robinhood ($161 / $88, 46.8%)</text>
+  <text x="589.8" y="272.9" text-anchor="start" font-size="11.5" font-weight="700" fill="#0D2240" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">SoFi ($222, 16.3%)</text>
+  <text x="335.5" y="271.6" text-anchor="start" font-size="11.5" font-weight="500" fill="#102033" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">Cash App ($110, 20.0%)</text>
+  <text x="538.1" y="462.0" text-anchor="start" font-size="11.5" font-weight="500" fill="#A62C2C" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">Chime [D1, D2] ($199, -46.1% GAAP)</text>
+  <text x="528.3" y="201.9" text-anchor="start" font-size="11.5" font-weight="500" fill="#4A5B70" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">Charles Schwab ($195, 43.0%)</text>
+  <text x="859.9" y="193.4" text-anchor="end" font-size="11.5" font-weight="500" fill="#4A5B70" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">JPMorgan ($350, 41.2%)</text>
+  <text x="106.8" y="201.6" text-anchor="start" font-size="11.5" font-weight="700" fill="#0D2240" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">Nubank ($9.6, 38.5%)</text>
+  <text x="117.6" y="284.0" text-anchor="start" font-size="11.5" font-weight="500" fill="#102033" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">Mercado Pago ($25, 24.5%)</text>
+  <text x="140.1" y="235.4" text-anchor="start" font-size="11.5" font-weight="500" fill="#102033" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">Inter ($30, 26.0%)</text>
+  <text x="358.2" y="216.1" text-anchor="start" font-size="11.5" font-weight="500" fill="#4A5B70" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">Itau ($120, 38.0%)</text>
+  <text x="253.9" y="205.4" text-anchor="start" font-size="11.5" font-weight="700" fill="#0D2240" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">Revolut ($74, 37.9%)</text>
+  <text x="220.4" y="182.0" text-anchor="start" font-size="11.5" font-weight="500" fill="#A62C2C" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">Trade Republic [D2] ($61, 40.0%)</text>
+  <text x="503.8" y="300.3" text-anchor="end" font-size="11.5" font-weight="500" fill="#102033" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">Monzo ($193, 10.2%)</text>
+  <text x="306.0" y="244.2" text-anchor="start" font-size="11.5" font-weight="500" fill="#A62C2C" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">Wise [D2] ($97, 26.4%)</text>
+  <text x="721.2" y="177.1" text-anchor="start" font-size="11.5" font-weight="500" fill="#4A5B70" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">HSBC ($280, 47.9%)</text>
+  <text x="124.9" y="147.5" text-anchor="start" font-size="11.5" font-weight="700" fill="#0D2240" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">Kaspi.kz ($24, 55.4%)</text>
+  <text x="173.2" y="265.5" text-anchor="start" font-size="11.5" font-weight="700" fill="#0D2240" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">Sea Monee ($36, 25.7%)</text>
+  <text x="171.2" y="225.1" text-anchor="start" font-size="11.5" font-weight="500" fill="#102033" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">KakaoBank ($38, 36.0%)</text>
+  <text x="142.9" y="423.1" text-anchor="start" font-size="11.5" font-weight="500" fill="#A62C2C" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">Grab Fin [D1] ($25, -30.3%)</text>
+  <text x="301.5" y="160.5" text-anchor="start" font-size="11.5" font-weight="500" fill="#4A5B70" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">DBS ($95, 56.0%)</text>
+  <text x="36" y="556" font-size="11.5" fill="#4A5B70">Source: Audited FY2025/2026 SEC Form 10-K/20-F and IFRS filings. Chime cost-to-serve shown ex-$1.07B IPO SBC; GAAP pre-tax margin includes IPO SBC.</text>
+</svg>

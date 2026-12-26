@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 575" role="img" aria-label="Figure 5. Conditional 2025 to 2031 market-share trajectories across six regional standouts" style="width:100%;height:auto;display:block;font-family:Avenir, 'Avenir Next', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;background:#FFFFFF;">
+  <title>Figure 5. Conditional 2025 to 2031 market-share trajectories across six regional standouts</title>
+  <desc>Six-panel small multiples chart showing Upside, Base, and Coupled Recession (-200 bps rate cut and -30% equity drawdown) trajectories from 2025 to 2031.</desc>
+  <defs>
+    <pattern id="diagHatch" width="7" height="7" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#EEF3F9"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#7E95B0" stroke-width="2.2"/>
+    </pattern>
+    <pattern id="goldHatch" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#FCF6E8"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#D4A853" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="979" height="574" fill="#FFFFFF" stroke="#DCE3EE" stroke-width="1"/>
+  <text x="36" y="33" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="700" fill="#0D2240">Figure 5. Conditional 2025 to 2031 market-share paths: base compounding vs. coupled recession</text>
+  <text x="36" y="53" font-size="12.5" fill="#4A5B70">Small multiples preserve each region&#x27;s native share scale. Only Revolut (+11.3 bps) and SoFi (+4.7 bps) expand share during a coupled rate and equity shock.</text>
+  <line x1="36" y1="66" x2="944" y2="66" stroke="#DCE3EE" stroke-width="1"/>
+  <g transform="translate(36, 90)" font-size="12">
+    <line x1="0" y1="-4" x2="22" y2="-4" stroke="#165B73" stroke-width="2" stroke-dasharray="4,3"/> <text x="28" y="0" fill="#102033">Upside Acceleration</text>
+    <line x1="175" y1="-4" x2="197" y2="-4" stroke="#0D2240" stroke-width="2.8"/> <text x="203" y="0" font-weight="700" fill="#0D2240">Base Compounding</text>
+    <line x1="355" y1="-4" x2="377" y2="-4" stroke="#A62C2C" stroke-width="2.4"/> <text x="383" y="0" font-weight="600" fill="#A62C2C">Coupled Recession (-200 bps Rate Cut + -30% Equity MTM)</text>
+  </g>
+  <rect x="36" y="110" width="290" height="205" fill="#FAFBFD" stroke="#DCE3EE" stroke-width="1"/>
+  <text x="48" y="129" font-size="12.5" font-weight="700" fill="#0D2240">Nubank (LatAm Core Deposits)</text>
+  <text x="48" y="146" font-size="11.5" fill="#157347" font-weight="600">Base: +375.0 bps</text>
+  <text x="172" y="146" font-size="11.5" fill="#A62C2C" font-weight="600">Stress 26-31: -63.6 bps</text>
+  <line x1="80" y1="289.0" x2="310" y2="289.0" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="74" y="293.0" text-anchor="end" font-size="11" fill="#4A5B70">0%</text>
+  <line x1="80" y1="226.5" x2="310" y2="226.5" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="74" y="230.5" text-anchor="end" font-size="11" fill="#4A5B70">8%</text>
+  <line x1="80" y1="164.0" x2="310" y2="164.0" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="74" y="168.0" text-anchor="end" font-size="11" fill="#4A5B70">16%</text>
+  <text x="80.0" y="305" text-anchor="middle" font-size="11" fill="#4A5B70">2025</text>
+  <text x="195.0" y="305" text-anchor="middle" font-size="11" fill="#4A5B70">2028</text>
+  <text x="310.0" y="305" text-anchor="middle" font-size="11" fill="#4A5B70">2031</text>
+  <polygon points="80.0,260.5 118.3,252.6 156.7,242.9 195.0,231.3 233.3,217.5 271.7,201.3 310.0,182.6 310.0,265.3 271.7,263.6 233.3,262.2 195.0,261.2 156.7,260.6 118.3,260.3 80.0,260.5" fill="#DCE7F5" opacity="0.55"/>
+  <path d="M80.0,260.5 L118.3,252.6 L156.7,242.9 L195.0,231.3 L233.3,217.5 L271.7,201.3 L310.0,182.6" fill="none" stroke="#165B73" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <path d="M80.0,260.5 L118.3,260.3 L156.7,260.6 L195.0,261.2 L233.3,262.2 L271.7,263.6 L310.0,265.3" fill="none" stroke="#A62C2C" stroke-width="2.2"/>
+  <path d="M80.0,260.5 L118.3,255.4 L156.7,249.8 L195.0,243.9 L233.3,237.9 L271.7,231.9 L310.0,226.1" fill="none" stroke="#0D2240" stroke-width="2.6"/>
+  <circle cx="310.0" cy="226.1" r="3.5" fill="#0D2240"/>
+  <circle cx="310.0" cy="265.3" r="3.2" fill="#A62C2C"/>
+  <rect x="345" y="110" width="290" height="205" fill="#FAFBFD" stroke="#DCE3EE" stroke-width="1"/>
+  <text x="357" y="129" font-size="12.5" font-weight="700" fill="#0D2240">Kaspi.kz (KZ + Turkiye Deposits)</text>
+  <text x="357" y="146" font-size="11.5" fill="#157347" font-weight="600">Base: +277.5 bps</text>
+  <text x="481" y="146" font-size="11.5" fill="#A62C2C" font-weight="600">Stress 26-31: -82.2 bps</text>
+  <line x1="389" y1="289.0" x2="619" y2="289.0" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="383" y="293.0" text-anchor="end" font-size="11" fill="#4A5B70">0%</text>
+  <line x1="389" y1="226.5" x2="619" y2="226.5" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="383" y="230.5" text-anchor="end" font-size="11" fill="#4A5B70">6%</text>
+  <line x1="389" y1="164.0" x2="619" y2="164.0" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="383" y="168.0" text-anchor="end" font-size="11" fill="#4A5B70">13%</text>
+  <text x="389.0" y="305" text-anchor="middle" font-size="11" fill="#4A5B70">2025</text>
+  <text x="504.0" y="305" text-anchor="middle" font-size="11" fill="#4A5B70">2028</text>
+  <text x="619.0" y="305" text-anchor="middle" font-size="11" fill="#4A5B70">2031</text>
+  <polygon points="389.0,251.7 427.3,243.4 465.7,233.7 504.0,222.6 542.3,209.9 580.7,195.7 619.0,179.8 619.0,259.8 580.7,257.6 542.3,255.6 504.0,253.9 465.7,252.7 427.3,251.9 389.0,251.7" fill="#DCE7F5" opacity="0.55"/>
+  <path d="M389.0,251.7 L427.3,243.4 L465.7,233.7 L504.0,222.6 L542.3,209.9 L580.7,195.7 L619.0,179.8" fill="none" stroke="#165B73" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <path d="M389.0,251.7 L427.3,251.9 L465.7,252.7 L504.0,253.9 L542.3,255.6 L580.7,257.6 L619.0,259.8" fill="none" stroke="#A62C2C" stroke-width="2.2"/>
+  <path d="M389.0,251.7 L427.3,246.2 L465.7,240.6 L504.0,235.0 L542.3,229.5 L580.7,224.3 L619.0,219.6" fill="none" stroke="#0D2240" stroke-width="2.6"/>
+  <circle cx="619.0" cy="219.6" r="3.5" fill="#0D2240"/>
+  <circle cx="619.0" cy="259.8" r="3.2" fill="#A62C2C"/>
+  <rect x="654" y="110" width="290" height="205" fill="#FAFBFD" stroke="#DCE3EE" stroke-width="1"/>
+  <text x="666" y="129" font-size="12.5" font-weight="700" fill="#0D2240">Revolut (Euro + UK Core Deposits)</text>
+  <text x="666" y="146" font-size="11.5" fill="#157347" font-weight="600">Base: +83.3 bps</text>
+  <text x="790" y="146" font-size="11.5" fill="#157347" font-weight="600">Stress 26-31: +11.3 bps</text>
+  <line x1="698" y1="289.0" x2="928" y2="289.0" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="692" y="293.0" text-anchor="end" font-size="11" fill="#4A5B70">0.0%</text>
+  <line x1="698" y1="226.5" x2="928" y2="226.5" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="692" y="230.5" text-anchor="end" font-size="11" fill="#4A5B70">1.4%</text>
+  <line x1="698" y1="164.0" x2="928" y2="164.0" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="692" y="168.0" text-anchor="end" font-size="11" fill="#4A5B70">2.9%</text>
+  <text x="698.0" y="305" text-anchor="middle" font-size="11" fill="#4A5B70">2025</text>
+  <text x="813.0" y="305" text-anchor="middle" font-size="11" fill="#4A5B70">2028</text>
+  <text x="928.0" y="305" text-anchor="middle" font-size="11" fill="#4A5B70">2031</text>
+  <polygon points="698.0,273.3 736.3,266.4 774.7,256.9 813.0,244.3 851.3,227.7 889.7,206.3 928.0,179.3 928.0,266.6 889.7,266.7 851.3,267.3 813.0,268.4 774.7,269.8 736.3,271.5 698.0,273.3" fill="#DCE7F5" opacity="0.55"/>
+  <path d="M698.0,273.3 L736.3,266.4 L774.7,256.9 L813.0,244.3 L851.3,227.7 L889.7,206.3 L928.0,179.3" fill="none" stroke="#165B73" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <path d="M698.0,273.3 L736.3,271.5 L774.7,269.8 L813.0,268.4 L851.3,267.3 L889.7,266.7 L928.0,266.6" fill="none" stroke="#A62C2C" stroke-width="2.2"/>
+  <path d="M698.0,273.3 L736.3,268.5 L774.7,262.8 L813.0,256.3 L851.3,248.9 L889.7,240.9 L928.0,232.5" fill="none" stroke="#0D2240" stroke-width="2.6"/>
+  <circle cx="928.0" cy="232.5" r="3.5" fill="#0D2240"/>
+  <circle cx="928.0" cy="266.6" r="3.2" fill="#A62C2C"/>
+  <rect x="36" y="339" width="290" height="205" fill="#FAFBFD" stroke="#DCE3EE" stroke-width="1"/>
+  <text x="48" y="358" font-size="12.5" font-weight="700" fill="#0D2240">Sea Monee (ASEAN-6 Core Deposits)</text>
+  <text x="48" y="375" font-size="11.5" fill="#157347" font-weight="600">Base: +43.7 bps</text>
+  <text x="172" y="375" font-size="11.5" fill="#A62C2C" font-weight="600">Stress 26-31: -0.6 bps</text>
+  <line x1="80" y1="518.0" x2="310" y2="518.0" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="74" y="522.0" text-anchor="end" font-size="11" fill="#4A5B70">0.0%</text>
+  <line x1="80" y1="455.5" x2="310" y2="455.5" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="74" y="459.5" text-anchor="end" font-size="11" fill="#4A5B70">0.7%</text>
+  <line x1="80" y1="393.0" x2="310" y2="393.0" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="74" y="397.0" text-anchor="end" font-size="11" fill="#4A5B70">1.5%</text>
+  <text x="80.0" y="534" text-anchor="middle" font-size="11" fill="#4A5B70">2025</text>
+  <text x="195.0" y="534" text-anchor="middle" font-size="11" fill="#4A5B70">2028</text>
+  <text x="310.0" y="534" text-anchor="middle" font-size="11" fill="#4A5B70">2031</text>
+  <polygon points="80.0,503.7 118.3,497.1 156.7,487.8 195.0,475.2 233.3,458.4 271.7,436.5 310.0,408.6 310.0,503.1 271.7,502.2 233.3,501.6 195.0,501.5 156.7,501.9 118.3,502.6 80.0,503.7" fill="#DCE7F5" opacity="0.55"/>
+  <path d="M80.0,503.7 L118.3,497.1 L156.7,487.8 L195.0,475.2 L233.3,458.4 L271.7,436.5 L310.0,408.6" fill="none" stroke="#165B73" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <path d="M80.0,503.7 L118.3,502.6 L156.7,501.9 L195.0,501.5 L233.3,501.6 L271.7,502.2 L310.0,503.1" fill="none" stroke="#A62C2C" stroke-width="2.2"/>
+  <path d="M80.0,503.7 L118.3,499.0 L156.7,493.3 L195.0,486.5 L233.3,478.8 L271.7,470.6 L310.0,462.1" fill="none" stroke="#0D2240" stroke-width="2.6"/>
+  <circle cx="310.0" cy="462.1" r="3.5" fill="#0D2240"/>
+  <circle cx="310.0" cy="503.1" r="3.2" fill="#A62C2C"/>
+  <rect x="345" y="339" width="290" height="205" fill="#FAFBFD" stroke="#DCE3EE" stroke-width="1"/>
+  <text x="357" y="358" font-size="12.5" font-weight="700" fill="#0D2240">SoFi (US Fed Z.1 Core Deposits)</text>
+  <text x="357" y="375" font-size="11.5" fill="#157347" font-weight="600">Base: +39.7 bps</text>
+  <text x="481" y="375" font-size="11.5" fill="#157347" font-weight="600">Stress 26-31: +4.7 bps</text>
+  <line x1="389" y1="518.0" x2="619" y2="518.0" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="383" y="522.0" text-anchor="end" font-size="11" fill="#4A5B70">0.0%</text>
+  <line x1="389" y1="455.5" x2="619" y2="455.5" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="383" y="459.5" text-anchor="end" font-size="11" fill="#4A5B70">0.7%</text>
+  <line x1="389" y1="393.0" x2="619" y2="393.0" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="383" y="397.0" text-anchor="end" font-size="11" fill="#4A5B70">1.4%</text>
+  <text x="389.0" y="534" text-anchor="middle" font-size="11" fill="#4A5B70">2025</text>
+  <text x="504.0" y="534" text-anchor="middle" font-size="11" fill="#4A5B70">2028</text>
+  <text x="619.0" y="534" text-anchor="middle" font-size="11" fill="#4A5B70">2031</text>
+  <polygon points="389.0,501.5 427.3,494.3 465.7,484.5 504.0,471.5 542.3,454.9 580.7,434.0 619.0,408.6 619.0,495.2 580.7,494.9 542.3,495.2 504.0,496.1 465.7,497.6 427.3,499.5 389.0,501.5" fill="#DCE7F5" opacity="0.55"/>
+  <path d="M389.0,501.5 L427.3,494.3 L465.7,484.5 L504.0,471.5 L542.3,454.9 L580.7,434.0 L619.0,408.6" fill="none" stroke="#165B73" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <path d="M389.0,501.5 L427.3,499.5 L465.7,497.6 L504.0,496.1 L542.3,495.2 L580.7,494.9 L619.0,495.2" fill="none" stroke="#A62C2C" stroke-width="2.2"/>
+  <path d="M389.0,501.5 L427.3,496.4 L465.7,490.4 L504.0,483.6 L542.3,476.1 L580.7,468.4 L619.0,460.7" fill="none" stroke="#0D2240" stroke-width="2.6"/>
+  <circle cx="619.0" cy="460.7" r="3.5" fill="#0D2240"/>
+  <circle cx="619.0" cy="495.2" r="3.2" fill="#A62C2C"/>
+  <rect x="654" y="339" width="290" height="205" fill="#FAFBFD" stroke="#DCE3EE" stroke-width="1"/>
+  <text x="666" y="358" font-size="12.5" font-weight="700" fill="#0D2240">Robinhood (US $74.5T Liquid Wealth)</text>
+  <text x="666" y="375" font-size="11.5" fill="#157347" font-weight="600">Base: +40.1 bps</text>
+  <text x="790" y="375" font-size="11.5" fill="#A62C2C" font-weight="600">Stress 25-31: -10.6 bps</text>
+  <line x1="698" y1="518.0" x2="928" y2="518.0" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="692" y="522.0" text-anchor="end" font-size="11" fill="#4A5B70">0.0%</text>
+  <line x1="698" y1="455.5" x2="928" y2="455.5" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="692" y="459.5" text-anchor="end" font-size="11" fill="#4A5B70">0.9%</text>
+  <line x1="698" y1="393.0" x2="928" y2="393.0" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="692" y="397.0" text-anchor="end" font-size="11" fill="#4A5B70">1.8%</text>
+  <text x="698.0" y="534" text-anchor="middle" font-size="11" fill="#4A5B70">2025</text>
+  <text x="813.0" y="534" text-anchor="middle" font-size="11" fill="#4A5B70">2028</text>
+  <text x="928.0" y="534" text-anchor="middle" font-size="11" fill="#4A5B70">2031</text>
+  <polygon points="698.0,488.0 736.3,480.1 774.7,470.4 813.0,458.7 851.3,444.7 889.7,428.0 928.0,408.3 928.0,495.4 889.7,494.9 851.3,494.7 813.0,494.7 774.7,494.9 736.3,495.4 698.0,488.0" fill="#DCE7F5" opacity="0.55"/>
+  <path d="M698.0,488.0 L736.3,480.1 L774.7,470.4 L813.0,458.7 L851.3,444.7 L889.7,428.0 L928.0,408.3" fill="none" stroke="#165B73" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <path d="M698.0,488.0 L736.3,495.4 L774.7,494.9 L813.0,494.7 L851.3,494.7 L889.7,494.9 L928.0,495.4" fill="none" stroke="#A62C2C" stroke-width="2.2"/>
+  <path d="M698.0,488.0 L736.3,483.3 L774.7,478.1 L813.0,472.7 L851.3,467.1 L889.7,461.3 L928.0,455.4" fill="none" stroke="#0D2240" stroke-width="2.6"/>
+  <circle cx="928.0" cy="455.4" r="3.5" fill="#0D2240"/>
+  <circle cx="928.0" cy="495.4" r="3.2" fill="#A62C2C"/>
+  <text x="36" y="565" font-size="11.5" fill="#4A5B70">Conditional trajectories model saturation decay, attrition, and incumbent response. Robinhood plotted on Track B to capture Year-1 -26.9% equity MTM shock.</text>
+</svg>

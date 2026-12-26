@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 465" role="img" aria-label="Figure 4. Dual-Track balance-sheet composition: core insured retail deposits versus market-exposed custody" style="width:100%;height:auto;display:block;font-family:Avenir, 'Avenir Next', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;background:#FFFFFF;">
+  <title>Figure 4. Dual-Track balance-sheet composition: core insured retail deposits versus market-exposed custody</title>
+  <desc>Stacked horizontal bar chart comparing Track A core insured deposits against non-deposit brokerage equities, crypto, and money market funds across 6 regional standouts.</desc>
+  <defs>
+    <pattern id="diagHatch" width="7" height="7" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#EEF3F9"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#7E95B0" stroke-width="2.2"/>
+    </pattern>
+    <pattern id="goldHatch" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#FCF6E8"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#D4A853" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="979" height="464" fill="#FFFFFF" stroke="#DCE3EE" stroke-width="1"/>
+  <text x="36" y="33" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="700" fill="#0D2240">Figure 4. Core insured deposits (Track A) vs. market-exposed custody (Track B)</text>
+  <text x="36" y="53" font-size="12.5" fill="#4A5B70">89.8% of Robinhood&#x27;s $322.1B platform assets sit in volatile equities/crypto/RIA; on pure retail deposits ($32.8B), SoFi ($37.5B) and Nubank ($41.9B) are larger.</text>
+  <line x1="36" y1="66" x2="944" y2="66" stroke="#DCE3EE" stroke-width="1"/>
+  <g transform="translate(36, 92)" font-size="12">
+    <rect x="0" y="-9" width="14" height="12" fill="#0D2240"/> <text x="20" y="1" font-weight="600" fill="#102033">Track A: Core Insured / Cash Sweep Retail Deposits</text>
+    <rect x="360" y="-9" width="14" height="12" fill="url(#diagHatch)" stroke="#7E95B0" stroke-width="1"/> <text x="380" y="1" font-weight="600" fill="#4A5B70">Non-Deposit Equities, Options, Crypto, MMF &amp; RIA Custody (Track B Increment)</text>
+  </g>
+  <text x="168" y="144" text-anchor="end" font-size="12.5" font-weight="700" fill="#0D2240">Robinhood (US)</text>
+  <rect x="180" y="126" width="370.0" height="28" fill="#F7F9FC"/>
+  <rect x="180" y="126" width="36.2" height="28" fill="#0D2240"/>
+  <rect x="216.2" y="126" width="319.5" height="28" fill="url(#diagHatch)" stroke="#7E95B0" stroke-width="1"/>
+  <text x="545.8" y="144" font-size="12" font-weight="600" fill="#102033" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">$32.8B Cash Sweep (10.2%) + $289.3B Market/RIA = $322.1B</text>
+  <text x="168" y="196" text-anchor="end" font-size="12.5" font-weight="700" fill="#0D2240">Revolut (Europe)</text>
+  <rect x="180" y="178" width="370.0" height="28" fill="#F7F9FC"/>
+  <rect x="180" y="178" width="53.6" height="28" fill="#0D2240"/>
+  <rect x="233.6" y="178" width="21.0" height="28" fill="url(#diagHatch)" stroke="#7E95B0" stroke-width="1"/>
+  <text x="264.6" y="196" font-size="12" font-weight="600" fill="#102033" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">GBP 36.1B ($48.55B) Deposits (71.9%) + $18.97B MMF/Partner = $67.52B</text>
+  <text x="168" y="248" text-anchor="end" font-size="12.5" font-weight="700" fill="#0D2240">Nubank (LatAm)</text>
+  <rect x="180" y="230" width="370.0" height="28" fill="#F7F9FC"/>
+  <rect x="180" y="230" width="46.3" height="28" fill="#0D2240"/>
+  <text x="236.3" y="248" font-size="12" font-weight="600" fill="#102033" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">$41.9B Audited Core Retail Deposits (Ex-$32.7B Loan Book)</text>
+  <text x="168" y="300" text-anchor="end" font-size="12.5" font-weight="700" fill="#0D2240">SoFi Bank (US)</text>
+  <rect x="180" y="282" width="370.0" height="28" fill="#F7F9FC"/>
+  <rect x="180" y="282" width="41.4" height="28" fill="#0D2240"/>
+  <text x="231.4" y="300" font-size="12" font-weight="600" fill="#102033" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">$37.51B Direct FDIC Deposits (Exceeds Robinhood Sweep by +$4.71B)</text>
+  <text x="168" y="352" text-anchor="end" font-size="12.5" font-weight="700" fill="#0D2240">Kaspi.kz (Pan-Asia)</text>
+  <rect x="180" y="334" width="370.0" height="28" fill="#F7F9FC"/>
+  <rect x="180" y="334" width="14.6" height="28" fill="#0D2240"/>
+  <text x="204.6" y="352" font-size="12" font-weight="600" fill="#102033" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">$13.2B Audited Kaspi Bank JSC Retail Customer Deposits</text>
+  <text x="168" y="404" text-anchor="end" font-size="12.5" font-weight="700" fill="#0D2240">Sea Monee (ASEAN-6)</text>
+  <rect x="180" y="386" width="370.0" height="28" fill="#F7F9FC"/>
+  <rect x="180" y="386" width="4.2" height="28" fill="#0D2240"/>
+  <text x="194.2" y="404" font-size="12" font-weight="600" fill="#102033" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">$3.80B Form 20-F &#x27;Deposits payable&#x27; (Separated From $8.0B Loans)</text>
+  <text x="36" y="453" font-size="11.5" fill="#4A5B70">Accounting Rule B1: Customer loan receivables are assets funded by deposits and are never added to Track A or Track B balances.</text>
+</svg>

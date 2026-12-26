@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 515" role="img" aria-label="Figure 3. Inside the US split crown: seven-vertical gating profile and five-regime sensitivity crossover" style="width:100%;height:auto;display:block;font-family:Avenir, 'Avenir Next', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;background:#FFFFFF;">
+  <title>Figure 3. Inside the US split crown: seven-vertical gating profile and five-regime sensitivity crossover</title>
+  <desc>Two-panel figure comparing SoFi, Robinhood, and Charles Schwab across 7 product verticals (showing Robinhood Gold gating haircuts) and across 5 weighting regimes.</desc>
+  <defs>
+    <pattern id="diagHatch" width="7" height="7" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#EEF3F9"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#7E95B0" stroke-width="2.2"/>
+    </pattern>
+    <pattern id="goldHatch" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#FCF6E8"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#D4A853" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="979" height="514" fill="#FFFFFF" stroke="#DCE3EE" stroke-width="1"/>
+  <text x="36" y="33" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="700" fill="#0D2240">Figure 3. Inside the US split: product paywall haircuts (left) and regime crossover (right)</text>
+  <text x="36" y="53" font-size="12.5" fill="#4A5B70">SoFi leads 4 of 5 MAU regimes via its OCC charter; Robinhood surges to #1 on unit economics (70.92) and 10-K Funded count (69.45).</text>
+  <line x1="36" y1="66" x2="944" y2="66" stroke="#DCE3EE" stroke-width="1"/>
+  <text x="36" y="96" font-size="13.5" font-weight="700" fill="#0D2240">A. Seven-vertical QPS product score (0 to 10, net of gating)</text>
+  <g transform="translate(36, 114)" font-size="12">
+    <rect x="0" y="-9" width="11" height="11" fill="#0D2240"/> <text x="15" y="1" fill="#102033" font-weight="600">SoFi</text>
+    <rect x="65" y="-9" width="11" height="11" fill="#165B73"/> <text x="80" y="1" fill="#102033" font-weight="600">Robinhood (Net)</text>
+    <rect x="200" y="-9" width="14" height="11" fill="url(#goldHatch)" stroke="#A62C2C" stroke-width="1"/> <text x="219" y="1" fill="#A62C2C">$50/yr Gold Haircut</text>
+    <circle cx="364" cy="-3.5" r="4.5" fill="#D4A853" stroke="#9A6E1C" stroke-width="1"/> <text x="373" y="1" fill="#4A5B70">Schwab</text>
+  </g>
+  <text x="176" y="159" text-anchor="end" font-size="12" font-weight="600" fill="#102033">Checking &amp; Yield (20%)</text>
+  <rect x="186" y="140" width="256" height="32" fill="#F7F9FC"/>
+  <rect x="186" y="144" width="230.4" height="10" fill="#0D2240"/>
+  <rect x="186" y="157" width="199.7" height="10" fill="#165B73"/>
+  <rect x="385.7" y="157" width="25.6" height="10" fill="url(#goldHatch)" stroke="#A62C2C" stroke-width="0.9"/>
+  <circle cx="401.0" cy="155.5" r="4.5" fill="#D4A853" stroke="#9A6E1C" stroke-width="1.2"/>
+  <text x="450" y="153" font-size="11.5" fill="#0D2240" font-weight="600">9.0</text>
+  <text x="450" y="167" font-size="11.5" fill="#165B73" font-weight="600">7.8</text>
+  <text x="176" y="206" text-anchor="end" font-size="12" font-weight="600" fill="#102033">Card &amp; Cashback (15%)</text>
+  <rect x="186" y="187" width="256" height="32" fill="#F7F9FC"/>
+  <rect x="186" y="191" width="194.6" height="10" fill="#0D2240"/>
+  <rect x="186" y="204" width="217.6" height="10" fill="#165B73"/>
+  <rect x="403.6" y="204" width="33.3" height="10" fill="url(#goldHatch)" stroke="#A62C2C" stroke-width="0.9"/>
+  <circle cx="375.4" cy="202.5" r="4.5" fill="#D4A853" stroke="#9A6E1C" stroke-width="1.2"/>
+  <text x="450" y="200" font-size="11.5" fill="#0D2240" font-weight="600">7.6</text>
+  <text x="450" y="214" font-size="11.5" fill="#165B73" font-weight="600">8.5</text>
+  <text x="176" y="253" text-anchor="end" font-size="12" font-weight="600" fill="#102033">Wealth &amp; IRA (15%)</text>
+  <rect x="186" y="234" width="256" height="32" fill="#F7F9FC"/>
+  <rect x="186" y="238" width="189.4" height="10" fill="#0D2240"/>
+  <rect x="186" y="251" width="240.6" height="10" fill="#165B73"/>
+  <rect x="426.6" y="251" width="10.2" height="10" fill="url(#goldHatch)" stroke="#A62C2C" stroke-width="0.9"/>
+  <circle cx="436.9" cy="249.5" r="4.5" fill="#D4A853" stroke="#9A6E1C" stroke-width="1.2"/>
+  <text x="450" y="247" font-size="11.5" fill="#0D2240" font-weight="600">7.4</text>
+  <text x="450" y="261" font-size="11.5" fill="#165B73" font-weight="600">9.4</text>
+  <text x="176" y="300" text-anchor="end" font-size="12" font-weight="600" fill="#102033">Everyday Credit (15%)</text>
+  <rect x="186" y="281" width="256" height="32" fill="#F7F9FC"/>
+  <rect x="186" y="285" width="230.4" height="10" fill="#0D2240"/>
+  <rect x="186" y="298" width="153.6" height="10" fill="#165B73"/>
+  <circle cx="352.4" cy="296.5" r="4.5" fill="#D4A853" stroke="#9A6E1C" stroke-width="1.2"/>
+  <text x="450" y="294" font-size="11.5" fill="#0D2240" font-weight="600">9.0</text>
+  <text x="450" y="308" font-size="11.5" fill="#165B73" font-weight="600">6.0</text>
+  <text x="176" y="347" text-anchor="end" font-size="12" font-weight="600" fill="#102033">Brokerage Margin (5%)</text>
+  <rect x="186" y="328" width="256" height="32" fill="#F7F9FC"/>
+  <rect x="186" y="332" width="166.4" height="10" fill="#0D2240"/>
+  <rect x="186" y="345" width="245.8" height="10" fill="#165B73"/>
+  <circle cx="380.6" cy="343.5" r="4.5" fill="#D4A853" stroke="#9A6E1C" stroke-width="1.2"/>
+  <text x="450" y="341" font-size="11.5" fill="#0D2240" font-weight="600">6.5</text>
+  <text x="450" y="355" font-size="11.5" fill="#165B73" font-weight="600">9.6</text>
+  <text x="176" y="394" text-anchor="end" font-size="12" font-weight="600" fill="#102033">FX &amp; Transfers (15%)</text>
+  <rect x="186" y="375" width="256" height="32" fill="#F7F9FC"/>
+  <rect x="186" y="379" width="153.6" height="10" fill="#0D2240"/>
+  <rect x="186" y="392" width="166.4" height="10" fill="#165B73"/>
+  <circle cx="411.3" cy="390.5" r="4.5" fill="#D4A853" stroke="#9A6E1C" stroke-width="1.2"/>
+  <text x="450" y="388" font-size="11.5" fill="#0D2240" font-weight="600">6.0</text>
+  <text x="450" y="402" font-size="11.5" fill="#165B73" font-weight="600">6.5</text>
+  <text x="176" y="441" text-anchor="end" font-size="12" font-weight="600" fill="#102033">Mortgages (15%)</text>
+  <rect x="186" y="422" width="256" height="32" fill="#F7F9FC"/>
+  <rect x="186" y="426" width="217.6" height="10" fill="#0D2240"/>
+  <rect x="186" y="439" width="140.8" height="10" fill="#165B73"/>
+  <rect x="326.8" y="439" width="7.7" height="10" fill="url(#goldHatch)" stroke="#A62C2C" stroke-width="0.9"/>
+  <circle cx="395.9" cy="437.5" r="4.5" fill="#D4A853" stroke="#9A6E1C" stroke-width="1.2"/>
+  <text x="450" y="435" font-size="11.5" fill="#0D2240" font-weight="600">8.5</text>
+  <text x="450" y="449" font-size="11.5" fill="#165B73" font-weight="600">5.5</text>
+  <line x1="490" y1="84" x2="490" y2="474" stroke="#DCE3EE" stroke-width="1"/>
+  <text x="512" y="96" font-size="13.5" font-weight="700" fill="#0D2240">B. Composite score crossover across weighting regimes</text>
+  <text x="512" y="114" font-size="12" fill="#4A5B70">Robinhood overtakes SoFi under Unit-Econ Heavy (40% P3) and 10-K Funded basis.</text>
+  <line x1="530" y1="428.0" x2="942" y2="428.0" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="526" y="432.0" text-anchor="end" font-size="11.5" fill="#4A5B70">60</text>
+  <line x1="530" y1="348.6" x2="942" y2="348.6" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="526" y="352.6" text-anchor="end" font-size="11.5" fill="#4A5B70">65</text>
+  <line x1="530" y1="269.1" x2="942" y2="269.1" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="526" y="273.1" text-anchor="end" font-size="11.5" fill="#4A5B70">70</text>
+  <line x1="530" y1="189.7" x2="942" y2="189.7" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="526" y="193.7" text-anchor="end" font-size="11.5" fill="#4A5B70">75</text>
+  <line x1="546.0" y1="142" x2="546.0" y2="428" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="546.0" y="446" text-anchor="middle" font-size="11.5" font-weight="600" fill="#102033">Charter</text>
+  <text x="546.0" y="461" text-anchor="middle" font-size="11.5" fill="#4A5B70">40%</text>
+  <line x1="617.5" y1="142" x2="617.5" y2="428" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="617.5" y="446" text-anchor="middle" font-size="11.5" font-weight="600" fill="#102033">Product</text>
+  <text x="617.5" y="461" text-anchor="middle" font-size="11.5" fill="#4A5B70">40%</text>
+  <line x1="689.0" y1="142" x2="689.0" y2="428" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="689.0" y="446" text-anchor="middle" font-size="11.5" font-weight="600" fill="#102033">Baseline</text>
+  <text x="689.0" y="461" text-anchor="middle" font-size="11.5" fill="#4A5B70">MAU</text>
+  <line x1="760.5" y1="142" x2="760.5" y2="428" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="760.5" y="446" text-anchor="middle" font-size="11.5" font-weight="600" fill="#102033">Adopt</text>
+  <text x="760.5" y="461" text-anchor="middle" font-size="11.5" fill="#4A5B70">40%</text>
+  <line x1="832.0" y1="142" x2="832.0" y2="428" stroke="#E5ECF4" stroke-width="1"/>
+  <text x="832.0" y="446" text-anchor="middle" font-size="11.5" font-weight="600" fill="#102033">Unit Econ</text>
+  <text x="832.0" y="461" text-anchor="middle" font-size="11.5" fill="#4A5B70">40%</text>
+  <path d="M546.0,175.5 L617.5,205.6 L689.0,266.1 L760.5,296.1 L832.0,266.3" fill="none" stroke="#9A6E1C" stroke-width="2.0" stroke-dasharray="4,3"/>
+  <circle cx="546.0" cy="175.5" r="4.5" fill="#9A6E1C"/>
+  <text x="546.0" y="165.5" text-anchor="middle" font-size="11.5" font-weight="700" fill="#9A6E1C" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">75.89</text>
+  <circle cx="617.5" cy="205.6" r="4.5" fill="#9A6E1C"/>
+  <text x="617.5" y="195.6" text-anchor="middle" font-size="11.5" font-weight="700" fill="#9A6E1C" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">74.00</text>
+  <circle cx="689.0" cy="266.1" r="4.5" fill="#9A6E1C"/>
+  <text x="689.0" y="256.1" text-anchor="middle" font-size="11.5" font-weight="700" fill="#9A6E1C" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">70.19</text>
+  <circle cx="760.5" cy="296.1" r="4.5" fill="#9A6E1C"/>
+  <text x="760.5" y="286.1" text-anchor="middle" font-size="11.5" font-weight="700" fill="#9A6E1C" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">68.30</text>
+  <circle cx="832.0" cy="266.3" r="4.5" fill="#9A6E1C"/>
+  <text x="806.0" y="281.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#9A6E1C" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">70.18</text>
+  <path d="M546.0,247.2 L617.5,265.3 L689.0,318.5 L760.5,321.1 L832.0,367.0" fill="none" stroke="#0D2240" stroke-width="2.8"/>
+  <circle cx="546.0" cy="247.2" r="4.5" fill="#0D2240"/>
+  <text x="546.0" y="237.2" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0D2240" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">71.38</text>
+  <circle cx="617.5" cy="265.3" r="4.5" fill="#0D2240"/>
+  <text x="617.5" y="255.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0D2240" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">70.24</text>
+  <circle cx="689.0" cy="318.5" r="4.5" fill="#0D2240"/>
+  <text x="689.0" y="308.5" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0D2240" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">66.89</text>
+  <circle cx="760.5" cy="321.1" r="4.5" fill="#0D2240"/>
+  <text x="760.5" y="311.1" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0D2240" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">66.73</text>
+  <circle cx="832.0" cy="367.0" r="4.5" fill="#0D2240"/>
+  <text x="832.0" y="383.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0D2240" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">63.84</text>
+  <path d="M546.0,314.7 L617.5,288.8 L689.0,328.2 L760.5,384.6 L832.0,254.5" fill="none" stroke="#165B73" stroke-width="2.8"/>
+  <circle cx="546.0" cy="314.7" r="4.5" fill="#165B73"/>
+  <text x="546.0" y="330.7" text-anchor="middle" font-size="11.5" font-weight="700" fill="#165B73" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">67.13</text>
+  <circle cx="617.5" cy="288.8" r="4.5" fill="#165B73"/>
+  <text x="617.5" y="304.8" text-anchor="middle" font-size="11.5" font-weight="700" fill="#165B73" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">68.76</text>
+  <circle cx="689.0" cy="328.2" r="4.5" fill="#165B73"/>
+  <text x="673.0" y="345.2" text-anchor="middle" font-size="11.5" font-weight="700" fill="#165B73" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">66.28</text>
+  <circle cx="760.5" cy="384.6" r="4.5" fill="#165B73"/>
+  <text x="760.5" y="400.6" text-anchor="middle" font-size="11.5" font-weight="700" fill="#165B73" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">62.73</text>
+  <circle cx="832.0" cy="254.5" r="4.5" fill="#165B73"/>
+  <text x="832.0" y="243.5" text-anchor="middle" font-size="11.5" font-weight="700" fill="#165B73" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">70.92</text>
+  <line x1="912.0" y1="142" x2="912.0" y2="428" stroke="#DCE3EE" stroke-width="1.5" stroke-dasharray="2,2"/>
+  <polygon points="912.0,271.8 918.0,277.8 912.0,283.8 906.0,277.8" fill="#165B73"/>
+  <text x="912.0" y="266.8" text-anchor="middle" font-size="11.5" font-weight="700" fill="#165B73" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">HOOD 69.45</text>
+  <circle cx="912.0" cy="306.0" r="5" fill="#0D2240"/>
+  <text x="912.0" y="323.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0D2240" style="paint-order:stroke;stroke:#FFFFFF;stroke-width:3.5px;stroke-linejoin:round;">SOFI 67.68</text>
+  <text x="912.0" y="446" text-anchor="middle" font-size="11.5" font-weight="600" fill="#165B73">10-K Item 7</text>
+  <text x="912.0" y="461" text-anchor="middle" font-size="11.5" fill="#4A5B70">Funded/Mbr</text>
+  <text x="36" y="503" font-size="11.5" fill="#4A5B70">Source: Audited FY2025 Form 10-K filings and live Dec 2026 fee schedules. Robinhood Gold ($50/yr) attach = 15.5% (4.18M of 27.0M funded customers).</text>
+</svg>
